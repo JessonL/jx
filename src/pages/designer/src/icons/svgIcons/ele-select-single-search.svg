@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 40 40" class="design-iconfont">
+  <defs>
+    <linearGradient x1="-20%" y1="50.5%" x2="135%" y2="50.5%" id="ltlqlq5oi__yo334z1gva">
+      <stop stop-color="#006EE8" offset="0%"/>
+      <stop stop-color="#2999FF" offset="49%"/>
+      <stop stop-color="#82D8FF" offset="100%"/>
+    </linearGradient>
+    <linearGradient x1="4.28571429%" y1="49.6666667%" x2="137.285714%" y2="49.6666667%" id="ltlqlq5oi__t77sbhsbbb">
+      <stop stop-color="#F57200" offset="0%"/>
+      <stop stop-color="#FF992F" offset="52%"/>
+      <stop stop-color="#FF9F38" offset="55%"/>
+      <stop stop-color="#FFD883" offset="100%"/>
+    </linearGradient>
+    <linearGradient x1="30.0480519%" y1="43.2080537%" x2="151.88961%" y2="43.2080537%" id="ltlqlq5oi__ocr2oszrlc">
+      <stop stop-color="#006EE8" offset="0%"/>
+      <stop stop-color="#2999FF" offset="49%"/>
+      <stop stop-color="#82D8FF" offset="100%"/>
+    </linearGradient>
+    <linearGradient x1="3%" y1="49.6666667%" x2="125%" y2="49.6666667%" id="ltlqlq5oi__hzq60utkbd">
+      <stop stop-color="#006EE8" offset="0%"/>
+      <stop stop-color="#2999FF" offset="49%"/>
+      <stop stop-color="#82D8FF" offset="100%"/>
+    </linearGradient>
+  </defs>
+  <g fill="none" fill-rule="evenodd">
+    <path d="M36,9 L36,31 L4,31 L4,9 L36,9 Z M25,10 L5,10 L5,30 L25,30 L25,10 Z M33,19 L28,19 L30.5,22 L33,19 Z" fill="url(#ltlqlq5oi__yo334z1gva)" fill-rule="nonzero"/>
+    <path d="M9.5,25 C10.33,25 11,25.67 11,26.5 C11,27.33 10.33,28 9.5,28 C8.67,28 8,27.33 8,26.5 C8,25.67 8.67,25 9.5,25 Z M22,25 L22,28 L12,28 L12,25 L22,25 Z" fill="url(#ltlqlq5oi__t77sbhsbbb)"/>
+    <path d="M10.5,13 C12.43,13 14,14.57 14,16.5 C14,17.53 13.56,18.46 12.85,19.1 L14.7,21.3 L13.93,21.94 L12.01,19.66 C11.55,19.88 11.04,20 10.5,20 C8.57,20 7,18.43 7,16.5 C7,14.57 8.57,13 10.5,13 Z M10.5,14 C9.12,14 8,15.12 8,16.5 C8,17.88 9.12,19 10.5,19 C10.8,19 11.1,18.95 11.38,18.84 L11.58,18.75 L11.91,18.59 L12.18,18.35 C12.65,17.92 12.95,17.33 13,16.69 L13,16.5 C13,15.12 11.89,14 10.51,14 L10.5,14 Z" fill="url(#ltlqlq5oi__ocr2oszrlc)" fill-rule="nonzero"/>
+    <path fill="url(#ltlqlq5oi__hzq60utkbd)" fill-rule="nonzero" d="M17 19H22V22H17z"/>
+    <path fill="url(#ltlqlq5oi__hzq60utkbd)" fill-rule="nonzero" d="M17 13H22V16H17z"/>
+  </g>
+</svg>

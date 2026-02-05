@@ -1,0 +1,38 @@
+//sidebar
+//$menuText:#676A71;
+//$menuText:#878787;
+$menuText:#333651;//修改左侧菜单文字颜色
+$menuText2:#ffffff; //修改左侧菜单文字颜色
+// 菜单下拉图标颜色
+$menuIcon:#878787;
+//$menuActiveText: #2695f9;
+$menuActiveText: #2794F8;
+//$subMenuActiveText:#2695f9; //https://github.com/ElemeFE/element/issues/12951
+$subMenuActiveText:#2794F8;
+
+$menuBg:transparent;
+$menuHover: #f6f7f9;
+
+//$subMenuBg:#F6F7F9; //修改菜单背景色
+$subMenuBg:#F6F8FB;
+$subMenuChildBg: #F1F3F6;
+$subMenuHover:#F6F7F9;
+
+$sideBarWidth: 220px;
+$sideBarWidth1:220px;
+
+// the :export directive is the magic sauce for webpack
+// https://www.bluematador.com/blog/how-to-share-variables-between-js-and-sass
+:export {
+  menuText: $menuText;
+  menuActiveText: $menuActiveText;
+  subMenuActiveText: $subMenuActiveText;
+  menuBg: $menuBg;
+  menuHover: $menuHover;
+  subMenuBg: $subMenuBg;
+  subMenuChildBg: $subMenuChildBg;
+  subMenuHover: $subMenuHover;
+  sideBarWidth: $sideBarWidth;
+  menuText2: $menuText2;
+  menuIcon: $menuIcon;
+}

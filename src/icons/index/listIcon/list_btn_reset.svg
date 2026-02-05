@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="16px" height="16px" viewBox="0 0 16 16" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+    <title>1通用/0Icon/删除</title>
+    <g id="页面-1" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd">
+        <g id="首页-新闻资讯" transform="translate(-1820.000000, -172.000000)">
+            <g id="内容" transform="translate(240.000000, 112.000000)">
+                <g id="查询区" transform="translate(20.000000, 52.000000)">
+                    <g id="编组-12" transform="translate(1466.000000, 0.000000)">
+                        <g id="按钮_面_默认备份-3" transform="translate(82.000000, 0.000000)">
+                            <g id="1.Base基础/3.Icon图标/操作/refresh" transform="translate(12.000000, 8.000000)">
+                                <rect id="矩形" x="0" y="0" width="16" height="16"></rect>
+                                <path d="M13.5,7 C13.224,7 13,7.224 13,7.5 L13,8 C13,10.761 10.761,13 8,13 C5.239,13 3,10.761 3,8 C3,5.239 5.239,3 8,3 C9.112,3 10.121,3.382 10.947,4 L10.5,4 C10.224,4 10,4.224 10,4.5 C10,4.776 10.224,5 10.5,5 L12.5,5 C12.776,5 13,4.776 13,4.5 L13,2.5 C13,2.224 12.776,2 12.5,2 C12.224,2 12,2.224 12,2.5 L12,3.554 C10.94,2.594 9.544,2 8,2 C4.686,2 2,4.686 2,8 C2,11.314 4.686,14 8,14 C11.314,14 14,11.314 14,8 L14,7.5 C14,7.224 13.776,7 13.5,7" id="Fill-1" fill="currentColor"></path>
+                            </g>
+                        </g>
+                    </g>
+                </g>
+            </g>
+        </g>
+    </g>
+</svg>

@@ -1,0 +1,58 @@
+// ---- vxe-easy-tree树 -----
+
+.lcdp-tree {
+  .vue-recycle-scroller.direction-vertical {
+    // !important覆盖组件自带的行内样式
+    overflow-x: auto !important;
+    overflow-y: hidden !important;
+
+    // 处理横向滚动条挤压空间问题
+    &::-webkit-scrollbar-thumb:horizontal {
+      background: transparent;
+    }
+    // 避免出现垂直滚动条时悬浮背景色遮挡滚动条
+    z-index: 5;
+    /*兼容火狐*/
+    &:hover {
+      overflow: auto !important;
+      overflow: overlay !important;
+
+      &::-webkit-scrollbar-thumb:horizontal {
+        background: (rgba(209, 209, 209, 0.7));
+        border-radius: 7px;
+        background-clip: content-box;
+        border-bottom: 4px solid transparent;
+        border-top: 4px solid transparent;
+      }
+    }
+    // 横向滚动条覆盖组件自带的overflow: hidden;
+    .vue-recycle-scroller__item-wrapper {
+      overflow: visible;
+    }
+    .vue-recycle-scroller__item-view {
+      width: 100%;
+      min-width: 100%;
+    }
+  }
+
+  // 选择树复选框选中且禁用状态下，显示选中样式
+  .el-tree-node__content .el-checkbox__input.is-disabled.is-checked .el-checkbox__inner::after {
+    display: unset;
+  }
+}
+.tree-node-info span {
+  display:inline-block;
+  float: left;
+  height: 36px;
+  font-size: 14px;
+  color: #4A4C66;
+  line-height: 36px;
+  white-space: nowrap;
+  max-width: 80%;
+  min-width: 56%
+}
+
+.lcdp-tree .el-tree-node__content:hover {
+  background: #F5F5F5;
+  border-radius: 8px;
+}

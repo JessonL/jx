@@ -1,0 +1,10 @@
+**/src/assets/*
+**/src/icons/*
+node_modules
+**/config/*
+code-format/*
+static-vfg/*
+static-bpm/*
+static-theme/*
+static-df/*
+**/local.js

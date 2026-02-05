@@ -1,0 +1,70 @@
+@font-face {
+  font-family: "AxureBpmStructure"; /* Project id 2415425 */
+  src: url('iconfont.eot?t=1661419889236'); /* IE9 */
+  src: url('iconfont.eot?t=1661419889236#iefix') format('embedded-opentype'), /* IE6-IE8 */
+       url('iconfont.woff2?t=1661419889236') format('woff2'),
+       url('iconfont.woff?t=1661419889236') format('woff'),
+       url('iconfont.ttf?t=1661419889236') format('truetype'),
+       url('iconfont.svg?t=1661419889236#AxureBpmStructure') format('svg');
+}
+
+.AxureBpmStructure {
+  font-family: "AxureBpmStructure" !important;
+  font-size: 16px;
+  font-style: normal;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+.bpm-subprocess-dom:before {
+  content: "\e676";
+}
+
+.bpm-pizhu-dom:before {
+  content: "\e600";
+}
+
+.bpm-dynamic-task-dom:before {
+  content: "\e7e2";
+}
+
+.bpm-receive-task-dom:before {
+  content: "\e7ad";
+}
+
+.bpm-path-dom:before {
+  content: "\e76c";
+}
+
+.bpm-service-node-dom:before {
+  content: "\e76d";
+}
+
+.bpm-exclusive-gateway-dom:before {
+  content: "\e6fc";
+}
+
+.bpm-inclusive-gateway-dom:before {
+  content: "\e6fd";
+}
+
+.bpm-parallel-gateway-dom:before {
+  content: "\e6fe";
+}
+
+.bpm-start-dom:before {
+  content: "\e6ff";
+}
+
+.bpm-user-dom:before {
+  content: "\e702";
+}
+
+.bpm-call-activity-dom:before {
+  content: "\e703";
+}
+
+.bpm-end-dom:before {
+  content: "\e700";
+}
+

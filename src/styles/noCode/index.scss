@@ -1,0 +1,39 @@
+// 切换表单类型的弹框样式
+@import "./formType.scss";
+
+blockquote, body, button, dd, dl, dt, fieldset, form, h1, h2, h3, h4, h5, h6, hr, input, legend, li, ol, p, pre, td, textarea, th, ul {
+  margin: 0;
+  padding: 0;
+}
+ol,
+ul {
+  list-style: none;
+}
+
+// 屏蔽数据表格的部分功能 START
+.jxdn-noCode-table-data-filter.__h_filter-dialog {
+  .el-dialog__body {
+
+    // 屏蔽「自定义筛选」
+    div[id="tab-custom"] {
+      display: none;
+    }
+  }
+
+  .el-dialog__footer {
+    .dialog-footer__left {
+      .save-filter {
+        display: none;
+      }
+    }
+  }
+}
+
+.add-filter-item-popover {
+  .add-filter-item-dropdown-menu {
+    .dropdown-item-list {
+      max-height: 250px;
+    }
+  }
+}
+// 屏蔽数据表格的部分功能 END

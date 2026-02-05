@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 40 40" class="design-iconfont">
+  <defs>
+    <linearGradient x1="50%" y1="100%" x2="50%" y2="0%" id="kyol03f95a">
+      <stop stop-color="#99A8B8" offset="0%"/>
+      <stop stop-color="#BCC8D5" offset="100%"/>
+    </linearGradient>
+    <linearGradient x1="-19.6777778%" y1="50%" x2="135.2%" y2="50%" id="gf0oik9wrb">
+      <stop stop-color="#006EE8" offset="0%"/>
+      <stop stop-color="#2999FF" offset="48.88%"/>
+      <stop stop-color="#82D8FF" offset="100%"/>
+    </linearGradient>
+    <linearGradient x1="-101.166667%" y1="50%" x2="191.583333%" y2="50%" id="u3gsdkl8lc">
+      <stop stop-color="#F57200" offset="0%"/>
+      <stop stop-color="#FF992F" offset="51.67%"/>
+      <stop stop-color="#FF9F38" offset="54.69%"/>
+      <stop stop-color="#FFD883" offset="100%"/>
+    </linearGradient>
+    <linearGradient x1="50.0028898%" y1="100%" x2="50.0028898%" y2="0%" id="5kqlj2f9nd">
+      <stop stop-color="#006EE8" offset="0%"/>
+      <stop stop-color="#2999FF" offset="48.88%"/>
+      <stop stop-color="#82D8FF" offset="100%"/>
+    </linearGradient>
+    <linearGradient x1="50.013265%" y1="100.014442%" x2="50.013265%" y2=".00595945%" id="ku7dviog6e">
+      <stop stop-color="#006EE8" offset="0%"/>
+      <stop stop-color="#2999FF" offset="48.88%"/>
+      <stop stop-color="#82D8FF" offset="100%"/>
+    </linearGradient>
+    <linearGradient x1="50.0015346%" y1="99.9812304%" x2="50.0015346%" y2="-.00109986%" id="6w8w66nsef">
+      <stop stop-color="#006EE8" offset="0%"/>
+      <stop stop-color="#2999FF" offset="48.88%"/>
+      <stop stop-color="#82D8FF" offset="100%"/>
+    </linearGradient>
+  </defs>
+  <g fill-rule="nonzero" fill="none">
+    <path fill="url(#kyol03f95a)" d="M15 31L5 31 5 9 29 9 29 18 30 18 30 8 4 8 4 32 15 32z"/>
+    <path fill="url(#gf0oik9wrb)" d="M8 13H26V17H8z"/>
+    <path fill="url(#u3gsdkl8lc)" d="M8 22H16V26H8z"/>
+    <path d="M16.355,0 L13.524,2.427 C12.235,1.989 10.874,1.76 9.499,1.762 C4.078,1.762 -0.001,5.428 -0.001,7.237 C-0.001,8.26 1.309,9.873 3.424,11.085 L1.2,12.992 L2.147,14 L17.301,1.008 L16.355,0 Z M4.933,7.237 C4.904,4.793 6.953,2.788 9.51,2.76 C9.51,2.76 9.51,2.76 9.511,2.76 C10.474,2.763 11.393,3.07 12.155,3.601 L10.846,4.724 C10.435,4.517 9.977,4.397 9.501,4.398 C7.872,4.415 6.566,5.69 6.584,7.247 C6.584,7.247 6.584,7.247 6.584,7.247 C6.583,7.583 6.649,7.911 6.766,8.222 L5.482,9.323 C5.131,8.682 4.931,7.971 4.933,7.237 Z" fill="url(#5kqlj2f9nd)" transform="translate(17 20)"/>
+    <path d="M9.5,10.0810153 C11.129,10.064 12.435,8.789 12.417,7.232 C12.417,7.232 12.417,7.232 12.417,7.232 C12.415,7.062 12.397,6.892 12.364,6.725 L8.587,9.939 C8.882,10.034 9.19,10.082 9.5,10.0810153 Z" fill="url(#ku7dviog6e)" transform="translate(17 20)"/>
+    <path d="M15.992,3.587 L13.738,5.524 C13.969,6.068 14.088,6.65 14.088,7.238 C14.117,9.682 12.068,11.687 9.511,11.715 C9.511,11.715 9.511,11.715 9.51,11.715 C8.703,11.715 7.911,11.507 7.219,11.112 L5.967,12.172 C7.11,12.513 8.302,12.684 9.5,12.679 C15.08,12.679 19,8.948 19,7.204 C19,6.269 17.886,4.773 15.992,3.587 Z" fill="url(#6w8w66nsef)" transform="translate(17 20)"/>
+  </g>
+</svg>

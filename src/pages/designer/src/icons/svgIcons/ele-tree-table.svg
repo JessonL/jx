@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 40 40" class="design-iconfont">
+  <defs>
+    <linearGradient x1="50%" y1="100%" x2="50%" y2="-41.8565208%" id="lf8a0r6oma">
+      <stop stop-color="#F57200" offset="0%"/>
+      <stop stop-color="#FF992F" offset="51.67%"/>
+      <stop stop-color="#FF9F38" offset="54.69%"/>
+      <stop stop-color="#FFD883" offset="100%"/>
+    </linearGradient>
+    <linearGradient x1="0%" y1="50%" x2="100%" y2="50%" id="20zkxu2azb">
+      <stop stop-color="#99A8B8" offset="0%"/>
+      <stop stop-color="#BCC8D5" offset="100%"/>
+    </linearGradient>
+    <linearGradient x1="49.9971429%" y1="99.9990909%" x2="49.9971429%" y2="-.00090909%" id="c58ph90jjc">
+      <stop stop-color="#99A8B8" offset=".24%"/>
+      <stop stop-color="#BCC8D5" offset="100%"/>
+    </linearGradient>
+    <linearGradient x1="18.7471429%" y1="49.9694643%" x2="79.5771429%" y2="50.0288393%" id="uwmpgtbf0d">
+      <stop stop-color="#006EE9" offset="0%"/>
+      <stop stop-color="#3FAAFF" offset="100%"/>
+    </linearGradient>
+  </defs>
+  <g fill-rule="nonzero" fill="none">
+    <path fill="#348FE0" d="M2 0H26V5H2z" transform="translate(6 8)"/>
+    <path d="M15,16 L15,13 L11,13 L11,14 L7,14 L7,11 L9,11 L9,8 L4,8 L4,11 L6,11 L6,14 L6,15 L6,19 L6,20 L7,20 L11,20 L11,21 L15,21 L15,18 L11,18 L11,19 L7,19 L7,15 L11,15 L11,16 L15,16 Z M12,14 L14,14 L14,15 L12,15 L12,14 Z M12,19 L14,19 L14,20 L12,20 L12,19 Z" fill="url(#lf8a0r6oma)" transform="translate(6 8)"/>
+    <path d="M18,11 L18,14 L25,14 L25,11 L18,11 Z M19,20 L25,20 L25,17 L19,17 L19,20 Z" fill="url(#20zkxu2azb)" transform="translate(6 8)"/>
+    <path d="M27,3 L27,23 L1,23 L1,3 L27,3 M28,2 L0,2 L0,24 L28,24 L28,2 L28,2 Z" fill="url(#c58ph90jjc)" transform="translate(6 8)"/>
+    <path fill="url(#uwmpgtbf0d)" d="M0 0H28V7H0z" transform="translate(6 8)"/>
+  </g>
+</svg>

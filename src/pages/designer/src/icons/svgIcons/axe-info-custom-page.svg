@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="16px" height="16px" viewBox="0 0 16 16" version="1.1">
+  <title>图标/资源/前端页面</title>
+  <defs>
+    <linearGradient x1="50%" y1="119.563333%" x2="50%" y2="-3.1275%" id="linearGradient-1">
+      <stop stop-color="#42C2C1" offset="0%"></stop>
+      <stop stop-color="#64E6E6" offset="100%"></stop>
+    </linearGradient>
+  </defs>
+  <g id="资源" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd">
+    <g id="资源面板" transform="translate(-148.000000, -720.000000)">
+      <g id="图标/资源/前端页面" transform="translate(148.000000, 720.000000)">
+        <g id="模块3">
+          <polygon id="路径" points="0 0 16 0 16 16 0 16"></polygon>
+        </g>
+        <g id="资源面板_新建前端页面">
+          <rect id="矩形-38_7_" x="0" y="0" width="16" height="16"></rect>
+          <path d="M8.998,3 L8.998,6 L12,6 L8.998,3 Z M5.748,7 L4.996,7.751 L6.746,9.5 L4.996,11.249 L5.748,12 L8.249,9.5 L5.748,7 Z M10.999,11 L7.998,11 L7.998,12 L10.999,12 L10.999,11 Z M9.999,2 L13,5 L13,14 L3,14 L3,2.007 L9.999,2 Z" id="形状" fill="url(#linearGradient-1)" fill-rule="nonzero"></path>
+        </g>
+        <rect id="矩形" x="0" y="0" width="16" height="16"></rect>
+      </g>
+    </g>
+  </g>
+</svg>

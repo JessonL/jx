@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 40 40" class="design-iconfont">
+  <defs>
+    <linearGradient x1="26.6666667%" y1="58.9375%" x2="76.6666667%" y2="27.3125%" id="fnep8s9ba__sympkpk06a">
+      <stop stop-color="#F57200" offset="0%"/>
+      <stop stop-color="#FF992F" offset="25%"/>
+      <stop stop-color="#FFD883" offset="100%"/>
+    </linearGradient>
+    <linearGradient x1="50.0210172%" y1="-11.2996944%" x2="50.0210172%" y2="216.59968%" id="fnep8s9ba__5r6uypurob">
+      <stop stop-color="#006EE8" offset="0%"/>
+      <stop stop-color="#2999FF" offset="25%"/>
+      <stop stop-color="#82D8FF" offset="100%"/>
+    </linearGradient>
+    <linearGradient x1="49.9%" y1="100%" x2="50.1%" y2="0%" id="fnep8s9ba__ku178emvjc">
+      <stop stop-color="#006EE9" offset="0%"/>
+      <stop stop-color="#299AFF" offset="30%"/>
+      <stop stop-color="#83C4FF" offset="100%"/>
+    </linearGradient>
+    <linearGradient x1="69.0152542%" y1="75.2130301%" x2="31.0747327%" y2="25.0084487%" id="fnep8s9ba__i4azc8azwd">
+      <stop stop-color="#006EE9" offset="0%"/>
+      <stop stop-color="#299AFF" offset="30%"/>
+      <stop stop-color="#83C4FF" offset="100%"/>
+    </linearGradient>
+    <linearGradient x1="50%" y1="-11.3%" x2="50%" y2="216.6%" id="fnep8s9ba__16p3fmas1e">
+      <stop stop-color="#006EE8" offset="0%"/>
+      <stop stop-color="#2999FF" offset="25%"/>
+      <stop stop-color="#82D8FF" offset="100%"/>
+    </linearGradient>
+  </defs>
+  <g fill="none" fill-rule="evenodd">
+    <path fill="url(#fnep8s9ba__sympkpk06a)" d="M32.61 22L34 23.38 26.3 31 25.85 30.56 25.85 30.56 22 26.75 23.39 25.38 26.3 28.26z"/>
+    <path d="M21.84,29 L7,29 C7,24.581722 10.581722,21 15,21 L23,21 C25.054068,20.9981726 27.0459698,21.7045208 28.64,23 L29.08,23.41 L29.79,22.7 C29.540943,22.4510349 29.2771331,22.2172792 29,22 C27.2714331,20.6972146 25.1645248,19.9949118 23,19.9999725 L15,19.9999725 C10.0294373,19.9999725 6,24.0294373 6,29 L6,30 L22.85,30 L21.84,29 Z" fill="url(#fnep8s9ba__5r6uypurob)" fill-rule="nonzero"/>
+    <path fill="url(#fnep8s9ba__ku178emvjc)" fill-rule="nonzero" d="M19 8A5 5 0 1 0 19 18A5 5 0 1 0 19 8Z"/>
+    <path fill="url(#fnep8s9ba__i4azc8azwd)" fill-rule="nonzero" d="M20.9 24.1L19 26 17.1 24.1 19 21z"/>
+  </g>
+</svg>

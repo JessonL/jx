@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="16px" height="16px" viewBox="0 0 16 16" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+    <defs>
+        <linearGradient x1="50%" y1="104.451807%" x2="50%" y2="-6.22422964%" id="linearGradient-1">
+            <stop stop-color="#42C2C1" offset="0%"></stop>
+            <stop stop-color="#64E6E6" offset="100%"></stop>
+        </linearGradient>
+    </defs>
+    <g id="资源面板交互" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd" opacity="0.8">
+        <g transform="translate(-132.000000, -608.000000)" fill="url(#linearGradient-1)" fill-rule="nonzero" id="默认样式">
+            <g transform="translate(100.000000, 50.000000)">
+                <g id="-mockplus-" transform="translate(0.000000, 50.000000)">
+                    <g id="编组-2" transform="translate(0.000000, 502.000000)">
+                        <g id="-mockplus-" transform="translate(16.000000, 0.000000)">
+                            <g id="-mockplus-" transform="translate(16.000000, 6.000000)">
+                                <g id="形状-2" transform="translate(2.000000, 3.000000)">
+                                    <path d="M5,1 L5,0 L0,0 L0,10 L12,10 L12,1 L5,1 Z M4,2 L1,2 L1,1 L4,1 L4,2 Z" id="形状"></path>
+                                </g>
+                            </g>
+                        </g>
+                    </g>
+                </g>
+            </g>
+        </g>
+    </g>
+</svg>

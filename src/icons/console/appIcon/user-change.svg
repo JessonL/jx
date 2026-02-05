@@ -1,0 +1,8 @@
+<?xml version="1.0" standalone="no"?><!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg t="1681719189320" class="icon" viewBox="0 0 1024 1024" version="1.1" xmlns="http://www.w3.org/2000/svg"
+     p-id="16975" xmlns:xlink="http://www.w3.org/1999/xlink" width="200" height="200">
+  <path
+    d="M160 384h704a32 32 0 0 0 32-32 37.76 37.76 0 0 0-12.8-25.6l-188.16-188.8a32 32 0 1 0-45.44 45.44L786.56 320H160a32 32 0 0 0-32 32 32 32 0 0 0 32 32zM864 640h-704a32 32 0 0 0-32 32 36.48 36.48 0 0 0 12.8 25.6l188.16 188.8a32 32 0 0 0 45.44 0 30.72 30.72 0 0 0 0-44.8L237.44 704h626.56a32 32 0 0 0 0-64z"
+    p-id="16976"></path>
+</svg>

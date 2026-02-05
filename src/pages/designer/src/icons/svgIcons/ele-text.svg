@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="40px" height="40px" viewBox="0 0 40 40" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+    <defs>
+        <linearGradient x1="50%" y1="201.17%" x2="50%" y2="-272.16%" id="linearGradient-1">
+            <stop stop-color="#F57200" offset="0%"></stop>
+            <stop stop-color="#FF992F" offset="51.67%"></stop>
+            <stop stop-color="#FF9F38" offset="54.69%"></stop>
+            <stop stop-color="#FFD883" offset="100%"></stop>
+        </linearGradient>
+        <linearGradient x1="48.9743945%" y1="111.353529%" x2="52.2878893%" y2="-134.706471%" id="linearGradient-2">
+            <stop stop-color="#006EE8" offset="0%"></stop>
+            <stop stop-color="#2999FF" offset="25%"></stop>
+            <stop stop-color="#82D8FF" offset="100%"></stop>
+        </linearGradient>
+    </defs>
+    <g id="页面-1" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd">
+        <g id="组件面板" transform="translate(-1243.000000, -641.000000)">
+            <g id="编组-6备份" transform="translate(1089.000000, 93.000000)">
+                <g id="编组" transform="translate(48.000000, 82.000000)">
+                    <g id="编组-10备份-3" transform="translate(18.000000, 34.000000)">
+                        <g id="-mockplus-" transform="translate(72.000000, 432.000000)">
+                            <g id="组件图标_文本" transform="translate(16.000000, 0.000000)">
+                                <rect id="矩形" x="0" y="0" width="40" height="40"></rect>
+                                <rect id="矩形_3_" fill="url(#linearGradient-1)" fill-rule="nonzero" x="22" y="26" width="10" height="2"></rect>
+                                <path d="M9,11 L8,17 L10,17 C10.778,13.57 11.445,12.947 14,13 L14,25.166 C14.054,26.883 12.554,27.464 11,27.357 L11,28 L20,28 L20,27.357 C18.388,27.464 16.888,26.633 17,24.865 L17,13 C19.554,12.893 20.221,13.463 21,17 C21.559,16.999 21.935,17 23,17 L22,11 L9,11 Z" id="文字" fill="url(#linearGradient-2)"></path>
+                            </g>
+                        </g>
+                    </g>
+                </g>
+            </g>
+        </g>
+    </g>
+</svg>

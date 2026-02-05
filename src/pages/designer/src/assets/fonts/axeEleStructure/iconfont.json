@@ -1,0 +1,1353 @@
+{
+  "id": "2415286",
+  "name": "axeEleStructure",
+  "font_family": "axureEleStructure",
+  "css_prefix_text": "ele-",
+  "description": "",
+  "glyphs": [
+    {
+      "icon_id": "37097023",
+      "name": "大纲_图文展示",
+      "font_class": "graphic-display-dom",
+      "unicode": "e916",
+      "unicode_decimal": 59670
+    },
+    {
+      "icon_id": "36978562",
+      "name": "大纲图标_嵌入",
+      "font_class": "embed-dom",
+      "unicode": "e65f",
+      "unicode_decimal": 58975
+    },
+    {
+      "icon_id": "36717855",
+      "name": "高级查询",
+      "font_class": "advanced-search-dom",
+      "unicode": "e652",
+      "unicode_decimal": 58962
+    },
+    {
+      "icon_id": "35982575",
+      "name": "零代码设计器_流水号",
+      "font_class": "sn-dom",
+      "unicode": "e902",
+      "unicode_decimal": 59650
+    },
+    {
+      "icon_id": "36304831",
+      "name": "内联框架",
+      "font_class": "report-dom",
+      "unicode": "e65c",
+      "unicode_decimal": 58972
+    },
+    {
+      "icon_id": "35982572",
+      "name": "零代码设计器_汇总-60",
+      "font_class": "aggregate-dom",
+      "unicode": "e8ff",
+      "unicode_decimal": 59647
+    },
+    {
+      "icon_id": "35959023",
+      "name": "大纲_发票识别",
+      "font_class": "invoiceIdentification-dom",
+      "unicode": "e650",
+      "unicode_decimal": 58960
+    },
+    {
+      "icon_id": "35959038",
+      "name": "短期电力负荷预测大纲",
+      "font_class": "shortTermPowerLoadForecast-dom",
+      "unicode": "e651",
+      "unicode_decimal": 58961
+    },
+    {
+      "icon_id": "35937426",
+      "name": "大纲面板_左右布局",
+      "font_class": "left-and-right-layout-dom",
+      "unicode": "e64e",
+      "unicode_decimal": 58958
+    },
+    {
+      "icon_id": "35122685",
+      "name": "大纲_上中下布局",
+      "font_class": "upcenterLow-layout-dom",
+      "unicode": "e8e8",
+      "unicode_decimal": 59624
+    },
+    {
+      "icon_id": "35107348",
+      "name": "大纲_上下布局",
+      "font_class": "upLow-layout-dom",
+      "unicode": "e657",
+      "unicode_decimal": 58967
+    },
+    {
+      "icon_id": "35113843",
+      "name": "大纲_横向间距",
+      "font_class": "space-container-dom",
+      "unicode": "e659",
+      "unicode_decimal": 58969
+    },
+    {
+      "icon_id": "35113853",
+      "name": "大纲_纵向间距",
+      "font_class": "column-space-container-dom",
+      "unicode": "e65a",
+      "unicode_decimal": 58970
+    },
+    {
+      "icon_id": "35590669",
+      "name": "大纲_用户下拉框",
+      "font_class": "user-select-dom",
+      "unicode": "e656",
+      "unicode_decimal": 58966
+    },
+    {
+      "icon_id": "35585730",
+      "name": "大纲_关联表单",
+      "font_class": "link-form-dom",
+      "unicode": "e654",
+      "unicode_decimal": 58964
+    },
+    {
+      "icon_id": "35414659",
+      "name": "省市区下拉框新",
+      "font_class": "region-cascader-dom",
+      "unicode": "e653",
+      "unicode_decimal": 58963
+    },
+    {
+      "icon_id": "35231947",
+      "name": "大纲_流式表单",
+      "font_class": "liquid-form-dom",
+      "unicode": "e64f",
+      "unicode_decimal": 58959
+    },
+    {
+      "icon_id": "35043289",
+      "name": "大纲_自定义段落/富文本",
+      "font_class": "hrich-text-dom",
+      "unicode": "e64d",
+      "unicode_decimal": 58957
+    },
+    {
+      "icon_id": "35082618",
+      "name": "大纲_组织单选",
+      "font_class": "org-dom",
+      "unicode": "e64b",
+      "unicode_decimal": 58955
+    },
+    {
+      "icon_id": "35082724",
+      "name": "大纲_组织多选",
+      "font_class": "org-multi-dom",
+      "unicode": "e64c",
+      "unicode_decimal": 58956
+    },
+    {
+      "icon_id": "35082810",
+      "name": "人员选择-单选",
+      "font_class": "user-dom",
+      "unicode": "e699",
+      "unicode_decimal": 59033
+    },
+    {
+      "icon_id": "34858771",
+      "name": "大纲_组织机构下拉树",
+      "font_class": "organ-tree-select-dom",
+      "unicode": "e64a",
+      "unicode_decimal": 58954
+    },
+    {
+      "icon_id": "35004710",
+      "name": "大纲_组织机构用户组合",
+      "font_class": "combined-user-select-dom",
+      "unicode": "e648",
+      "unicode_decimal": 58952
+    },
+    {
+      "icon_id": "35004713",
+      "name": "大纲_组织机构下拉树",
+      "font_class": "combined-dropdown-select-dom",
+      "unicode": "e649",
+      "unicode_decimal": 58953
+    },
+    {
+      "icon_id": "34858772",
+      "name": "大纲_省市区下拉树",
+      "font_class": "region-tree-select-dom",
+      "unicode": "e647",
+      "unicode_decimal": 58951
+    },
+    {
+      "icon_id": "34942970",
+      "name": "大纲子表",
+      "font_class": "children-table-dom",
+      "unicode": "e646",
+      "unicode_decimal": 58950
+    },
+    {
+      "icon_id": "34793730",
+      "name": "大纲_横向时间轴 ",
+      "font_class": "hzontalTimeline_dom",
+      "unicode": "e641",
+      "unicode_decimal": 58945
+    },
+    {
+      "icon_id": "34793731",
+      "name": "大纲面板_时间轴",
+      "font_class": "timeaxis_dom",
+      "unicode": "e642",
+      "unicode_decimal": 58946
+    },
+    {
+      "icon_id": "34793732",
+      "name": "大纲_视频",
+      "font_class": "video_dom",
+      "unicode": "e643",
+      "unicode_decimal": 58947
+    },
+    {
+      "icon_id": "34793733",
+      "name": "大纲_音频",
+      "font_class": "audio_dom",
+      "unicode": "e644",
+      "unicode_decimal": 58948
+    },
+    {
+      "icon_id": "34681007",
+      "name": "零代码设计器大纲-地址",
+      "font_class": "address-dom",
+      "unicode": "e63f",
+      "unicode_decimal": 58943
+    },
+    {
+      "icon_id": "34681008",
+      "name": "零代码设计器大纲-分组",
+      "font_class": "group-dom",
+      "unicode": "e640",
+      "unicode_decimal": 58944
+    },
+    {
+      "icon_id": "34673576",
+      "name": "大纲_表达式",
+      "font_class": "expression-dom",
+      "unicode": "e63c",
+      "unicode_decimal": 58940
+    },
+    {
+      "icon_id": "34673582",
+      "name": "大纲_月份选择器(带快捷键) ",
+      "font_class": "month-picker-shortcut-dom",
+      "unicode": "e63d",
+      "unicode_decimal": 58941
+    },
+    {
+      "icon_id": "34645729",
+      "name": "大纲_条形码解析",
+      "font_class": "barcode-resolution-dom",
+      "unicode": "e63a",
+      "unicode_decimal": 58938
+    },
+    {
+      "icon_id": "34643434",
+      "name": "大纲_锚点",
+      "font_class": "anchor-dom",
+      "unicode": "e638",
+      "unicode_decimal": 58936
+    },
+    {
+      "icon_id": "34643513",
+      "name": "大纲_返回顶部",
+      "font_class": "backTop-dom",
+      "unicode": "e639",
+      "unicode_decimal": 58937
+    },
+    {
+      "icon_id": "34167098",
+      "name": "大纲_开关",
+      "font_class": "switch-extend-dom",
+      "unicode": "e665",
+      "unicode_decimal": 58981
+    },
+    {
+      "icon_id": "34638328",
+      "name": "大纲_多个组件",
+      "font_class": "multi-instance",
+      "unicode": "e637",
+      "unicode_decimal": 58935
+    },
+    {
+      "icon_id": "32655832",
+      "name": "大纲面板_下拉框_单选&分组&搜索",
+      "font_class": "select-single-groups-search-dom",
+      "unicode": "e636",
+      "unicode_decimal": 58934
+    },
+    {
+      "icon_id": "33658337",
+      "name": "大纲_页面",
+      "font_class": "page-dom",
+      "unicode": "e65e",
+      "unicode_decimal": 58974
+    },
+    {
+      "icon_id": "33618452",
+      "name": "穿梭框_6树穿梭框+滚动条展示+搜索",
+      "font_class": "transfer-tree-dom",
+      "unicode": "e658",
+      "unicode_decimal": 58968
+    },
+    {
+      "icon_id": "33618455",
+      "name": "穿梭框_8数据表格穿梭框+分页展示+搜索",
+      "font_class": "transfer-table-dom",
+      "unicode": "e65b",
+      "unicode_decimal": 58971
+    },
+    {
+      "icon_id": "33618457",
+      "name": "穿梭框_4基本穿梭框+分页展示+搜索",
+      "font_class": "transfer-pagination-dom",
+      "unicode": "e65d",
+      "unicode_decimal": 58973
+    },
+    {
+      "icon_id": "33618450",
+      "name": "穿梭框_2基本穿梭框+滚动条展示+搜索",
+      "font_class": "transfer-basic-dom",
+      "unicode": "e655",
+      "unicode_decimal": 58965
+    },
+    {
+      "icon_id": "32814229",
+      "name": "大纲_树状甘特图",
+      "font_class": "echart-tree-gantt-chart-dom",
+      "unicode": "e8bd",
+      "unicode_decimal": 59581
+    },
+    {
+      "icon_id": "34160608",
+      "name": "大纲面板_数字范围输入",
+      "font_class": "number-range-dom",
+      "unicode": "e635",
+      "unicode_decimal": 58933
+    },
+    {
+      "icon_id": "34160173",
+      "name": "大纲面板_簇状柱形图",
+      "font_class": "echart-cluster-bar-dom",
+      "unicode": "e631",
+      "unicode_decimal": 58929
+    },
+    {
+      "icon_id": "34160174",
+      "name": "大纲面板_基本条形图",
+      "font_class": "echart-base-columnar-dom",
+      "unicode": "e632",
+      "unicode_decimal": 58930
+    },
+    {
+      "icon_id": "34160175",
+      "name": "大纲面板_基本柱状图",
+      "font_class": "echart-base-bar-dom",
+      "unicode": "e634",
+      "unicode_decimal": 58932
+    },
+    {
+      "icon_id": "34159190",
+      "name": "大纲面板_范围选择器&月份",
+      "font_class": "month-range-picker-shortcut-item-dom",
+      "unicode": "e630",
+      "unicode_decimal": 58928
+    },
+    {
+      "icon_id": "32655837",
+      "name": "大纲面板_下拉框_多选&分组&搜索",
+      "font_class": "mutil-groups-search-dom",
+      "unicode": "e63b",
+      "unicode_decimal": 58939
+    },
+    {
+      "icon_id": "34085293",
+      "name": "大纲面板_级联下拉框多选",
+      "font_class": "cascader-multi-dom",
+      "unicode": "e62f",
+      "unicode_decimal": 58927
+    },
+    {
+      "icon_id": "34036937",
+      "name": "大纲面板_日期时间范围选择器",
+      "font_class": "date-time-range-dom",
+      "unicode": "e8ce",
+      "unicode_decimal": 59598
+    },
+    {
+      "icon_id": "34025602",
+      "name": "大纲面板_日期时间选择器(带快捷键)",
+      "font_class": "date-time-picker-shortcut-item-dom",
+      "unicode": "e62c",
+      "unicode_decimal": 58924
+    },
+    {
+      "icon_id": "34013281",
+      "name": "下拉框_多选&分组",
+      "font_class": "multi-groups-dom",
+      "unicode": "e8cc",
+      "unicode_decimal": 59596
+    },
+    {
+      "icon_id": "34005999",
+      "name": "大纲_文字按钮",
+      "font_class": "text-btn-dom",
+      "unicode": "e62b",
+      "unicode_decimal": 58923
+    },
+    {
+      "icon_id": "34005815",
+      "name": "大纲_图标按钮",
+      "font_class": "icon-btn-dom",
+      "unicode": "e62a",
+      "unicode_decimal": 58922
+    },
+    {
+      "icon_id": "34005660",
+      "name": "大纲_密码框带icon",
+      "font_class": "input-passwordicon-dom",
+      "unicode": "e629",
+      "unicode_decimal": 58921
+    },
+    {
+      "icon_id": "33951524",
+      "name": "大纲面板_省市区级联下拉框多选",
+      "font_class": "region-select-dom",
+      "unicode": "e627",
+      "unicode_decimal": 58919
+    },
+    {
+      "icon_id": "33951530",
+      "name": "大纲面板_省市区级联下拉框单选",
+      "font_class": "region-multi-select-dom",
+      "unicode": "e628",
+      "unicode_decimal": 58920
+    },
+    {
+      "icon_id": "33940512",
+      "name": "大纲面板_级联下拉框单选",
+      "font_class": "cascaderDrop-dom",
+      "unicode": "e626",
+      "unicode_decimal": 58918
+    },
+    {
+      "icon_id": "32655829",
+      "name": "大纲面板_下拉框_单选&分组",
+      "font_class": "select-single-groups-dom",
+      "unicode": "e633",
+      "unicode_decimal": 58931
+    },
+    {
+      "icon_id": "32655846",
+      "name": "大纲面板_下拉框_范围选择器&快捷",
+      "font_class": "date-range-shortcut-dom",
+      "unicode": "e645",
+      "unicode_decimal": 58949
+    },
+    {
+      "icon_id": "33896831",
+      "name": "大纲_评分",
+      "font_class": "rate-dom",
+      "unicode": "e625",
+      "unicode_decimal": 58917
+    },
+    {
+      "icon_id": "33895776",
+      "name": "按钮组 ",
+      "font_class": "btn-group-dom",
+      "unicode": "e624",
+      "unicode_decimal": 58916
+    },
+    {
+      "icon_id": "33852355",
+      "name": "大纲面板_下拉框_多选&搜索",
+      "font_class": "multi-selection-search-dom",
+      "unicode": "e622",
+      "unicode_decimal": 58914
+    },
+    {
+      "icon_id": "32814228",
+      "name": "大纲_甘特图",
+      "font_class": "echart-gantt-chart-dom",
+      "unicode": "e8bc",
+      "unicode_decimal": 59580
+    },
+    {
+      "icon_id": "33625288",
+      "name": "表格布局",
+      "font_class": "table-layout-dom",
+      "unicode": "e623",
+      "unicode_decimal": 58915
+    },
+    {
+      "icon_id": "33535041",
+      "name": "按表格导出",
+      "font_class": "export-table-dom",
+      "unicode": "e620",
+      "unicode_decimal": 58912
+    },
+    {
+      "icon_id": "33535072",
+      "name": "按表单导出 (1)",
+      "font_class": "export-form-dom",
+      "unicode": "e621",
+      "unicode_decimal": 58913
+    },
+    {
+      "icon_id": "33483213",
+      "name": "漏斗图",
+      "font_class": "echart-funnel-dom",
+      "unicode": "e61e",
+      "unicode_decimal": 58910
+    },
+    {
+      "icon_id": "33483224",
+      "name": "堆叠柱状图",
+      "font_class": "echart-stack-bar-dom",
+      "unicode": "e61f",
+      "unicode_decimal": 58911
+    },
+    {
+      "icon_id": "33341035",
+      "name": "大纲面板_范围选择器（时间）",
+      "font_class": "time-range-picker-item-dom",
+      "unicode": "e61d",
+      "unicode_decimal": 58909
+    },
+    {
+      "icon_id": "33274549",
+      "name": "大纲面板_散点地图",
+      "font_class": "echart-scatter-map-dom",
+      "unicode": "e61c",
+      "unicode_decimal": 58908
+    },
+    {
+      "icon_id": "33189292",
+      "name": "大纲面板_金额输入框",
+      "font_class": "inputCurrency-item-dom",
+      "unicode": "e61b",
+      "unicode_decimal": 58907
+    },
+    {
+      "icon_id": "36547060",
+      "name": "大纲面板_金额输入框-copy",
+      "font_class": "amount-capital-dom",
+      "unicode": "e903",
+      "unicode_decimal": 59651
+    },
+    {
+      "icon_id": "32911587",
+      "name": "大纲_范围选择器&日期",
+      "font_class": "date-range-picker-item-dom",
+      "unicode": "e61a",
+      "unicode_decimal": 58906
+    },
+    {
+      "icon_id": "32910397",
+      "name": "大纲面板_下拉框_多选",
+      "font_class": "multi-selection-dom",
+      "unicode": "e619",
+      "unicode_decimal": 58905
+    },
+    {
+      "icon_id": "32898513",
+      "name": "大纲_时间选择器",
+      "font_class": "time-picker-item-dom",
+      "unicode": "e617",
+      "unicode_decimal": 58903
+    },
+    {
+      "icon_id": "32898529",
+      "name": "大纲_周选择器(带快捷键)",
+      "font_class": "week-picker-shortcut-item-dom",
+      "unicode": "e618",
+      "unicode_decimal": 58904
+    },
+    {
+      "icon_id": "32810290",
+      "name": "大纲_日期选择器(带快捷键)",
+      "font_class": "date-pickerShortcut-item-dom",
+      "unicode": "e612",
+      "unicode_decimal": 58898
+    },
+    {
+      "icon_id": "32810340",
+      "name": "大纲_年份选择器(带快捷键)",
+      "font_class": "date-year-shortcut-item-dom",
+      "unicode": "e613",
+      "unicode_decimal": 58899
+    },
+    {
+      "icon_id": "32810350",
+      "name": "大纲_年份选择器",
+      "font_class": "date-year-picker-item-dom",
+      "unicode": "e616",
+      "unicode_decimal": 58902
+    },
+    {
+      "icon_id": "32797704",
+      "name": "大纲面板_周选择器",
+      "font_class": "week-picker-item-dom",
+      "unicode": "e610",
+      "unicode_decimal": 58896
+    },
+    {
+      "icon_id": "32660106",
+      "name": "大纲面板_下拉框_月份选择器",
+      "font_class": "month-picker-item-dom",
+      "unicode": "e60f",
+      "unicode_decimal": 58895
+    },
+    {
+      "icon_id": "32660056",
+      "name": "大纲面板_下拉框_单选&搜索-123",
+      "font_class": "select-single-search-dom",
+      "unicode": "e600",
+      "unicode_decimal": 58880
+    },
+    {
+      "icon_id": "32551281",
+      "name": "大纲_选择部门",
+      "font_class": "department-selection-dom",
+      "unicode": "e60d",
+      "unicode_decimal": 58893
+    },
+    {
+      "icon_id": "32551428",
+      "name": "大纲_选择人员",
+      "font_class": "mobile-personnel-selection-dom",
+      "unicode": "e60e",
+      "unicode_decimal": 58894
+    },
+    {
+      "icon_id": "32185039",
+      "name": "ele-pagination-dom",
+      "font_class": "pagination-dom",
+      "unicode": "e614",
+      "unicode_decimal": 58900
+    },
+    {
+      "icon_id": "32185042",
+      "name": "ele-popconfirm-dom",
+      "font_class": "popconfirm-dom",
+      "unicode": "e615",
+      "unicode_decimal": 58901
+    },
+    {
+      "icon_id": "32099915",
+      "name": "大纲_抽屉",
+      "font_class": "drawer-dom",
+      "unicode": "e60c",
+      "unicode_decimal": 58892
+    },
+    {
+      "icon_id": "32090265",
+      "name": "大纲面板_步骤条 竖",
+      "font_class": "net-v-steps-dom",
+      "unicode": "e608",
+      "unicode_decimal": 58888
+    },
+    {
+      "icon_id": "32090266",
+      "name": "大纲面板_步骤条横",
+      "font_class": "net-h-steps-dom",
+      "unicode": "e609",
+      "unicode_decimal": 58889
+    },
+    {
+      "icon_id": "32090267",
+      "name": "大纲面板_搜索区域",
+      "font_class": "net-area-dom",
+      "unicode": "e60a",
+      "unicode_decimal": 58890
+    },
+    {
+      "icon_id": "32090268",
+      "name": "大纲面板_栅格",
+      "font_class": "lay-grid-container-dom",
+      "unicode": "e60b",
+      "unicode_decimal": 58891
+    },
+    {
+      "icon_id": "32006386",
+      "name": "net-alert-dom",
+      "font_class": "net-alert-dom",
+      "unicode": "e607",
+      "unicode_decimal": 58887
+    },
+    {
+      "icon_id": "32003327",
+      "name": "ele-popconfirm-dom",
+      "font_class": "net-popconfirm-dom",
+      "unicode": "e611",
+      "unicode_decimal": 58897
+    },
+    {
+      "icon_id": "31666564",
+      "name": "大纲面板_流程历史(签章)",
+      "font_class": "print-sheet-dom",
+      "unicode": "e606",
+      "unicode_decimal": 58886
+    },
+    {
+      "icon_id": "31545144",
+      "name": "横向步骤条",
+      "font_class": "h-steps-dom",
+      "unicode": "e604",
+      "unicode_decimal": 58884
+    },
+    {
+      "icon_id": "31545104",
+      "name": "纵向步骤条",
+      "font_class": "v-steps-dom",
+      "unicode": "e603",
+      "unicode_decimal": 58883
+    },
+    {
+      "icon_id": "31543914",
+      "name": "标签1",
+      "font_class": "tag-dom",
+      "unicode": "e601",
+      "unicode_decimal": 58881
+    },
+    {
+      "icon_id": "31503380",
+      "name": "大纲面板_图片视频回显",
+      "font_class": "multiImg-echo-dom",
+      "unicode": "e605",
+      "unicode_decimal": 58885
+    },
+    {
+      "icon_id": "31005922",
+      "name": "大纲-步骤条_步骤条",
+      "font_class": "step-dom",
+      "unicode": "e602",
+      "unicode_decimal": 58882
+    },
+    {
+      "icon_id": "30482496",
+      "name": "大纲_引用组件",
+      "font_class": "placeholder-dom",
+      "unicode": "e63e",
+      "unicode_decimal": 58942
+    },
+    {
+      "icon_id": "31761972",
+      "name": "大纲_栅格-copy",
+      "font_class": "form-grid-dom",
+      "unicode": "e8b8",
+      "unicode_decimal": 59576
+    },
+    {
+      "icon_id": "29971995",
+      "name": "大纲_左右",
+      "font_class": "multi-column-dom",
+      "unicode": "e62d",
+      "unicode_decimal": 58925
+    },
+    {
+      "icon_id": "29971996",
+      "name": "大纲_栅格",
+      "font_class": "grid-container-dom",
+      "unicode": "e62e",
+      "unicode_decimal": 58926
+    },
+    {
+      "icon_id": "29022724",
+      "name": "页面展示",
+      "font_class": "pageView-dom",
+      "unicode": "e8b7",
+      "unicode_decimal": 59575
+    },
+    {
+      "icon_id": "28913102",
+      "name": "折叠面板大纲图标",
+      "font_class": "collapse-dom",
+      "unicode": "e8b6",
+      "unicode_decimal": 59574
+    },
+    {
+      "icon_id": "28253644",
+      "name": "大纲_流程图",
+      "font_class": "flow-chart-dom",
+      "unicode": "e8ad",
+      "unicode_decimal": 59565
+    },
+    {
+      "icon_id": "27285673",
+      "name": "大纲_按钮",
+      "font_class": "btn-dom",
+      "unicode": "e8a0",
+      "unicode_decimal": 59552
+    },
+    {
+      "icon_id": "27285674",
+      "name": "大纲_表单",
+      "font_class": "xform-dom",
+      "unicode": "e8a1",
+      "unicode_decimal": 59553
+    },
+    {
+      "icon_id": "26476412",
+      "name": "大纲_数据库组件",
+      "font_class": "database-dom",
+      "unicode": "e88b",
+      "unicode_decimal": 59531
+    },
+    {
+      "icon_id": "26476413",
+      "name": "大纲_restful组件",
+      "font_class": "RESTful-dom",
+      "unicode": "e88c",
+      "unicode_decimal": 59532
+    },
+    {
+      "icon_id": "26380652",
+      "name": "下拉树",
+      "font_class": "tree-select-dom",
+      "unicode": "e889",
+      "unicode_decimal": 59529
+    },
+    {
+      "icon_id": "25556360",
+      "name": "大纲_下一环节",
+      "font_class": "node-select-dom",
+      "unicode": "e87a",
+      "unicode_decimal": 59514
+    },
+    {
+      "icon_id": "25556361",
+      "name": "大纲_意见文本",
+      "font_class": "opinion-text-dom",
+      "unicode": "e87b",
+      "unicode_decimal": 59515
+    },
+    {
+      "icon_id": "25556362",
+      "name": "大纲_指定审批人",
+      "font_class": "candidate-select-dom",
+      "unicode": "e87c",
+      "unicode_decimal": 59516
+    },
+    {
+      "icon_id": "25556364",
+      "name": "大纲_组织机构树",
+      "font_class": "tree-organization-dom",
+      "unicode": "e87e",
+      "unicode_decimal": 59518
+    },
+    {
+      "icon_id": "25556831",
+      "name": "大纲_人员选择",
+      "font_class": "user-multi-dom",
+      "unicode": "e87f",
+      "unicode_decimal": 59519
+    },
+    {
+      "icon_id": "23314568",
+      "name": "大纲_依附组件（表单验证）",
+      "font_class": "form-item-dom",
+      "unicode": "e7f6",
+      "unicode_decimal": 59382
+    },
+    {
+      "icon_id": "22886501",
+      "name": "大纲_富文本编辑器",
+      "font_class": "rich-text-dom",
+      "unicode": "e7d2",
+      "unicode_decimal": 59346
+    },
+    {
+      "icon_id": "22886502",
+      "name": "大纲_vxe表格",
+      "font_class": "vxe-table-dom",
+      "unicode": "e7d3",
+      "unicode_decimal": 59347
+    },
+    {
+      "icon_id": "22886503",
+      "name": "大纲_附件上传",
+      "font_class": "att-upload-dom",
+      "unicode": "e7d4",
+      "unicode_decimal": 59348
+    },
+    {
+      "icon_id": "22886504",
+      "name": "大纲_附件回显",
+      "font_class": "att-echo-dom",
+      "unicode": "e7d5",
+      "unicode_decimal": 59349
+    },
+    {
+      "icon_id": "22886476",
+      "name": "大纲_工作流_意见回显",
+      "font_class": "comment-echo-dom",
+      "unicode": "e7d1",
+      "unicode_decimal": 59345
+    },
+    {
+      "icon_id": "20473784",
+      "name": "大纲_图表_雷达图(1)",
+      "font_class": "echart-radar-dom",
+      "unicode": "e705",
+      "unicode_decimal": 59141
+    },
+    {
+      "icon_id": "20272293",
+      "name": "大纲_布局_水平线",
+      "font_class": "hr-dom",
+      "unicode": "e6b6",
+      "unicode_decimal": 59062
+    },
+    {
+      "icon_id": "20272294",
+      "name": "大纲_流程_选择参与者",
+      "font_class": "participant-input-dom",
+      "unicode": "e6b7",
+      "unicode_decimal": 59063
+    },
+    {
+      "icon_id": "20272295",
+      "name": "大纲_流程_驳回节点",
+      "font_class": "reject-node-dom",
+      "unicode": "e6b8",
+      "unicode_decimal": 59064
+    },
+    {
+      "icon_id": "20272296",
+      "name": "大纲_数据展示_可编辑表格",
+      "font_class": "edit-table-dom",
+      "unicode": "e6b9",
+      "unicode_decimal": 59065
+    },
+    {
+      "icon_id": "20272297",
+      "name": "大纲_流程_流程历史",
+      "font_class": "workflow-table-dom",
+      "unicode": "e6ba",
+      "unicode_decimal": 59066
+    },
+    {
+      "icon_id": "20272298",
+      "name": "大纲_图表_面积图",
+      "font_class": "area-blue-dom",
+      "unicode": "e6bb",
+      "unicode_decimal": 59067
+    },
+    {
+      "icon_id": "20272299",
+      "name": "大纲_图文_二级标题",
+      "font_class": "sub-title-dom",
+      "unicode": "e6bc",
+      "unicode_decimal": 59068
+    },
+    {
+      "icon_id": "20272300",
+      "name": "大纲_图文_文字链接",
+      "font_class": "link-dom",
+      "unicode": "e6bd",
+      "unicode_decimal": 59069
+    },
+    {
+      "icon_id": "20272301",
+      "name": "大纲_图表_柱状图",
+      "font_class": "echart-bar-dom",
+      "unicode": "e6be",
+      "unicode_decimal": 59070
+    },
+    {
+      "icon_id": "20272302",
+      "name": "大纲_注释_箭头",
+      "font_class": "arrow-dom",
+      "unicode": "e6bf",
+      "unicode_decimal": 59071
+    },
+    {
+      "icon_id": "20272303",
+      "name": "大纲_表单_财务计数",
+      "font_class": "accounting-num-dom",
+      "unicode": "e6c0",
+      "unicode_decimal": 59072
+    },
+    {
+      "icon_id": "20272304",
+      "name": "大纲_图文_人脸识别",
+      "font_class": "people-count-dom",
+      "unicode": "e6c1",
+      "unicode_decimal": 59073
+    },
+    {
+      "icon_id": "20272305",
+      "name": "大纲_表单_单图片上传",
+      "font_class": "upload-img-dom",
+      "unicode": "e6c2",
+      "unicode_decimal": 59074
+    },
+    {
+      "icon_id": "20272306",
+      "name": "大纲_表单_标签",
+      "font_class": "label-dom",
+      "unicode": "e6c3",
+      "unicode_decimal": 59075
+    },
+    {
+      "icon_id": "20272307",
+      "name": "大纲_图文_图片",
+      "font_class": "img-dom",
+      "unicode": "e6c4",
+      "unicode_decimal": 59076
+    },
+    {
+      "icon_id": "20272308",
+      "name": "大纲_表单_计数器",
+      "font_class": "counter-dom",
+      "unicode": "e6c5",
+      "unicode_decimal": 59077
+    },
+    {
+      "icon_id": "20272309",
+      "name": "大纲_数据展示_树",
+      "font_class": "tree-dom",
+      "unicode": "e6c6",
+      "unicode_decimal": 59078
+    },
+    {
+      "icon_id": "20272310",
+      "name": "大纲_图表_饼图",
+      "font_class": "echart-pie-dom",
+      "unicode": "e6c7",
+      "unicode_decimal": 59079
+    },
+    {
+      "icon_id": "20272311",
+      "name": "大纲_表单_多文件上传",
+      "font_class": "mutify-upload-dom",
+      "unicode": "e6c8",
+      "unicode_decimal": 59080
+    },
+    {
+      "icon_id": "20272312",
+      "name": "大纲_表单_复选框",
+      "font_class": "checkbox-dom",
+      "unicode": "e6c9",
+      "unicode_decimal": 59081
+    },
+    {
+      "icon_id": "20272313",
+      "name": "大纲_表单_多选框",
+      "font_class": "multi-choice-dom",
+      "unicode": "e6ca",
+      "unicode_decimal": 59082
+    },
+    {
+      "icon_id": "20272314",
+      "name": "大纲_表单_日期选择",
+      "font_class": "date-picker-item-dom",
+      "unicode": "e6cb",
+      "unicode_decimal": 59083
+    },
+    {
+      "icon_id": "20272315",
+      "name": "大纲_表单_多行文本",
+      "font_class": "textarea-dom",
+      "unicode": "e6cc",
+      "unicode_decimal": 59084
+    },
+    {
+      "icon_id": "20272316",
+      "name": "大纲_数据展示_数据表格",
+      "font_class": "table-dom",
+      "unicode": "e6cd",
+      "unicode_decimal": 59085
+    },
+    {
+      "icon_id": "20272317",
+      "name": "大纲_图文_一级标题",
+      "font_class": "main-title-dom",
+      "unicode": "e6ce",
+      "unicode_decimal": 59086
+    },
+    {
+      "icon_id": "20272318",
+      "name": "大纲_表单_下拉框",
+      "font_class": "select-dom",
+      "unicode": "e6cf",
+      "unicode_decimal": 59087
+    },
+    {
+      "icon_id": "20272319",
+      "name": "大纲_布局_tab页",
+      "font_class": "tab-dom",
+      "unicode": "e6d0",
+      "unicode_decimal": 59088
+    },
+    {
+      "icon_id": "20272321",
+      "name": "大纲_表单_单行文本",
+      "font_class": "input-item-dom",
+      "unicode": "e6d2",
+      "unicode_decimal": 59090
+    },
+    {
+      "icon_id": "20272322",
+      "name": "大纲_布局_弹出层",
+      "font_class": "dialog-dom",
+      "unicode": "e6d3",
+      "unicode_decimal": 59091
+    },
+    {
+      "icon_id": "20272323",
+      "name": "大纲_图表_折线图",
+      "font_class": "echart-line-dom",
+      "unicode": "e6d4",
+      "unicode_decimal": 59092
+    },
+    {
+      "icon_id": "20272324",
+      "name": "大纲_表单_元件表单",
+      "font_class": "form-dom",
+      "unicode": "e6d5",
+      "unicode_decimal": 59093
+    },
+    {
+      "icon_id": "20272325",
+      "name": "大纲_表单_数据选择",
+      "font_class": "input-item-select-dom",
+      "unicode": "e6d6",
+      "unicode_decimal": 59094
+    },
+    {
+      "icon_id": "20272326",
+      "name": "大纲_注释_注释",
+      "font_class": "note-dom",
+      "unicode": "e6d7",
+      "unicode_decimal": 59095
+    },
+    {
+      "icon_id": "20272327",
+      "name": "大纲_表单_单选框组",
+      "font_class": "radio-group-dom",
+      "unicode": "e6d8",
+      "unicode_decimal": 59096
+    },
+    {
+      "icon_id": "20272328",
+      "name": "大纲_布局_面板",
+      "font_class": "panel-dom",
+      "unicode": "e6d9",
+      "unicode_decimal": 59097
+    },
+    {
+      "icon_id": "20272329",
+      "name": "大纲_表单_单文件上传",
+      "font_class": "single-upload-dom",
+      "unicode": "e6da",
+      "unicode_decimal": 59098
+    },
+    {
+      "icon_id": "20272330",
+      "name": "大纲_表单_复选框组",
+      "font_class": "checkbox-group-dom",
+      "unicode": "e6db",
+      "unicode_decimal": 59099
+    },
+    {
+      "icon_id": "20272331",
+      "name": "大纲_布局_垂直线",
+      "font_class": "vr-dom",
+      "unicode": "e6dc",
+      "unicode_decimal": 59100
+    },
+    {
+      "icon_id": "20272332",
+      "name": "大纲_表单_隐藏域",
+      "font_class": "hidden-dom",
+      "unicode": "e6dd",
+      "unicode_decimal": 59101
+    },
+    {
+      "icon_id": "20272333",
+      "name": "大纲_布局_区域",
+      "font_class": "area-dom",
+      "unicode": "e6de",
+      "unicode_decimal": 59102
+    },
+    {
+      "icon_id": "20272334",
+      "name": "大纲_表单_文本",
+      "font_class": "text-dom",
+      "unicode": "e6df",
+      "unicode_decimal": 59103
+    },
+    {
+      "icon_id": "20272335",
+      "name": "大纲_表单_数字组件",
+      "font_class": "number-dom",
+      "unicode": "e6e0",
+      "unicode_decimal": 59104
+    },
+    {
+      "icon_id": "20272336",
+      "name": "大纲_布局_动态面板",
+      "font_class": "dynamic-dom",
+      "unicode": "e6e1",
+      "unicode_decimal": 59105
+    },
+    {
+      "icon_id": "20272337",
+      "name": "大纲_表单_多图片上传",
+      "font_class": "upload-imgs-dom",
+      "unicode": "e6e2",
+      "unicode_decimal": 59106
+    },
+    {
+      "icon_id": "20272338",
+      "name": "大纲_流程_选择转办人",
+      "font_class": "consignor-input-dom",
+      "unicode": "e6e3",
+      "unicode_decimal": 59107
+    },
+    {
+      "icon_id": "20272339",
+      "name": "大纲_布局_滚动区域",
+      "font_class": "scroll-area-dom",
+      "unicode": "e6e4",
+      "unicode_decimal": 59108
+    },
+    {
+      "icon_id": "20295965",
+      "name": "大纲_图表_外环内饼图",
+      "font_class": "nestedPies-dom",
+      "unicode": "e6e9",
+      "unicode_decimal": 59113
+    },
+    {
+      "icon_id": "20295966",
+      "name": "大纲(手机端)_表单_定位组件",
+      "font_class": "gps-ionic-dom",
+      "unicode": "e6ea",
+      "unicode_decimal": 59114
+    },
+    {
+      "icon_id": "20295968",
+      "name": "大纲_图表_折线柱图",
+      "font_class": "lineBar-dom",
+      "unicode": "e6ec",
+      "unicode_decimal": 59116
+    },
+    {
+      "icon_id": "20295969",
+      "name": "大纲_图表_玫瑰图",
+      "font_class": "rose-dom",
+      "unicode": "e6ed",
+      "unicode_decimal": 59117
+    },
+    {
+      "icon_id": "20295970",
+      "name": "大纲(手机端)_表单_开关",
+      "font_class": "switch-dom",
+      "unicode": "e6ee",
+      "unicode_decimal": 59118
+    },
+    {
+      "icon_id": "20295971",
+      "name": "大纲_图表_条形图",
+      "font_class": "echart-strip-shape-dom",
+      "unicode": "e6ef",
+      "unicode_decimal": 59119
+    },
+    {
+      "icon_id": "20295972",
+      "name": "大纲(手机端)_布局_列表",
+      "font_class": "list-dom",
+      "unicode": "e6f0",
+      "unicode_decimal": 59120
+    },
+    {
+      "icon_id": "20296041",
+      "name": "大纲_图表_环图",
+      "font_class": "doughnut-dom",
+      "unicode": "e6f2",
+      "unicode_decimal": 59122
+    },
+    {
+      "icon_id": "20296042",
+      "name": "大纲_其他_加载中",
+      "font_class": "icon-loading-dom",
+      "unicode": "e6f3",
+      "unicode_decimal": 59123
+    },
+    {
+      "icon_id": "20296043",
+      "name": "大纲_数据展示_树形表格",
+      "font_class": "tree-table-dom",
+      "unicode": "e6f4",
+      "unicode_decimal": 59124
+    },
+    {
+      "icon_id": "20296044",
+      "name": "大纲_图表_数据看板",
+      "font_class": "gauge-dom",
+      "unicode": "e6f5",
+      "unicode_decimal": 59125
+    },
+    {
+      "icon_id": "20296045",
+      "name": "大纲_图文_图标",
+      "font_class": "icon-dom",
+      "unicode": "e6f6",
+      "unicode_decimal": 59126
+    },
+    {
+      "icon_id": "20296046",
+      "name": "大纲_工业互联网_3D展示",
+      "font_class": "3D-show-dom",
+      "unicode": "e6f7",
+      "unicode_decimal": 59127
+    },
+    {
+      "icon_id": "20296047",
+      "name": "大纲_流程_下一节点",
+      "font_class": "flow-select-dom",
+      "unicode": "e6f8",
+      "unicode_decimal": 59128
+    },
+    {
+      "icon_id": "20296048",
+      "name": "大纲_工业互联网_模拟量",
+      "font_class": "temperature-humidity-dom",
+      "unicode": "e6f9",
+      "unicode_decimal": 59129
+    },
+    {
+      "icon_id": "20296049",
+      "name": "大纲_工业互联网_摄像头",
+      "font_class": "camera-dom",
+      "unicode": "e6fa",
+      "unicode_decimal": 59130
+    },
+    {
+      "icon_id": "20296050",
+      "name": "大纲_流程_会签条件",
+      "font_class": "countersign-dom",
+      "unicode": "e6fb",
+      "unicode_decimal": 59131
+    },
+    {
+      "icon_id": "20296060",
+      "name": "大纲_图表_多数据看板",
+      "font_class": "echart-multi-guage-dom",
+      "unicode": "e702",
+      "unicode_decimal": 59138
+    }
+  ]
+}

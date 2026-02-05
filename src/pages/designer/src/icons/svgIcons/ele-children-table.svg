@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="40px" height="40px" viewBox="0 0 40 40" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+    <title>子表</title>
+    <defs>
+        <linearGradient x1="50%" y1="-6.11764706%" x2="50%" y2="100%" id="linearGradient-1">
+            <stop stop-color="#FFD883" offset="0%"></stop>
+            <stop stop-color="#FF9F38" offset="51.0799691%"></stop>
+            <stop stop-color="#F57200" offset="100%"></stop>
+        </linearGradient>
+        <linearGradient x1="50%" y1="-3.72976192%" x2="50%" y2="100%" id="linearGradient-2">
+            <stop stop-color="#BCC8D5" offset="0%"></stop>
+            <stop stop-color="#99A8B8" offset="100%"></stop>
+        </linearGradient>
+        <linearGradient x1="50%" y1="0%" x2="50%" y2="100%" id="linearGradient-3">
+            <stop stop-color="#006EE8" offset="0%"></stop>
+            <stop stop-color="#2999FF" offset="28%"></stop>
+            <stop stop-color="#7FD6FF" offset="100%"></stop>
+            <stop stop-color="#82D8FF" offset="100%"></stop>
+        </linearGradient>
+    </defs>
+    <g id="子表" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd">
+        <g id="组件图标_纵向间距-副本">
+            <rect id="矩形" x="0" y="0" width="40" height="40"></rect>
+            <path d="M34,20 L34,19 L28,19 L28,14 L27,14 L27,19 L21,19 L21,14 L20,14 L20,19 L14,19 L14,20 L20,20 L20,25 L14,25 L14,26 L20,26 L20,31 L21,31 L21,26 L27,26 L27,31 L28,31 L28,26 L34,26 L34,25 L28,25 L28,20 L34,20 Z M27,25 L21,25 L21,20 L27,20 L27,25 Z" id="形状" fill="url(#linearGradient-1)" fill-rule="nonzero"></path>
+            <path d="M13,7 L5,7 L5,32 L35,32 L35,7 L13,7 Z M6,8 L13,8 L13,13 L6,13 L6,8 Z M6,31 L6,14 L13,14 L13,31 L6,31 Z M34,31 L14,31 L14,14 L34,14 L34,31 Z M14,13 L14,8 L34,8 L34,13 L14,13 Z" id="形状" fill="url(#linearGradient-2)" fill-rule="nonzero"></path>
+            <path d="M34,14 L34,31 L14,31 L14,14 L34,14 M35,13 L13,13 L13,32 L35,32 L35,13 Z" id="形状" fill="url(#linearGradient-3)" fill-rule="nonzero"></path>
+        </g>
+    </g>
+</svg>

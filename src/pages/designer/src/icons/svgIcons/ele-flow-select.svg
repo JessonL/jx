@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 40 40" class="design-iconfont">
+  <defs>
+    <linearGradient x1="50%" y1="136%" x2="50%" y2="-63%" id="lsfnu1bf3a">
+      <stop stop-color="#F57200" offset="0%"/>
+      <stop stop-color="#FF992F" offset="52%"/>
+      <stop stop-color="#FF9F38" offset="55%"/>
+      <stop stop-color="#FFD883" offset="100%"/>
+    </linearGradient>
+    <linearGradient x1="50%" y1="100%" x2="50%" y2="0%" id="2oo6xva0eb">
+      <stop stop-color="#006EE9" offset="0%"/>
+      <stop stop-color="#299AFF" offset="25%"/>
+      <stop stop-color="#83C4FF" offset="100%"/>
+    </linearGradient>
+    <linearGradient x1="104.363636%" y1="50%" x2="-77.6363636%" y2="50%" id="nwsuhhipic">
+      <stop stop-color="#006EE9" offset="0%"/>
+      <stop stop-color="#299AFF" offset="25%"/>
+      <stop stop-color="#83C4FF" offset="100%"/>
+    </linearGradient>
+  </defs>
+  <g fill="none" fill-rule="evenodd">
+    <path d="M32,15 C34.7614237,15 37,17.2385763 37,20 C37,22.7614237 34.7614237,25 32,25 C29.2385763,25 27,22.7614237 27,20 C27.0376541,17.2543243 29.2543243,15.0376541 32,15 L32,15 Z" fill="url(#lsfnu1bf3a)" fill-rule="nonzero"/>
+    <path d="M4,20 C4,22.7614237 6.23857625,25 9,25 C11.7614237,25 14,22.7614237 14,20 C14,17.2385763 11.7614237,15 9,15 C6.23857625,15 4,17.2385763 4,20 Z" fill="url(#2oo6xva0eb)" fill-rule="nonzero"/>
+    <path fill="url(#nwsuhhipic)" d="M23 18L26 20 23 22 23 21 15 21 15 19 23 19z"/>
+  </g>
+</svg>

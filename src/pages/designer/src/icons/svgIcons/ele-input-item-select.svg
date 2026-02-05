@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 40 40" class="design-iconfont">
+  <defs>
+    <linearGradient x1="50%" y1="100%" x2="50%" y2="0%" id="i9866kex4a">
+      <stop stop-color="#99A8B8" offset="0%"/>
+      <stop stop-color="#BCC8D5" offset="100%"/>
+    </linearGradient>
+    <linearGradient x1="50%" y1="136.885953%" x2="50%" y2="-138.978629%" id="wdexuo5pvb">
+      <stop stop-color="#F57200" offset="0%"/>
+      <stop stop-color="#FF992F" offset="51.6744974%"/>
+      <stop stop-color="#FF9F38" offset="54.6939714%"/>
+      <stop stop-color="#FFD883" offset="100%"/>
+    </linearGradient>
+    <linearGradient x1="0%" y1="50%" x2="152.929853%" y2="50%" id="f3uvkybzic">
+      <stop stop-color="#006EE8" offset="0%"/>
+      <stop stop-color="#2999FF" offset="25%"/>
+      <stop stop-color="#82D8FF" offset="100%"/>
+    </linearGradient>
+    <linearGradient x1="0%" y1="50%" x2="152.929853%" y2="50%" id="l9qlx88v0d">
+      <stop stop-color="#006EE8" offset="0%"/>
+      <stop stop-color="#2999FF" offset="25%"/>
+      <stop stop-color="#82D8FF" offset="100%"/>
+    </linearGradient>
+    <linearGradient x1="50%" y1="136.885953%" x2="50%" y2="-138.978629%" id="tkaeqk12pe">
+      <stop stop-color="#F57200" offset="0%"/>
+      <stop stop-color="#FF992F" offset="51.6744974%"/>
+      <stop stop-color="#FF9F38" offset="54.6939714%"/>
+      <stop stop-color="#FFD883" offset="100%"/>
+    </linearGradient>
+  </defs>
+  <g fill-rule="nonzero" fill="none">
+    <path d="M6,30 L34,30 L34,10 L6,10 L6,30 Z M33,29 L7,29 L7,11 L33,11 L33,29 Z" fill="url(#i9866kex4a)"/>
+    <path fill="url(#wdexuo5pvb)" d="M13.375 15L10.875 17.667 9.625 16.333 9 17 10.25 18.333 10.875 19 11.5 18.333 14 15.667z"/>
+    <path fill="url(#f3uvkybzic)" d="M15 15H29.999000000000002V19H15z"/>
+    <path fill="url(#l9qlx88v0d)" d="M15 22H30V26H15z"/>
+    <path d="M10.3333333,26 L11.6666667,26 C12.4026667,26 13,25.4026667 13,24.6666667 L13,23.3333333 C13,22.5973333 12.4026667,22 11.6666667,22 L10.3333333,22 C9.59733333,22 9,22.5973333 9,23.3333333 L9,24.6666667 C9,25.4026667 9.59733333,26 10.3333333,26" fill="url(#tkaeqk12pe)"/>
+  </g>
+</svg>

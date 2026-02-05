@@ -1,0 +1,138 @@
+.jxdn-button.el-button {
+  font-size: 14px;
+  height: 30px;
+  box-sizing: border-box;
+  font-weight: normal;
+  padding: 0 16px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  background-color: #fff;
+
+  &--default {
+    border-color: var(--pre-borderColor, var(--c-borderColor, #d5d9dc));
+    color: var(--pre-subTxtColor, var(--c-subTxtColor, #667171));
+    background-color: #fff;
+    &:focus {
+      border-color: var(--pre-borderColor, var(--c-borderColor, #d5d9dc));
+      color: var(--pre-subTxtColor, var(--c-subTxtColor, #667171));
+      background-color: #fff;
+    }
+    &:hover {
+      background-color: var(--pre-lightColor, var(--c-lightColor, #e6f7ff));
+      border-color: var(--pre-mouseEnterColor, var(--c-mouseEnterColor, #36a8ff));
+      color: var(--pre-mouseEnterColor, var(--c-mouseEnterColor, #36a8ff));
+    }
+    &:active {
+      background-color: var(--pre-lightColor, var(--c-lightColor, #e6f7ff));
+      border-color: var(--pre-keyDownColor, var(--c-keyDownColor, #006cd9));
+      color: var(--pre-keyDownColor, var(--c-keyDownColor, #006cd9));
+    }
+  }
+  &--plain {
+    border-color: var(--pre-themeColor, var(--c-themeColor, #0d8eff));
+    color: var(--pre-themeColor, var(--c-themeColor, #0d8eff));
+    background-color: #fff;
+    &:focus {
+      border-color: var(--pre-themeColor, var(--c-themeColor, #0d8eff));
+      color: var(--pre-themeColor, var(--c-themeColor, #0d8eff));
+      background-color: #fff;
+    }
+    &:hover {
+      background-color: var(--pre-lightColor, var(--c-lightColor,#e9f4ff));
+      border-color: var(--pre-mouseEnterColor, var(--c-mouseEnterColor, #36a8ff));
+      color: var(--pre-mouseEnterColor, var(--c-mouseEnterColor, #0861a5));
+    }
+    &:active {
+      background-color: #fff;
+      border-color: var(--pre-keyDownColor, var(--c-keyDownColor, #006cd9));
+      color: var(--pre-keyDownColor, var(--c-keyDownColor, #006cd9));
+    }
+  }
+  &--primary {
+    background-color: var(--pre-themeColor, var(--c-themeColor, #0d8eff));
+    border-color: var(--pre-themeColor, var(--c-themeColor, #0d8eff));
+    &:focus,
+    &:hover {
+      background-color: var(--pre-mouseEnterColor, var(--c-mouseEnterColor, #36a8ff));
+      border-color: var(--pre-mouseEnterColor, var(--c-mouseEnterColor, #36a8ff));
+    }
+    &:active {
+      background-color: var(--pre-keyDownColor, var(--c-keyDownColor, #006cd9));
+      border-color: var(--pre-keyDownColor, var(--c-keyDownColor, #006cd9));
+    }
+  }
+}
+
+// 通用弹窗样式
+.jxdn-el-dialog__wrapper{
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  // 小弹窗
+  .jxdn-el-dialog.small-dialog {
+    width: 694px;
+    height: 521px;
+  }
+  // 中弹窗
+  .jxdn-el-dialog.middle-dialog {
+    width: 970px;
+    height: 544px;
+  }
+  // 大弹窗
+  .jxdn-el-dialog.large-dialog {
+    min-width: 970px;
+    min-height: 544px;
+    width: 75%;
+    height: 84%;
+  }
+  .jxdn-el-dialog {
+    margin: 0!important;
+    border: 1px solid #F1F2F3;
+    box-shadow: 0 15px 50px 0 #00000033;
+    border-radius: 4px;
+    .el-dialog__header {
+      height: 36px;
+      background-color: var(--c-dialogTitleBg, #f9fafa);
+      border-radius: 4px 4px 0 0;
+      padding: 0 16px;
+      display: flex;
+      align-items: center;
+      .el-dialog__title {
+        font-weight: 600;
+        font-size: 14px;
+        color: var(--c-mainTxtColor, #505960);
+      }
+      .el-dialog__headerbtn {
+        top: 10px;
+        right: 16px;
+        i {
+          color: var(--c-placeholderIconColor, #C2C7CC);
+        }
+      }
+      .el-dialog__headerbtn:hover i {
+        color: var(--c-themeColor, #0D8EFF);
+      }
+    }
+    .el-dialog__body {
+      padding: 0;
+      height: calc(100% - 36px);
+      .content {
+        height: 100%;
+      }
+    }
+    .body {
+      box-sizing: border-box;
+      background-color: var(--c-whiteColor, #fff);
+      height: calc(100% - 62px);
+      padding: 16px 16px 0;
+    }
+    .foot {
+      box-sizing: border-box;
+      text-align: right;
+      background-color: var(--c-whiteColor, #fff);
+      height: 62px;
+      padding: 16px;
+    }
+  }
+}

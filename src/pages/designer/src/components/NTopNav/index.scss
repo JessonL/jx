@@ -1,0 +1,69 @@
+.n-top {
+  &-nav {
+    width: 100%;
+    display: flex;
+    // 左侧返回
+    &-left {
+      width: 30vw;
+    }
+    // 中间切换
+    &-center {
+      flex: 1;
+      display: flex;
+      justify-content: center;
+    }
+    // 右侧按钮
+    &-right {
+      width: 30vw;
+      display: flex;
+      align-items: center;
+      justify-content: flex-end;
+      padding-right: 24px;
+    }
+  }
+  &-tab {
+    height: var(--n-header-height);
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: flex;
+    font-size: 16px;
+    color: #333651;
+    width: 480px;
+    justify-content: center;
+    &-item {
+      padding: 0;
+      margin: 0;
+      height:var(--n-header-height);
+      text-align: center;
+      line-height: var(--n-header-height);
+      position: relative;
+      width: 64px;
+      margin: 0 28px;
+      cursor: pointer;
+      transition: display 0.15s ease-in;
+
+      &::after {
+        content: '';
+        width: 100%;
+        height: 3px;
+        display: none;
+        background-color: var(--n-themeColor);
+        position: absolute;
+        bottom: 0;
+      }
+
+      &:hover {
+        color: #333;
+      }
+      &.active {
+        color: var(--n-themeColor);
+        font-weight: bold;
+        &::after {
+          display: block;
+        }
+      }
+
+    }
+  }
+}

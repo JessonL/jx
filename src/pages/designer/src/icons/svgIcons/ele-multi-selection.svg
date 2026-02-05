@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 40 40" class="design-iconfont">
+  <defs>
+    <linearGradient x1="50.125%" y1="107.590909%" x2="50.125%" y2="-20.4090909%" id="wh6x2pq2r__upol0srfma">
+      <stop stop-color="#006EE8" offset="0%"/>
+      <stop stop-color="#2999FF" offset="25%"/>
+      <stop stop-color="#82D8FF" offset="100%"/>
+    </linearGradient>
+    <linearGradient x1="50%" y1="136.75%" x2="50%" y2="-139.25%" id="wh6x2pq2r__5shzdx2xrb">
+      <stop stop-color="#F57200" offset="0%"/>
+      <stop stop-color="#FF992F" offset="52%"/>
+      <stop stop-color="#FF9F38" offset="55%"/>
+      <stop stop-color="#FFD883" offset="100%"/>
+    </linearGradient>
+    <linearGradient x1="35040%" y1="-88797.25%" x2="35140%" y2="-88797.25%" id="wh6x2pq2r__3g5m9lk6rc">
+      <stop stop-color="#F57200" offset="0%"/>
+      <stop stop-color="#FF992F" offset="52%"/>
+      <stop stop-color="#FF9F38" offset="55%"/>
+      <stop stop-color="#FFD883" offset="100%"/>
+    </linearGradient>
+    <linearGradient x1="4%" y1="50.3333333%" x2="137%" y2="50.3333333%" id="wh6x2pq2r__q0gvyy4k8d">
+      <stop stop-color="#F57200" offset="0%"/>
+      <stop stop-color="#FF992F" offset="52%"/>
+      <stop stop-color="#FF9F38" offset="55%"/>
+      <stop stop-color="#FFD883" offset="100%"/>
+    </linearGradient>
+    <linearGradient x1="39420%" y1="-100329.667%" x2="39520%" y2="-100329.667%" id="wh6x2pq2r__66dyza4pme">
+      <stop stop-color="#F57200" offset="0%"/>
+      <stop stop-color="#FF992F" offset="52%"/>
+      <stop stop-color="#FF9F38" offset="55%"/>
+      <stop stop-color="#FFD883" offset="100%"/>
+    </linearGradient>
+    <linearGradient x1="2.5%" y1="50.3333333%" x2="124.5%" y2="50.3333333%" id="wh6x2pq2r__3uf6n3ecqf">
+      <stop stop-color="#006EE8" offset="0%"/>
+      <stop stop-color="#2999FF" offset="49%"/>
+      <stop stop-color="#82D8FF" offset="100%"/>
+    </linearGradient>
+  </defs>
+  <g fill-rule="nonzero" fill="none">
+    <path d="M36,9 L36,31 L4,31 L4,9 L36,9 Z M25,10 L5,10 L5,30 L25,30 L25,10 Z M33,19 L28,19 L30.5,22 L33,19 Z" fill="url(#wh6x2pq2r__upol0srfma)"/>
+    <path fill="url(#wh6x2pq2r__5shzdx2xrb)" d="M11.38 12L8.88 14.67 7.62 13.33 7 14 8.25 15.33 8.88 16 9.5 15.33 12 12.67z"/>
+    <path fill="url(#wh6x2pq2r__3g5m9lk6rc)" d="M11.38 18L8.88 20.67 7.62 19.33 7 20 8.25 21.33 8.88 22 9.5 21.33 12 18.67z"/>
+    <path fill="url(#wh6x2pq2r__q0gvyy4k8d)" d="M13 13H23V16H13z"/>
+    <path fill="url(#wh6x2pq2r__66dyza4pme)" d="M13 19H23V22H13z"/>
+    <path d="M23,25 L23,28 L13,28 L13,25 L23,25 Z M10,25 C10.55,25 11,25.45 11,26 L11,27 C11,27.55 10.55,28 10,28 L8,28 C7.45,28 7,27.55 7,27 L7,26 C7,25.45 7.45,25 8,25 L10,25 Z" fill="url(#wh6x2pq2r__3uf6n3ecqf)"/>
+  </g>
+</svg>

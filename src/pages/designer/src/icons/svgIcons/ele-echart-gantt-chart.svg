@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 40 40" class="design-iconfont">
+  <defs>
+    <linearGradient x1="50%" y1="100%" x2="50%" y2="0%" id="81hv6plno__8h161c4qaa">
+      <stop stop-color="#99A8B8" offset="0%"/>
+      <stop stop-color="#BCC8D5" offset="100%"/>
+    </linearGradient>
+    <linearGradient x1="0%" y1="50%" x2="100%" y2="50%" id="81hv6plno__0ecwslmjmb">
+      <stop stop-color="#006EE9" offset="0%"/>
+      <stop stop-color="#3FAAFF" offset="100%"/>
+    </linearGradient>
+    <linearGradient x1="0%" y1="50%" x2="100%" y2="50%" id="81hv6plno__f1xh0raccc">
+      <stop stop-color="#F57200" offset="0%"/>
+      <stop stop-color="#FF992F" offset="25%"/>
+      <stop stop-color="#FFD883" offset="100%"/>
+    </linearGradient>
+    <linearGradient x1="0%" y1="50%" x2="100%" y2="50%" id="81hv6plno__jlfapss7od">
+      <stop stop-color="#006EE9" offset="0%"/>
+      <stop stop-color="#3FAAFF" offset="100%"/>
+    </linearGradient>
+  </defs>
+  <g fill-rule="nonzero" fill="none">
+    <path d="M33,9 L33,31 L7,31 L7,9 L33,9 M34,8 L6,8 L6,32 L34,32 L34,8 L34,8 Z" fill="url(#81hv6plno__8h161c4qaa)"/>
+    <path fill="url(#81hv6plno__0ecwslmjmb)" d="M21 12H31V15H21z"/>
+    <path fill="url(#81hv6plno__f1xh0raccc)" d="M9 18H24V21H9z"/>
+    <path fill="url(#81hv6plno__jlfapss7od)" d="M16 24H29V27H16z"/>
+  </g>
+</svg>

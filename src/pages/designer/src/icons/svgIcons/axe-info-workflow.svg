@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="16px" height="16px" viewBox="0 0 16 16" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+    <defs>
+        <linearGradient x1="49.9966667%" y1="-13.5333333%" x2="49.9966667%" y2="99.9966667%" id="linearGradient-1">
+            <stop stop-color="#D7C9FF" offset="0%"></stop>
+            <stop stop-color="#8E66FF" offset="100%"></stop>
+        </linearGradient>
+    </defs>
+    <g id="页面-1" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd">
+        <g id="资源面板交互" transform="translate(-156.000000, -468.000000)">
+            <g id="默认样式" transform="translate(100.000000, 50.000000)">
+                <g id="资源面板" transform="translate(0.000000, 50.000000)">
+                    <g id="编组" transform="translate(0.000000, 87.000000)">
+                        <g id="资源+大纲/列表项备份-3" transform="translate(56.000000, 280.000000)">
+                            <g id="资源面板图标_工作流-04" transform="translate(0.000000, 1.000000)">
+                                <rect id="矩形_2_" x="0" y="0" width="16" height="16"></rect>
+                                <polygon id="形状结合备份-3" fill="url(#linearGradient-1)" points="14 2 14 5 5 5 5 4 3 4 3 7 6.878 7 8.5 5.379 10.121 7 14 7 14 13 11 13 11 14 2 14 2 11 11 11 11 12 13 12 13 8 10.121 8 8.5 9.621 6.878 8 2 8 2 3 5 3 5 2"></polygon>
+                            </g>
+                        </g>
+                    </g>
+                </g>
+            </g>
+        </g>
+    </g>
+</svg>

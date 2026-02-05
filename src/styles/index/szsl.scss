@@ -1,0 +1,176 @@
+// ------------------树-------------
+.lcdp-tree.el-tree {background: transparent;z-index: 1;height:100%}
+.lcdp-tree .el-tree-node__expand-icon {font-size: 12px;color: #878787 !important;}
+.lcdp-tree .el-tree-node__label {width: calc(100% - 45px);white-space: nowrap;overflow: hidden;text-overflow: ellipsis;color: #324558;font-size: 14px;}
+.lcdp-tree .el-tree-node__content {height: 36px;margin-bottom: 0 !important;width: 100%;}
+.lcdp-tree .el-tree-node__content > .el-tree-node__expand-icon {padding: 6px;}
+.lcdp-tree .el-tree-node__label span {display: inline-block;width: 100%;white-space: nowrap;overflow: hidden;text-overflow: ellipsis;}
+.lcdp-tree .el-tree-node.is-expanded > .el-tree-node__children {max-width: 100%;} // 原来,新的css样式去掉了float: left。原因：去掉.el-tree-node__content中的float元素后，导致子节点无法选中，所以一同去掉float
+
+.lcdp-tree .el-checkbox__input.is-disabled.is-indeterminate .el-checkbox__inner::before {background-color: #fff;border-color: #fff;}
+.lcdp-tree .el-tree__drop-indicator {@include background(color3);}
+
+// ---------------el-tree 左树右表-------------
+.app-container>.el-col {height: 100%;padding: 10px 20px 20px;overflow: hidden;}
+.tree-box.el-col-6 {overflow: hidden;}
+.app-container .tree-box {height: 100%;background-color: #FAFAFA;padding:0 23px 22px;border-radius: 5px 0 0 5px;border-left: 1px solid #E4EBF1;border-right: 1px solid #E4EBF1;}
+
+.split-container .el-row .tree-right-box{width: 19%;background: #f6fbff;border-radius: 2px 0px 0px 2px;transition: all 0.2s}
+.split-container .el-row.spread-tree .tree-right-box{width: 28.5%}
+.split-container .el-row.flod-tree .tree-right-box{width: 0%;position: absolute;z-index: 10;height: calc(100% - 32px);margin-top: 32px;background-color: rgba(255, 255, 255, 0)}
+.split-container .el-row.flod-tree .tree-filter{display: none}
+//左树折叠后鼠标悬浮样式
+.split-container .el-row.flod-tree.over-tree .tree-right-box{width: 19%;}
+.split-container .el-row.flod-tree.over-tree .tree-filter{display: block}
+.split-container .el-row.flod-tree .tree-right-box .tree-wrap,
+.split-container .el-row.flod-tree.over-tree .tree-right-box .tree-wrap{height: calc(100% - 74px);box-shadow: -8px 0px 16px 0px rgba(18,29,106,0.20);border-radius: 0px 8px 8px 0px;}
+.split-container .el-row.flod-tree .mouseover,
+.split-container .el-row.flod-tree.over-tree .mouseover{bottom: -58px;left: 0;position: absolute;}
+
+//新版左树
+.tree-right-box .tree-wrap{position: relative}
+.tree-right-box .tree-wrap .tree-structure{width: 100%;padding-right: 0;}
+.tree-right-box .tree-node-info{width: max-content}
+.tree-right-box .tree-node-info .node-label {white-space: unset;overflow: hidden;text-overflow: unset;width: unset;max-width: unset;padding-right: 0;}
+@media screen and (max-width: 1600px) {
+  .tree-right-box .tree-node-info .node-label{width: unset !important;max-width: unset !important;}
+}
+.tree-right-box .lcdp-tree.el-tree{width: max-content;min-width: 100%}
+.tree-right-box .lcdp-tree .el-tree-node{width: max-content;min-width: 100%;}
+.tree-right-box .lcdp-tree >.el-tree-node{padding-right: 24px;padding-left: 24px;}
+.tree-right-box .lcdp-tree .el-tree-node__content{width: max-content;min-width: 100%;margin-right: 8px;}
+.tree-right-box .custom-tree-node{width: unset}
+.tree-right-box .lcdp-tree .el-tree-node.is-expanded > .el-tree-node__children{max-width: unset}
+.tree-right-box .tree-toggle-box{position: absolute;bottom: 0;width: 100%;}
+.tree-right-box .tree-toggle-box .icon-box{width: fit-content;margin-left: auto;padding: 6px 16px 16px 0;}
+.tree-right-box .tree-toggle-box .icon-box .icon-item{width: 20px;height: 20px;margin-left: 16px;background: #d9edff;@include border(border5);border-radius: 50%;opacity: 0.8;@include color(color3);cursor: pointer;}
+.tree-right-box .tree-toggle-box .icon-box .icon-item:hover{background: #2794F8;border: 0;color:#FFFFFF!important;}
+.tree-right-box .tree-toggle-box .icon-box .icon-item i{font-size: 9px;}
+.tree-right-box .lcdp-tree .el-tree-node__content > .el-tree-node__expand-icon{margin-left: 0!important;}
+
+.tree-leaf.resource,.tree-leaf.user,.tree-leaf.role,.tree-leaf.staff,.tree-leaf.menu,.tree-leaf.dict{float: left;width:0;}
+.tree-leaf.user:before,.tree-leaf.role:before,.tree-leaf.staff:before,.tree-leaf.menu:before,.tree-leaf.dict:before {position: relative;display: inline-block;content:"";top: -15px;left:-12px;width:1px;height: 30px;margin-right: 9px;border-left: 1px dotted #C8C8C8;}
+.tree-leaf.user:after,.tree-leaf.role:after,.tree-leaf.staff:after,.tree-leaf.menu:after,.tree-leaf.dict:after {position: relative;display: inline-block;content:"";top: -15px;left: -20px;width:10px;height: 1px;border-bottom: 1px dotted #C8C8C8;}
+.tree-leaf.user:before,.tree-leaf.role:before {position: relative;display: inline-block;content:"";top: -15px;left:-11px;width:1px;height: 30px;margin-right: 9px;border-left: 1px dotted #C8C8C8;}
+.tree-leaf.user:after,.tree-leaf.role:after {position: relative;display: inline-block;content:"";top: -15px;left: -19px;width:10px;height: 1px;border-bottom: 1px dotted #C8C8C8;}
+.tree-leaf.resource:before {position: relative;display: inline-block;content:"";top: -15px;left:-13px;width:1px;height: 30px;margin-right: 9px;border-left: 1px dotted #C8C8C8;}
+.tree-leaf.resource:after {position: relative;display: inline-block;content:"";top: -15px;left: -20px;width:10px;height: 1px;border-bottom: 1px dotted #C8C8C8;}
+.tree-box .el-input {margin: 0 0 15px;}
+.tree-box .el-input .el-input__inner {border-radius: 4px;border: 1px solid #C0C4CC;}
+.tree-auto{height: calc(100% - 70px);overflow: auto}
+
+/* --------------左树右表页面 公共-------------*/
+.split-container-title{opacity: 1;font-size: 16px;font-weight: 400;text-align: left;color: #878787;border-bottom: 1px solid #EAEAEA;padding: 10px 24px;background: #fff;}
+.split-container .el-row,.split-container .el-col{height:100%;background: #FFFFFF}
+
+.tree-wrap{height:100%;background: #fafcfe;opacity: 1;padding-top: 16px} // 新版ui
+.tree-wrap .abs-input {margin-bottom:20px}
+.tree-wrap .tree-filter{padding: 0 0 15px;}
+.tree-wrap .tree-structure{/*height: calc(100% - 100px);*/height:calc(100% - 91px);background-color:#FAFCFE;border-radius:4px;overflow-y: auto;overflow-x: hidden;padding: 4px 13.8% 10px 0}
+@media screen and (max-width: 1600px) {
+  .tree-wrap .tree-structure{overflow-x: hidden !important;}
+}
+.tree-right .title-form {height: 35px;line-height: 35px;margin-bottom: 15px;color: #525458;font-weight: bold;padding: 0 0 0 8px;box-shadow: 0 5px 5px -5px #e1e1e1;}
+.box-form{height: calc(100% - 50px);overflow-y: auto;}
+
+.el-form-item--mini.el-form-item,.tab-box .el-form-item--small.el-form-item {margin-bottom: 24px;}
+/*-----------------左树右表-左树部分公共样式--------------*/
+.lcdp-tree .el-tree-node__expand-icon.is-leaf:before { content: '';display: inline-block;width: 12px;}
+.menu-dialog .lcdp-tree .el-tree-node__expand-icon.is-leaf:before { content: '';display: inline-block;width: 12px;}
+.lcdp-tree .el-tree-node__children.is-current .el-tree-node__expand-icon.is-leaf:before { content: ''}
+.lcdp-tree .is-current > .el-tree-node__content .node-label {@include color(color3);}
+.lcdp-tree .el-tree-node__content:hover .node-label { @include color(color1); @include border_color(border-color1);}
+
+//.lcdp-tree .el-tree-node__content:hover {background: #F5F5F5;/*border-radius: 0px 18px 18px 0px;*/border-radius: 4px;}
+.lcdp-tree .el-tree--highlight-current .el-tree-node.is-current > .el-tree-node__content {opacity: 1;background: #dbeeff;/*border-radius: 0px 18px 18px 0px;*/border-radius: 4px;}
+.lcdp-tree .el-tree-node__content:hover .tree-icon-right,
+.lcdp-tree .is-current.more-btn>.el-tree-node__content .tree-icon-right{visibility: visible} //鼠标移入显示更多选项
+.lcdp-tree .el-tree-node:focus>.el-tree-node__content{background: #FAFAFA;} // 修改树点击左侧展开图标时的默认样式（当前操作的树节点的样式）
+.lcdp-tree .el-tree-node {position: relative;}
+.lcdp-tree .el-button .btn-edit{float: left; width: auto; height: 24px; line-height: 22px;background: rgba(221, 255, 255, 0.87)}
+/*-----------------左树右表-右表部分公共样式--------------*/
+.tree-right .tree-right-title{margin-bottom: 15px;height: 35px;line-height: 35px;font-size: 16px;font-weight: bold;color: rgba(82,84,88,1);}
+.tree-right .tree-right-body{height:calc(100% - 45px);overflow: auto;}
+.tree-right .tree-filter{width: 33%}
+.tree-right .el-tabs .el-tree{height:calc(100% - 15px);overflow-y: auto;overflow-x: hidden;}
+.tree-right .el-tabs .have-filter .el-tree{height:calc(100% - 65px)}
+.tree-right .tab-box .el-tabs__content {height: calc(100% - 41px);overflow-y: hidden;}
+.tree-right .el-form-item__content .el-input,
+.tree-right .el-form-item__content .el-textarea,
+.tree-right .el-form-item__content .el-select{width: 100%;}
+.tree-right .el-form {height: calc(100% - 42px);margin-bottom:6px;}
+.tree-right  .btn-bottom-tree,.tree-right  .btn-bottom {text-align: center}
+.tree-right .padding-top-table {width: 100%;margin-right: -24px;overflow: auto;padding:0;height: 100%}
+.padding-top-table {height: calc(100% - 32px);width: 100%;margin-right: -24px;overflow: auto;padding: 0px 24px 20px 0;}
+/*-----------------左树右表-左树右表-右表部分公共样式--------------*/
+.inner-right .el-tabs .el-tree {height: auto !important;}
+.inner-right .el-tabs .el-tab-pane .inner-res-tree {height: calc(100% - 45px) !important;}
+.inner-right .el-tabs .tree-structure .el-tree {height: calc(100% - 42px) !important;}
+.inner-right .el-tabs .el-tab-pane {overflow-y: auto; overflow-x: hidden;}
+.inner-right .el-tabs .edit-tab-pane {padding-bottom: 40px}
+.innerFitHeight .el-dialog__body {padding: 0 20px;}
+
+// ----------------角色树图标--------
+.role-tree .tree-node-icon {background: url("~@/assets/img/tree_img/dept.png") no-repeat center;}
+.role-tree .tree-node-icon.role {background: url("~@/assets/img/tree_img/role.png") no-repeat center;}
+// 组织树图标
+.organ-tree .tree-node-icon {background: url("~@/assets/img/tree_img/dept.png") no-repeat center;}
+
+// ----------------人员树图标--------------
+.staff-tree .tree-node-icon {background: url("~@/assets/img/tree_img/dept.png") no-repeat center;}
+.staff-tree .tree-node-icon.staff {background: url("~@/assets/img/tree_img/staff.png") no-repeat center;}
+.staff-tree .tree-node-icon.user {background: url("~@/assets/img/tree_img/staff.png") no-repeat center;}
+.staff-tree .tree-node-icon.role {background: url("~@/assets/img/tree_img/staff.png") no-repeat center;}
+
+/* ---------------列表查询页面 公共--------------*/
+
+.el-pagination__sizes .el-input__icon{line-height: 24px;height: 24px!important;}
+
+.table-title{margin-bottom:12px;height:32px;line-height: 32px;font-weight:bold}
+
+// 树图标样式
+.tree-node-info .tree-icon{float: left;margin:5px 8px 0 5px;vertical-align: middle;fill: currentColor;overflow: hidden;font-size: 16px;}
+.tree-node-info .tree-icon-right{/*margin: 7px 8px 0 0;*/width: 16px;height: 36px;line-height:36px;vertical-align: middle;fill: currentColor;overflow: hidden;font-size: 11px;visibility: hidden;text-align: center} // 树条目右侧更多图片
+.tree-node-info .el-dropdown{float: right;} // 树条目右侧更多图片
+
+/*-------------人员选择树----------*/
+.lcdp-user-tree.el-tree--highlight-current .el-tree-node.is-current > .el-tree-node__content .tree-icon-right{visibility: visible}
+.lcdp-user-tree .tree-icon-right{float: right;font-size:16px;vertical-align: middle;fill: currentColor;overflow: hidden;visibility: hidden;@include color(color3)}
+.lcdp-user-tree.el-tree--highlight-current .el-tree-node.is-current > .el-tree-node__content{@include background_color(background_color15);@include color(color3);border-radius: 4px;}
+.lcdp-user-tree .el-tree-node__content:hover{background-color: #F5F5F5;}
+.lcdp-user-tree .tree-node-text{font-size: 14px;font-weight: 400;color: #4a4c66;white-space: nowrap;overflow: hidden;text-overflow: ellipsis;}
+.lcdp-user-tree .custom-tree-node{margin-right: 16px;line-height: 36px}
+
+//转移树
+.transferTree .el-tree-node .custom-tree-node{line-height: unset}
+
+/*-------------列表操作列下拉菜单样式--------*/
+.operation-dropdown{margin: 0!important;padding:2px 0px 2px 0px;}
+.operation-dropdown .el-dropdown-menu__item{width: available;border-radius: 4px;padding: 0 32px 0 18px;}
+.operation-dropdown .el-dropdown-menu__item i{margin-right: 0;}
+.operation-dropdown .popper__arrow,.popper__arrow::after{display: none;}
+.operation-dropdown .el-dropdown-menu__item:not(.is-disabled):hover, .el-dropdown-menu__item:focus{background: #e9f4fe;color: #2794F8;}
+.three-points{margin-top: 12px!important;}
+.lcdp-table .el-dropdown>i{color: #4A4C66;cursor: pointer}
+.lcdp-table .el-dropdown>i:hover{@include color(color3)}
+
+//----------------------删除弹框------------
+.lcdp-message.el-message-box{width: 468px;border-radius: 0;box-shadow: 0px 5px 50px 0px rgba(18,29,106,0.20);padding-bottom: 16px; }
+.lcdp-message .el-message-box__header{padding: 24px;padding-bottom: 0}
+.lcdp-message .el-message-box__title span{font-size: 16px;font-weight: 500;color: #545672;display: flex;align-items: center;}
+.lcdp-message .el-message-box__title span:before{content: "\E7A5";font-family: "font_family" !important;font-size: 30px;font-style: normal;-webkit-font-smoothing: antialiased;color: #FFB31B;margin-right: 12px;}
+.lcdp-message .el-message-box__status.el-icon-warning{display: none}
+.lcdp-message .el-message-box__content{padding: 6px 24px 18px 68px;font-size: 14px;font-weight: 400;color: #A7A7A7 !important;}
+.lcdp-message .el-message-box__content .el-message-box__container{min-height: 40px;}
+.lcdp-message .el-message-box__status + .el-message-box__message{padding: 0;word-break: break-all;}
+.lcdp-message .el-message-box__status + .el-message-box__message p{line-height: 17px}
+.lcdp-message .el-message-box__status + .el-message-box__message .msg-highlight{color: #FF4D4F}
+.lcdp-message .el-message-box__btns{padding: 0 24px;display: flex;justify-content: flex-end;}
+.lcdp-message .dialog-save.dialog-grade-save{min-width: 80px}
+.el-message--success { min-width: 100px; }
+.el-message--error { min-width: 100px; }
+.el-message--warning { min-width: 100px; }
+.el-message--info { min-width: 100px; }
+
+// 导出导入记录样式
+.lcdp-dialog .el-dialog .el-dialog__body .table-filter {padding-bottom: 8px !important;}

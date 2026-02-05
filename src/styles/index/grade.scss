@@ -1,0 +1,115 @@
+// 本公共样式只适用于分级管理员在门户的组织机构、用户维护、角色维护页面
+.grade-class {
+    .tree-table-layout {
+        .tree-right-box .tree-wrapper .tree-node-info {
+            // 左侧树节点图标
+            .tree-icon {
+                line-height: 1.5;
+            }
+        }
+    }
+    // 重置按钮
+    .btn-reset {
+        min-width: 60px;
+        width: auto;
+        height: 32px;
+        line-height: 32px;
+        padding: 0 16px;
+        border-radius: 2px;
+        color: #2794F8 !important;
+        border: 1px solid #2794F8 !important;
+        background: #FFFFFF;
+
+        &:hover {
+            border: 1px solid #54AAF8;
+            color: #54AAF8;
+            background-color: #e9f4fe
+        }
+    }
+
+    // 树节点
+    .tree-node-info .node-label {
+        float: left;
+        height: 34px;
+        padding-right: 22px;
+        font-size: 14px;
+        color: #4a4c66;
+        font-weight: 400;
+        line-height: 34px;
+        // white-space: nowrap;
+        // overflow: hidden;
+        // text-overflow: ellipsis;
+        width: unset;
+        max-width: unset;
+    }
+
+    // 排序树保存按钮
+    .dialog-save {
+        min-width: 60px;
+        width: auto;
+        height: 32px;
+        line-height: 10px;
+        text-align: center;
+        font-size: 14px;
+        border-radius: 2px;
+        box-shadow: none;
+        margin-left: 0 ;
+        padding: 0 14px;
+        color: #FFFFFF;
+        border: 1px solid #2794F8;
+        background-color: #2794F8;
+
+
+        &:hover {
+            background: #54AAF8;
+            border: 1px solid #54aaf8;
+        }
+    }
+
+    // 主按钮
+    .btn-search {
+        min-width: 60px;
+        width: auto;
+        height: 32px;
+        line-height: 32px;
+        padding: 0 16px;
+        border-radius: 2px;
+        font-size: 14px;
+        color: #FFFFFF;
+        border: 1px solid #2794F8;
+        background: #2794F8;
+
+        &:focus {
+            color: #FFFFFF;
+            border: 1px solid #2794F8;
+            background: #2794F8;
+        }
+
+        &:hover {
+            background: #54aaf8;
+        }
+
+        &:active {
+            background-color: #2281d9;
+        }
+    }
+    .grade-select{
+        .el-select {
+            margin-top: 0;
+        }
+        .el-input__icon {
+            line-height: 32px;
+        }
+        .el-input__inner {
+            &:hover, &:focus {
+            border-color: #2794F8;
+            }
+
+        }
+    }
+    .custom-tree-node .tree-node-info .tree-icon .svg-icon{
+        fill: var(--c-themeColor);
+    }
+
+
+}

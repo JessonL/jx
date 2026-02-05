@@ -1,0 +1,20 @@
+@font-face {
+  font-family: "noCode"; /* Project id 4771763 */
+  src: url('iconfont.woff2?t=1733484291309') format('woff2'),
+       url('iconfont.woff?t=1733484291309') format('woff'),
+       url('iconfont.ttf?t=1733484291309') format('truetype'),
+       url('iconfont.svg?t=1733484291309#noCode') format('svg');
+}
+
+.noCode {
+  font-family: "noCode" !important;
+  font-size: 16px;
+  font-style: normal;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+.ele-system-secrecy-add:before {
+  content: "\e601";
+}
+

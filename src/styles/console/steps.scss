@@ -1,0 +1,100 @@
+.el-steps.el-steps--vertical {
+
+  padding: 16px;
+
+  .el-step.is-vertical {
+
+    .el-step__main {
+      .el-step__title.is-success,.el-step__title.is-process{
+        color: #545672;
+        font-weight: unset;
+      }
+    }
+
+    .el-step__head {
+
+      //步骤线
+      .el-step__line {
+        top: 29px;
+        bottom: 4px;
+        width: 1px;
+        background-color: #CCCCCC;
+      }
+
+      // 步骤图标
+      .el-step__icon {
+        width: 22px;
+        height: 22px;
+        background: #FFF;
+        border: 1px solid #CCC;
+
+        .el-step__icon-inner {
+          color: #CCC;
+          font-family: PingFangSC-Regular;
+          font-weight: 400;
+        }
+      }
+
+      // 执行成功的步骤
+      &.is-success, &.is-finish {
+        .el-step__icon {
+          border:1px solid #2794F8;
+
+          // 图标
+          .el-step__icon-inner {
+            color: #2794F8;
+          }
+        }
+        // 步骤线
+        .el-step__line{
+          background: #2794F8 !important;
+          .el-step__line-inner{
+            border-color: #2794F8;
+            border-style: unset;
+          }
+        }
+      }
+
+      &.is-finish,&.is-process  {
+
+        .el-step__icon {
+          background: #2794F8;
+          border: 1px solid #2794F8;
+
+          .el-step__icon-inner {
+            color: #fff;
+          }
+        }
+      }
+
+      &.is-wait {
+        .el-step__line {
+          background-color: #CCCCCC !important;
+        }
+        .el-step__icon {
+          color: #CCCCCC;
+        }
+      }
+
+
+    }
+
+    //步骤内容
+    .el-step__main {
+      padding-left: 5px;
+      .el-step__title {
+        font-size: 14px;
+        color: #CCC;
+
+        &.is-finish {
+          color: #545672;
+        }
+      }
+
+    }
+  }
+  .el-step__line-inner {
+    border-width: 0 !important;
+}
+
+}

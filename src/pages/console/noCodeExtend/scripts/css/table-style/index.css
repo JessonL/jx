@@ -1,0 +1,26 @@
+
+
+
+/* 表格隔行背景色 */
+.jxd_additional .jxd_ins_hTableV1.default .__h_table_container .toolbar .left .el-button.el-button--default:not(.is-disabled) {
+  color: #fff;
+}
+/* 表格隔行背景色 */
+.jxd_additional .jxd_ins_hTableV1.default .__h_table_container .toolbar .left .el-button {
+  background-color: var(--c-themeColor);
+  min-width: 70px;
+}
+
+.jxd_additional .jxd_ins_hTableV1.default .__h_table_container .toolbar .left .el-button--default:not(.is-disabled):hover {
+  background: #52a9f9!important;
+  border-color: #52a9f9!important;
+  color: #FFFFFF!important;
+}
+
+.el-button--primary:active {
+  background: #2385df;
+  border-color: #2385df;
+  color: #FFFFFF;
+  outline: none;
+}
+

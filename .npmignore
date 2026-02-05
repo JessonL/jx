@@ -1,0 +1,5 @@
+# 空 ignore 文件
+# 此文件用于覆盖 .gitignore 来解决 npm 8.x (node 16.x) 环境下，子目录下项目执行 npm publish 受外层项目 .npmignore/.gitignore 文件影响，导致发 npm 包时丢失 dist 文件的 bug
+# 详情参考：
+#   1. [npm 8.x (node 16.x) 此 BUG 引入的版本](https://github.com/npm/npm-packlist/commit/839e6e8b13dc8c5ec14fab79509649d081c3ef54)
+#   2. [npm 10.x (node 18.x) 此 BUG 解决的版本](https://github.com/npm/npm-packlist/blob/v8.0.2/CHANGELOG.md#600-2022-09-21)

@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 40 40" class="design-iconfont">
+  <defs>
+    <linearGradient x1="0%" y1="50%" x2="100%" y2="50%" id="6omyd52s1__tcmr4hv9ya">
+      <stop stop-color="#006EE9" offset="0%"/>
+      <stop stop-color="#3FAAFF" offset="100%"/>
+    </linearGradient>
+    <linearGradient x1="0%" y1="50%" x2="100%" y2="50%" id="6omyd52s1__wubmganjsb">
+      <stop stop-color="#006EE9" offset="0%"/>
+      <stop stop-color="#3FAAFF" offset="100%"/>
+    </linearGradient>
+    <linearGradient x1="-1.13207547%" y1="50.4293706%" x2="99.8656604%" y2="50.4293706%" id="6omyd52s1__k3imxh969c">
+      <stop stop-color="#F57200" offset="0%"/>
+      <stop stop-color="#FF992F" offset="100%"/>
+    </linearGradient>
+    <linearGradient x1=".13283582%" y1="49.5706294%" x2="100%" y2="49.5706294%" id="6omyd52s1__a39lf7jscd">
+      <stop stop-color="#F57200" offset="0%"/>
+      <stop stop-color="#FF992F" offset="100%"/>
+    </linearGradient>
+    <linearGradient x1="50%" y1="0%" x2="50%" y2="100%" id="6omyd52s1__w5udhldgge">
+      <stop stop-color="#BCC8D5" offset="0%"/>
+      <stop stop-color="#99A8B8" offset="99.76%"/>
+    </linearGradient>
+  </defs>
+  <g fill-rule="nonzero" fill="none">
+    <path fill="url(#6omyd52s1__tcmr4hv9ya)" d="M12 11H27V14H12z"/>
+    <path fill="url(#6omyd52s1__tcmr4hv9ya)" d="M12 17H27V20H12z"/>
+    <path fill="url(#6omyd52s1__wubmganjsb)" d="M12 23H20V26H12z"/>
+    <path d="M4.225,8.425 C3.425,9.225 2.225,9.225 1.425,8.425 C0.625,7.625 0.625,6.425 1.425,5.625 L2.825,4.225 C3.625,3.425 4.825,3.425 5.625,4.225 C5.725,4.325 5.825,4.525 5.925,4.625 L6.625,3.925 C6.525,3.825 6.425,3.625 6.325,3.525 C5.225,2.425 3.325,2.425 2.225,3.525 L0.825,4.925 C-0.275,6.025 -0.275,7.925 0.825,9.025 C1.925,10.125 3.825,10.125 4.925,9.025 L5.225,8.725 L4.525,8.025 L4.225,8.425 Z" fill="url(#6omyd52s1__k3imxh969c)" transform="translate(21.075 23.075)"/>
+    <path d="M9.025,0.825 C7.925,-0.275 6.025,-0.275 4.925,0.825 L4.625,1.125 L5.325,1.825 L5.625,1.525 C6.425,0.725 7.625,0.725 8.425,1.525 C9.225,2.325 9.225,3.525 8.425,4.325 L7.025,5.725 C6.225,6.525 5.025,6.525 4.225,5.725 C4.125,5.625 4.025,5.425 3.925,5.325 L3.225,5.925 C3.325,6.025 3.425,6.225 3.525,6.325 C4.625,7.425 6.525,7.425 7.625,6.325 L9.025,4.925 C10.225,3.825 10.225,1.925 9.025,0.825 Z" fill="url(#6omyd52s1__a39lf7jscd)" transform="translate(21.075 23.075)"/>
+    <path fill="url(#6omyd52s1__w5udhldgge)" d="M19 31L10 31 10 8 29 8 29 21 30 21 30 7 9 7 9 32 19 32z"/>
+  </g>
+</svg>

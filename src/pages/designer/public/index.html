@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width,initial-scale=1.0">
+    <!-- <link rel="stylesheet" type="text/css" id="indexClass"
+      href="<%= process.env.VUE_APP_HUSSAR_DEFAULT_API %>/themeConfig/getThemeConfigCss.css?themeId=&type=<%= process.env.VUE_APP_PAGE_TYPE %>" charset="utf-8"> -->
+    <!-- 使用浏览器默认图标 -->
+    <link rel="icon" id="js-favicon" href="data:,">
+    <link rel="stylesheet" href="<%=process.env.NODE_ENV==='development'?'/':''%>fonts/jxdGodAxe/iconfont.css">
+    <link rel="stylesheet" href="<%=process.env.NODE_ENV==='development'?'/':''%>fonts/ionicIcon/iconfont.css">
+    <link rel="stylesheet" href="<%=process.env.NODE_ENV==='development'?'/':''%>fonts/Frame2021/iconfont.css">
+    <link rel="stylesheet" href="<%=process.env.NODE_ENV==='development'?'/':''%>fonts/axeIcons/iconfont.css">
+    <link rel="stylesheet" href="<%=process.env.NODE_ENV==='development'?'/':''%>fonts/jxdIcon/iconfont.css">
+    <link rel="stylesheet" href="<%=process.env.NODE_ENV==='development'?'/':''%>fonts/ScriptCore/iconfont.css">
+    <link rel="stylesheet" href="<%=process.env.NODE_ENV==='development'?'/':''%>fonts/NoCodeIcon/iconfont.css">
+    <link rel="stylesheet" href="<%=process.env.NODE_ENV==='development'?'/':''%>fonts/TFRightPanel/iconfont.css">
+    <link rel="stylesheet" href="<%=process.env.NODE_ENV==='development'?'/':''%>fonts/TFPublic/iconfont.css">
+    <link rel="stylesheet" href="<%=process.env.NODE_ENV==='development'?'/':''%>fonts/jxdCommonIcon/iconfont.css">
+    <link rel="stylesheet" href="<%=process.env.NODE_ENV==='development'?'/':''%>fonts/BpmIcon/iconfont.css">
+    <link rel="stylesheet" href="<%=process.env.NODE_ENV==='development'?'/':''%>fonts/NocodeBtnIcon/iconfont.css">
+    <link rel="stylesheet" href="<%=process.env.NODE_ENV==='development'?'/':''%>fonts/noCode/iconfont.css">
+    <!-- <link rel="stylesheet" href="api/license/${process.env.VUE_APP_HUSSAR_LICENSE_CSS_NAME}"> -->
+    <link rel="stylesheet" href="<%= process.env.VUE_APP_HUSSAR_DEFAULT_API %>/license/license.168802.css">
+    <% for (var i in htmlWebpackPlugin.options.cdn && htmlWebpackPlugin.options.cdn.js) { %>
+      <script type="text/javascript" src="<%= htmlWebpackPlugin.options.cdn.js[i] %>"></script>
+      <% } %>
+    <!-- <script src="vue2.6.14.js"></script> -->
+    <!-- <script src="api/license/${process.env.VUE_APP_HUSSAR_LICENSE_JS_NAME}"></script> -->
+    <script src="<%= process.env.VUE_APP_HUSSAR_DEFAULT_API %>/license/license.a4c236.js"></script>
+
+    <script src="<%=process.env.NODE_ENV==='development'?'/':''%>fonts/jxdGodAxe/iconfont.js"></script>
+    <script src="<%=process.env.NODE_ENV==='development'?'/':''%>fonts/ionicIcon/iconfont.js"></script>
+    <script src="<%=process.env.NODE_ENV==='development'?'/':''%>fonts/Frame2021/iconfont.js"></script>
+    <script src="<%=process.env.NODE_ENV==='development'?'/':''%>fonts/axeIcons/iconfont.js"></script>
+    <script src="<%=process.env.NODE_ENV==='development'?'/':''%>fonts/jxdIcon/iconfont.js"></script>
+    <script src="<%=process.env.NODE_ENV==='development'?'/':''%>fonts/ScriptCore/iconfont.js"></script>
+    <script src="<%=process.env.NODE_ENV==='development'?'/':''%>fonts/NoCodeIcon/iconfont.js"></script>
+    <script src="<%=process.env.NODE_ENV==='development'?'/':''%>fonts/TFRightPanel/iconfont.js"></script>
+    <script src="<%=process.env.NODE_ENV==='development'?'/':''%>fonts/TFPublic/iconfont.js"></script>
+    <script src="<%=process.env.NODE_ENV==='development'?'/':''%>fonts/jxdCommonIcon/iconfont.js"></script>
+    <script src="<%=process.env.NODE_ENV==='development'?'/':''%>fonts/BpmIcon/iconfont.js"></script>
+    <script src="<%=process.env.NODE_ENV==='development'?'/':''%>fonts/NocodeBtnIcon/iconfont.js"></script>
+    <script src="<%=process.env.NODE_ENV==='development'?'/':''%>fonts/noCode/iconfont.js"></script>
+    <title>可视化设计器</title>
+</head>
+
+<body class="jxd_additional lcdp_axe">
+  <noscript>
+    <strong>We're sorry but <%= htmlWebpackPlugin.options.title %> doesn't work properly without JavaScript enabled.
+        Please enable it to continue.</strong>
+  </noscript>
+  <div id="app"></div>
+  <!-- built files will be auto injected -->
+</body>
+
+</html>

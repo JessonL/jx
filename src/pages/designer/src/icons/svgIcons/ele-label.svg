@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 40 40" class="design-iconfont">
+  <defs>
+    <linearGradient x1="50.0018768%" y1="97.39%" x2="50.0018768%" y2="-19.98%" id="y16g21liga">
+      <stop stop-color="#006EE8" offset="0%"/>
+      <stop stop-color="#2999FF" offset="25%"/>
+      <stop stop-color="#82D8FF" offset="100%"/>
+    </linearGradient>
+    <linearGradient x1="-20.96%" y1="50%" x2="123.93%" y2="50%" id="ctuvyz1hpb">
+      <stop stop-color="#F57200" offset="0%"/>
+      <stop stop-color="#FF992F" offset="51.67%"/>
+      <stop stop-color="#FF9F38" offset="54.69%"/>
+      <stop stop-color="#FFD883" offset="100%"/>
+    </linearGradient>
+  </defs>
+  <g fill-rule="nonzero" fill="none">
+    <path d="M23,27.272 L23,28 L15.088,28 L15.088,27.272 L17.156,27.056 L15.745,22.941 L10.411,22.941 L9.137,26.994 L11.313,27.272 L11.313,28 L5.001,28 L5.001,27.272 L6.922,27.015 L12.156,12 L15.568,12 L21.137,27.076 L23,27.272 Z M15.481,21.191 L12.952,14.894 L10.628,21.191 L15.481,21.191 Z" fill="url(#y16g21liga)"/>
+    <path fill="url(#ctuvyz1hpb)" d="M24 25H34V28H24z"/>
+  </g>
+</svg>

@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 40 40" class="design-iconfont">
+  <defs>
+    <linearGradient x1="50%" y1="134.206842%" x2="50%" y2="-7.18052632%" id="almie2uxca">
+      <stop stop-color="#99A8B8" offset="0%"/>
+      <stop stop-color="#BCC8D5" offset="68.79%"/>
+    </linearGradient>
+    <linearGradient x1="50%" y1="100%" x2="50%" y2="-15.4888889%" id="k68njhkdmb">
+      <stop stop-color="#006EE8" offset="0%"/>
+      <stop stop-color="#2999FF" offset="48.88%"/>
+      <stop stop-color="#82D8FF" offset="91.96%"/>
+    </linearGradient>
+    <linearGradient x1="50%" y1="152.455%" x2="50%" y2="-37.705%" id="a6btzdific">
+      <stop stop-color="#F57200" offset="0%"/>
+      <stop stop-color="#FF992F" offset="51.67%"/>
+      <stop stop-color="#FF9F38" offset="54.69%"/>
+      <stop stop-color="#FFD883" offset="100%"/>
+    </linearGradient>
+    <linearGradient x1="50%" y1="100%" x2="50%" y2="0%" id="yi09ilu0od">
+      <stop stop-color="#99A8B8" offset="0%"/>
+      <stop stop-color="#BCC8D5" offset="100%"/>
+    </linearGradient>
+  </defs>
+  <g fill-rule="nonzero" fill="none">
+    <path fill="url(#almie2uxca)" d="M33 29L33 11 21 11 21 10 34 10 34 29z"/>
+    <path d="M24,20 L19,16 L14,20 L16,20 L16,24 C16,24.552 17.448,25 18,25 L20,25 C20.552,25 22,24.552 22,24 L22,20 L24,20 Z" fill="url(#k68njhkdmb)"/>
+    <path d="M24,25 C23.999,25.549 23.142,25.999 22.5,26 L15.5,26 C14.858,25.999 14.001,25.549 14,25 L14,24 L12,24 L12,25 C12.001,26.648 13.572,27.999 15.5,28 L22.5,28 C24.428,27.999 25.999,26.648 26,25 L26,24 L24,24 L24,25 Z" fill="url(#a6btzdific)"/>
+    <path d="M30.038,13 L18.5,13 L18.5,10.913 C18.5,10.409 18.07,10 17.538,10 L6.962,10 C6.43,10 6,10.409 6,10.913 L6,12.739 C6,12.909 6,13.482 6,13.652 L6,30.087 C6,30.591 6.43,31 6.962,31 L30.039,31 C30.57,31 31,30.591 31,30.087 L31,14 C31,13.496 30.57,13 30.038,13 Z M30.038,30 L6.962,30 L6.962,15.524 L6.962,13.714 L6.962,12.81 L6.962,11 L17.539,11 L17.539,12.81 L17.539,14 L30.039,14 L30.039,30 L30.038,30 Z" fill="url(#yi09ilu0od)"/>
+  </g>
+</svg>

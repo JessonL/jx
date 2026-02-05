@@ -1,0 +1,107 @@
+{
+  "id": "4033660",
+  "name": "通用规范",
+  "font_family": "font_family",
+  "css_prefix_text": "icon-",
+  "description": "",
+  "glyphs": [
+    {
+      "icon_id": "35359748",
+      "name": "线性_大叉号",
+      "font_class": "xianxing_dachahao",
+      "unicode": "e8f7",
+      "unicode_decimal": 59639
+    },
+    {
+      "icon_id": "35359693",
+      "name": "线性_解锁",
+      "font_class": "xianxing_jiesuo",
+      "unicode": "e8f5",
+      "unicode_decimal": 59637
+    },
+    {
+      "icon_id": "35359694",
+      "name": "线性_锁定",
+      "font_class": "xianxing_suoding",
+      "unicode": "e8f6",
+      "unicode_decimal": 59638
+    },
+    {
+      "icon_id": "35204335",
+      "name": "线性_放大",
+      "font_class": "xianxing_fangda",
+      "unicode": "e8ea",
+      "unicode_decimal": 59626
+    },
+    {
+      "icon_id": "35204336",
+      "name": "线性_过滤",
+      "font_class": "xianxing_guolv",
+      "unicode": "e8eb",
+      "unicode_decimal": 59627
+    },
+    {
+      "icon_id": "35204337",
+      "name": "面性_箭头_下",
+      "font_class": "mianxing_jiantou_xia",
+      "unicode": "e8ec",
+      "unicode_decimal": 59628
+    },
+    {
+      "icon_id": "35204338",
+      "name": "线性_更多_竖向",
+      "font_class": "xianxing_gengduo_shuxiang",
+      "unicode": "e8ed",
+      "unicode_decimal": 59629
+    },
+    {
+      "icon_id": "35204339",
+      "name": "面性_删除2",
+      "font_class": "mianxing_shanchu2",
+      "unicode": "e8ee",
+      "unicode_decimal": 59630
+    },
+    {
+      "icon_id": "35204340",
+      "name": "线性_刷新",
+      "font_class": "xianxing_shuaxin",
+      "unicode": "e8ef",
+      "unicode_decimal": 59631
+    },
+    {
+      "icon_id": "35204341",
+      "name": "面性_箭头_上",
+      "font_class": "mianxing_jiantou_shang",
+      "unicode": "e8f0",
+      "unicode_decimal": 59632
+    },
+    {
+      "icon_id": "35204342",
+      "name": "线性_缩小",
+      "font_class": "xianxing_suoxiao",
+      "unicode": "e8f1",
+      "unicode_decimal": 59633
+    },
+    {
+      "icon_id": "35204343",
+      "name": "线性_设置1",
+      "font_class": "xianxing_shezhi1",
+      "unicode": "e8f2",
+      "unicode_decimal": 59634
+    },
+    {
+      "icon_id": "35204344",
+      "name": "线性_箭头_下",
+      "font_class": "xianxing_jiantou_xia",
+      "unicode": "e8f3",
+      "unicode_decimal": 59635
+    },
+    {
+      "icon_id": "35204345",
+      "name": "线性_叉号",
+      "font_class": "xianxing_chahao",
+      "unicode": "e8f4",
+      "unicode_decimal": 59636
+    }
+  ]
+}

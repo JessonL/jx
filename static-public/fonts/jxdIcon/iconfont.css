@@ -1,0 +1,98 @@
+@font-face {
+  font-family: "jxdIcon"; /* Project id 2360595 */
+  src: url('iconfont.eot?t=1734058789969'); /* IE9 */
+  src: url('iconfont.eot?t=1734058789969#iefix') format('embedded-opentype'), /* IE6-IE8 */
+       url('iconfont.woff2?t=1734058789969') format('woff2'),
+       url('iconfont.woff?t=1734058789969') format('woff'),
+       url('iconfont.ttf?t=1734058789969') format('truetype'),
+       url('iconfont.svg?t=1734058789969#jxdIcon') format('svg');
+}
+
+.jxdIcon {
+  font-family: "jxdIcon" !important;
+  font-size: 16px;
+  font-style: normal;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+.jxd-el-secrecy-add:before {
+  content: "\e603";
+}
+
+.jxd-el-daoru-new:before {
+  content: "\e602";
+}
+
+.jxd-el-shejiqi_shujuxuanze:before {
+  content: "\e632";
+}
+
+.jxd-el-save:before {
+  content: "\e61f";
+}
+
+.jxd-el-hidden:before {
+  content: "\e610";
+}
+
+.jxd-el-dagang_gantetu:before {
+  content: "\e60f";
+}
+
+.jxd-el-icon:before {
+  content: "\e604";
+}
+
+.jxd-el-nr-tag:before {
+  content: "\e601";
+}
+
+.jxd-el-right-arrow:before {
+  content: "\e546";
+}
+
+.jxd-el-PM25:before {
+  content: "\e895";
+}
+
+.jxd-el-temperature:before {
+  content: "\e896";
+}
+
+.jxd-el-humidity:before {
+  content: "\e897";
+}
+
+.jxd-el-pressure:before {
+  content: "\e898";
+}
+
+.jxd-el-camera:before {
+  content: "\e873";
+}
+
+.jxd-el-close:before {
+  content: "\e6b1";
+}
+
+.jxd-el-view:before {
+  content: "\e6e7";
+}
+
+.jxd-el-error:before {
+  content: "\e86b";
+}
+
+.jxd-el-download:before {
+  content: "\e864";
+}
+
+.jxd-el-fileList:before {
+  content: "\e865";
+}
+
+.jxd-el-upload:before {
+  content: "\e866";
+}
+

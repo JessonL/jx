@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="40px" height="40px" viewBox="0 0 40 40" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+    <title>图标/组件/警告</title>
+    <defs>
+        <linearGradient x1="50.125%" y1="99.4545455%" x2="50.125%" y2="0.454545455%" id="linearGradient-1">
+            <stop stop-color="#99A8B8" offset="0%"></stop>
+            <stop stop-color="#BCC8D5" offset="100%"></stop>
+        </linearGradient>
+        <linearGradient x1="-20.1111111%" y1="50.3333333%" x2="134.888889%" y2="50.3333333%" id="linearGradient-2">
+            <stop stop-color="#006EE8" offset="0%"></stop>
+            <stop stop-color="#2999FF" offset="49%"></stop>
+            <stop stop-color="#82D8FF" offset="100%"></stop>
+        </linearGradient>
+        <linearGradient x1="5.85714286%" y1="50.3333333%" x2="170.857143%" y2="50.3333333%" id="linearGradient-3">
+            <stop stop-color="#006EE9" offset="0%"></stop>
+            <stop stop-color="#299AFF" offset="25%"></stop>
+            <stop stop-color="#83D9FF" offset="100%"></stop>
+        </linearGradient>
+        <linearGradient x1="50%" y1="201.333333%" x2="50%" y2="-458.666667%" id="linearGradient-4">
+            <stop stop-color="#F57200" offset="0%"></stop>
+            <stop stop-color="#FF992F" offset="52%"></stop>
+            <stop stop-color="#FF9F38" offset="55%"></stop>
+            <stop stop-color="#FFD883" offset="100%"></stop>
+        </linearGradient>
+        <linearGradient x1="50%" y1="99.9989474%" x2="50%" y2="-0.00105263158%" id="linearGradient-5">
+            <stop stop-color="#F57200" offset="0%"></stop>
+            <stop stop-color="#FF992F" offset="25%"></stop>
+            <stop stop-color="#FFD883" offset="100%"></stop>
+        </linearGradient>
+        <path d="M10.5,15 C12.4329966,15 14,16.5670034 14,18.5 C14,20.4329966 12.4329966,22 10.5,22 C8.56700338,22 7,20.4329966 7,18.5 C7,16.5670034 8.56700338,15 10.5,15 Z M10.5,20 C10.2238576,20 10,20.2238576 10,20.5 C10,20.7761424 10.2238576,21 10.5,21 C10.7761424,21 11,20.7761424 11,20.5 C11,20.2238576 10.7761424,20 10.5,20 Z M10.5,16 C10.2238576,16 10,16.2238576 10,16.5 L10,16.5 L10,18.5 C10,18.7761424 10.2238576,19 10.5,19 C10.7761424,19 11,18.7761424 11,18.5 L11,18.5 L11,16.5 C11,16.2238576 10.7761424,16 10.5,16 Z" id="path-6"></path>
+    </defs>
+    <g id="图标/组件/警告" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd">
+        <rect id="矩形" fill="#000000" fill-rule="nonzero" opacity="0" x="0" y="0" width="40" height="40"></rect>
+        <rect id="矩形" x="0" y="0" width="40" height="40"></rect>
+        <polygon id="路径" fill="url(#linearGradient-1)" fill-rule="nonzero" points="4 26 33.0318081 26 33.0318081 25 5 25 5 13 35 13 35 25 32 25 32 26 36 26 36 12 4 12"></polygon>
+        <rect id="矩形-2" fill="url(#linearGradient-2)" fill-rule="nonzero" x="16" y="16" width="17" height="2"></rect>
+        <rect id="矩形-3" fill="url(#linearGradient-3)" fill-rule="nonzero" x="16" y="20" width="9.44444444" height="2"></rect>
+        <g id="形状结合">
+            <use fill="url(#linearGradient-4)" xlink:href="#path-6"></use>
+            <use fill="url(#linearGradient-5)" xlink:href="#path-6"></use>
+        </g>
+    </g>
+</svg>

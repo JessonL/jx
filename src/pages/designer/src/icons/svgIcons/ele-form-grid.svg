@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="40px" height="40px" viewBox="0 0 40 40" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+    <title>栅格1备份</title>
+    <defs>
+        <linearGradient x1="50%" y1="100%" x2="50%" y2="0%" id="linearGradient-1">
+            <stop stop-color="#006EE9" offset="0%"></stop>
+            <stop stop-color="#299AFF" offset="25%"></stop>
+            <stop stop-color="#83D9FF" offset="100%"></stop>
+        </linearGradient>
+        <linearGradient x1="50%" y1="100%" x2="50%" y2="0%" id="linearGradient-2">
+            <stop stop-color="#006EE9" offset="0%"></stop>
+            <stop stop-color="#299AFF" offset="25%"></stop>
+            <stop stop-color="#83D9FF" offset="100%"></stop>
+        </linearGradient>
+        <linearGradient x1="50%" y1="99.9989474%" x2="50%" y2="-0.00105263158%" id="linearGradient-3">
+            <stop stop-color="#F57200" offset="0%"></stop>
+            <stop stop-color="#FF992F" offset="25%"></stop>
+            <stop stop-color="#FFD883" offset="100%"></stop>
+        </linearGradient>
+        <rect id="path-4" x="22" y="10" width="7" height="20"></rect>
+    </defs>
+    <g id="栅格1备份" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd">
+        <rect id="矩形" x="0" y="0" width="40" height="40"></rect>
+        <path d="M6,29 L6,11 L34,11 L34,29 L6,29 Z M14,12 L10,12 L10,28 L14,28 L14,12 Z M22,12 L18,12 L18,28 L22,28 L22,12 Z M33,12 L27,12 L27,28 L33,28 L33,12 Z" id="形状结合" fill="url(#linearGradient-1)" fill-rule="nonzero"></path>
+        <g id="矩形备份-5" fill-rule="nonzero">
+            <use fill="url(#linearGradient-2)" xlink:href="#path-4"></use>
+            <use fill="url(#linearGradient-3)" xlink:href="#path-4"></use>
+        </g>
+    </g>
+</svg>

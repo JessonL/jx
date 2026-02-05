@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 40 40" class="design-iconfont">
+  <defs>
+    <linearGradient x1="-20%" y1="50.3181818%" x2="135%" y2="50.3181818%" id="4r6u7xt8k__y92r7feaqa">
+      <stop stop-color="#006EE8" offset="0%"/>
+      <stop stop-color="#2999FF" offset="49%"/>
+      <stop stop-color="#82D8FF" offset="100%"/>
+    </linearGradient>
+    <linearGradient x1="2.71428571%" y1="49.6666667%" x2="124.714286%" y2="49.6666667%" id="4r6u7xt8k__pcpy89p6db">
+      <stop stop-color="#006EE8" offset="0%"/>
+      <stop stop-color="#2999FF" offset="49%"/>
+      <stop stop-color="#82D8FF" offset="100%"/>
+    </linearGradient>
+    <linearGradient x1="3.71428571%" y1="49.6666667%" x2="136.714286%" y2="49.6666667%" id="4r6u7xt8k__udd6begcxc">
+      <stop stop-color="#F57200" offset="0%"/>
+      <stop stop-color="#FF992F" offset="52%"/>
+      <stop stop-color="#FF9F38" offset="55%"/>
+      <stop stop-color="#FFD883" offset="100%"/>
+    </linearGradient>
+    <linearGradient x1="-.28571429%" y1="50%" x2="99.7142857%" y2="50%" id="4r6u7xt8k__vyo69pvped">
+      <stop stop-color="#99A8B8" offset="0%"/>
+      <stop stop-color="#BCC8D5" offset="100%"/>
+    </linearGradient>
+  </defs>
+  <g fill="none" fill-rule="evenodd">
+    <path d="M36,9 L36,31 L4,31 L4,9 L36,9 Z M25,10 L5,10 L5,30 L25,30 L25,10 Z M33,19 L28,19 L30.5,22 L33,19 Z" fill="url(#4r6u7xt8k__y92r7feaqa)" fill-rule="nonzero"/>
+    <path d="M9.5,17 C10.33,17 11,17.67 11,18.5 C11,19.33 10.33,20 9.5,20 C8.67,20 8,19.33 8,18.5 C8,17.67 8.67,17 9.5,17 Z M22,17 L22,20 L12,20 L12,17 L22,17 Z" fill="url(#4r6u7xt8k__pcpy89p6db)"/>
+    <path d="M9.5,25 C10.33,25 11,25.67 11,26.5 C11,27.33 10.33,28 9.5,28 C8.67,28 8,27.33 8,26.5 C8,25.67 8.67,25 9.5,25 Z M22,25 L22,28 L12,28 L12,25 L22,25 Z" fill="url(#4r6u7xt8k__pcpy89p6db)" fill-rule="nonzero"/>
+    <path d="M9.5,12 C10.33,12 11,12.67 11,13.5 C11,14.33 10.33,15 9.5,15 C8.67,15 8,14.33 8,13.5 C8,12.67 8.67,12 9.5,12 Z M22,12 L22,15 L12,15 L12,12 L22,12 Z" fill="url(#4r6u7xt8k__udd6begcxc)"/>
+    <path fill="url(#4r6u7xt8k__vyo69pvped)" fill-rule="nonzero" d="M8 22H22V23H8z"/>
+  </g>
+</svg>

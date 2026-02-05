@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="16px" height="16px" viewBox="0 0 16 16" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+    <title>1通用/0Icon/删除</title>
+    <g id="页面-1" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd">
+        <g id="首页-新闻资讯" transform="translate(-354.000000, -220.000000)">
+            <g id="内容" transform="translate(240.000000, 112.000000)">
+                <g id="编组-14" transform="translate(20.000000, 100.000000)">
+                    <g id="按钮_面_默认备份-5" transform="translate(82.000000, 0.000000)">
+                        <g id="线性_编辑" transform="translate(12.000000, 8.000000)">
+                            <path d="M14.5,13 L1.5,13 C1.22385763,13 1,13.2238576 1,13.5 C1,13.7761424 1.22385763,14 1.5,14 L14.5,14 C14.7761424,14 15,13.7761424 15,13.5 C15,13.2238576 14.7761424,13 14.5,13 Z" id="路径" fill="currentColor" fill-rule="nonzero"></path>
+                            <path d="M10.63,7.14 L11.33,6.45 L12.71,5.06 C13.0846537,4.67240338 13.0846537,4.05759662 12.71,3.67 L11.33,2.29 C11.1437394,2.10525584 10.8923399,2.00110462 10.63,2 C10.3711318,2.00370344 10.1237887,2.10765924 9.94,2.29 L8.55,3.67 L7.86,4.37 L3,9.22 L3,12 L5.78,12 L10.63,7.14 Z M10.63,2.98 L12,4.37 L10.63,5.76 L9.24,4.37 L10.63,2.98 Z M4,11 L4,9.63 L8.55,5.06 L9.94,6.45 L5.37,11 L4,11 Z" id="形状" fill="currentColor" fill-rule="nonzero"></path>
+                            <rect id="矩形" x="0" y="0" width="16" height="16"></rect>
+                        </g>
+                    </g>
+                </g>
+            </g>
+        </g>
+    </g>
+</svg>

@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 40 40" class="design-iconfont">
+  <defs>
+    <linearGradient x1="-4.71%" y1="49.9966667%" x2="104.753333%" y2="49.9966667%" id="qna5f2zj1a">
+      <stop stop-color="#006EE9" offset="0%"/>
+      <stop stop-color="#299AFF" offset="25%"/>
+      <stop stop-color="#83D9FF" offset="100%"/>
+    </linearGradient>
+    <linearGradient x1="-4.736%" y1="49.9988889%" x2="104.728%" y2="49.9988889%" id="vkmunluo7b">
+      <stop stop-color="#006EE9" offset="0%"/>
+      <stop stop-color="#299AFF" offset="25%"/>
+      <stop stop-color="#83D9FF" offset="100%"/>
+    </linearGradient>
+    <linearGradient x1="-4.74%" y1="49.9966667%" x2="104.72%" y2="49.9966667%" id="zochw3x19c">
+      <stop stop-color="#006EE9" offset="0%"/>
+      <stop stop-color="#299AFF" offset="25%"/>
+      <stop stop-color="#83D9FF" offset="100%"/>
+    </linearGradient>
+    <linearGradient x1=".00333444%" y1="50%" x2="96.4488163%" y2="50%" id="ki5jw2x85d">
+      <stop stop-color="#F57200" offset="0%"/>
+      <stop stop-color="#FF992F" offset="25%"/>
+      <stop stop-color="#FFD883" offset="100%"/>
+    </linearGradient>
+    <linearGradient x1="0%" y1="49.995%" x2="96.4466667%" y2="49.995%" id="26pyy3ttme">
+      <stop stop-color="#F57200" offset="0%"/>
+      <stop stop-color="#FF992F" offset="25%"/>
+      <stop stop-color="#FFD883" offset="100%"/>
+    </linearGradient>
+    <linearGradient x1="50.005%" y1="107.607273%" x2="50.005%" y2="-20.5027273%" id="6e0n5w2t2f">
+      <stop stop-color="#006EE8" offset="0%"/>
+      <stop stop-color="#2999FF" offset="25%"/>
+      <stop stop-color="#82D8FF" offset="100%"/>
+    </linearGradient>
+  </defs>
+  <g fill-rule="nonzero" fill="none">
+    <path fill="url(#qna5f2zj1a)" d="M6.98 15.049H9.98V18.049H6.98z"/>
+    <path fill="url(#vkmunluo7b)" d="M12.988 22.049L12.988 21.049 8.988 21.049 8.988 18.049 7.988 18.049 7.988 21.049 7.988 22.049 7.988 26.049 7.988 27.049 8.988 27.049 12.988 27.049 12.988 26.049 8.988 26.049 8.988 22.049z"/>
+    <path fill="url(#zochw3x19c)" d="M12.988 20.049H15.988V23.049H12.988z"/>
+    <path fill="url(#zochw3x19c)" d="M12.988 25.049H15.988V28.049H12.988z"/>
+    <path fill="url(#ki5jw2x85d)" d="M10.997 15.049H22.993000000000002V17.055H10.997z"/>
+    <path fill="url(#26pyy3ttme)" d="M17 20.049H23V22.049H17z"/>
+    <path fill="url(#26pyy3ttme)" d="M17 25.049H23V27.049H17z"/>
+    <path d="M24.48,10.01 L4,10.01 L4,32.01 L24.48,32.01 L36,32.01 L36,10.01 L24.48,10.01 Z M25,31.01 L5,31.01 L5,11.01 L25,11.01 L25,31.01 Z M30.5,22.01 L28,19.01 L33,19.01 L30.5,22.01 Z" fill="url(#6e0n5w2t2f)"/>
+  </g>
+</svg>

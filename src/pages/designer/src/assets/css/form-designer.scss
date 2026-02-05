@@ -1,0 +1,2116 @@
+@charset "UTF-8";
+@import '@hussar/app-core-components/lib/assets/button.common.scss';
+@import '@hussar/app-core-components/lib/assets/dialog.common.scss';
+/**
+ * @ClassName: designer.css
+ * @Description: 弹出层，消息提示，文字提示，输入框样式
+ * @Author: YoungMan
+ * @Date: 20190315
+ */
+
+ * {
+  user-select: none;
+ }
+
+/**
+* ui/ue message top高度改动
+*/
+.el-message {
+  top: 60px !important;
+}
+
+//[contenteditable]:focus{outline: none;}
+.el-button[disabled] {
+  cursor: not-allowed;
+}
+
+/* 按钮交互 */
+.el-button:active {
+  border-color: transparent;
+}
+
+/* scrollbar 滚动条 宽度 6px*/
+::-webkit-scrollbar {
+  width: 10px;
+  height: 10px;
+}
+
+::-webkit-scrollbar-track {
+  box-shadow: inset 0 0 10px 10px #fff;
+}
+
+::-webkit-scrollbar-thumb {
+  border-radius: 5px;
+  box-shadow: inset 0 0 10px 10px #d1d1d1;
+  //  background-color:#ccc;
+  border-right: solid 2px transparent;
+  border-left: solid 2px transparent;
+  border-top: solid 2px transparent;
+  border-bottom: solid 2px transparent;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  box-shadow: inset 0 0 10px 10px #bbb;
+}
+
+.jxdn-designer-app ::-webkit-scrollbar,
+.jxdn-designer-app .j-scrollbar::-webkit-scrollbar {
+  width: 10px !important;
+  height: 10px !important;
+}
+
+/* selection 选中(修改样式)*/
+::selection {
+  /* background:#058bf9;
+  color:#fff; */
+  background: #b3d7ff;
+  color: #333333;
+}
+
+::-moz-selection {
+  background: #058bf9;
+  color: #fff;
+}
+
+/*弹性盒子模型*/
+.flex {
+  display: -webkit-flex;
+  /* Safari */
+  display: flex;
+}
+
+.flex-row {
+  display: -webkit-flex;
+  /* Safari */
+  flex-direction: row;
+}
+
+/*主轴方向-从左到右*/
+.flex-col {
+  display: -webkit-flex;
+  /* Safari */
+  flex-direction: column;
+}
+
+/*主轴方向-从上到下*/
+.flex-start {
+  justify-content: flex-start;
+}
+
+/*居于主轴开始位置*/
+.flex-end {
+  justify-content: flex-end;
+}
+
+/*居于主轴结束位置*/
+.flex-baseline {
+  align-items: baseline;
+}
+
+/*项目的第一行文字的基线对齐*/
+.flex-wrap {
+  flex-wrap: wrap;
+}
+
+/*允许换行*/
+.flex-up-down {
+  align-items: center;
+}
+
+/*上下居中*/
+.flex-left-right {
+  justify-content: center;
+}
+
+/*左右居中*/
+.flex-center {
+  align-items: center;
+  justify-content: center;
+}
+
+/*居中显示*/
+
+// dialog 弹出层样式
+.el-dialog__wrapper {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+// 没有遮罩
+.v-modal {
+  //display: none;
+  //注意不能使用rgba,否则会被element默认的opacity覆盖
+  //opacity数值设置为百分比，打包后数值变为1%,实际opacity的取值范围是0~1,所以应该设置成 0.2
+  opacity: 0.2;
+  background: #000c1b;
+}
+
+.jxd-el-dialog.el-dialog,
+.jxd-preview-dialog.el-dialog {
+  position: absolute;
+  display: flex;
+  flex-direction: column;
+  margin: 0 !important;
+  border-radius: 4px;
+  border: 1px solid #e7e7e7;
+  box-shadow: 0px 15px 50px 0px rgb(0 0 0 / 20%);
+}
+
+// 内部没边框
+.jxd-el-dialog.no-border-dialog .el-dialog__body {
+  padding: 28px 40px 16px;
+}
+
+// 小弹窗 固定大小尺寸 512*320 修改页面，新建模块，辅助设置...
+.jxd-el-dialog.small-dialog {
+  width: 512px;
+  height: 320px;
+}
+
+// 特殊弹窗 512*464 内容较少且达不到使用中尺寸 新建微应用
+.jxd-el-dialog.special-dialog {
+  width: 512px;
+  min-height: 320px;
+  height: unset;
+}
+
+.jxd-el-dialog.special-dialog .el-dialog__body {
+  min-height: 246px;
+  max-height: 60vh;
+}
+
+// 中弹窗 固定大小尺寸 1025*544 项目设置，任务监听器、数据模型同步...
+.jxd-el-dialog.middle-dialog {
+  width: 1025px;
+  height: 544px;
+}
+
+// 大弹窗 最小值1025*544 交互事件/新建页面/新建移动页面...
+.jxd-el-dialog.large-dialog,
+.jxd-preview-dialog.large-dialog {
+  min-width: 1025px;
+  min-height: 544px;
+  width: 75%;
+  height: 84%;
+}
+
+// 超大弹窗 最小值1338*630 工作流-权限配置(layoutCore)
+.jxd-el-dialog.super-dialog {
+  // min-width: 1338px;
+  // min-height: 630px;
+  width: 100%;
+  height: 100%;
+}
+
+/* 弹窗头部样式 */
+.jxd-el-dialog .el-dialog__header,
+.jxd-preview-dialog .el-dialog__header {
+  position: relative;
+  height: 32px;
+  padding: 0 16px;
+  background-color: #f0f2f6;
+  line-height: 32px;
+  text-align: left;
+  opacity: 1;
+}
+
+// 弹窗头部标题
+.jxd-el-dialog .el-dialog__header .el-dialog__title,
+.jxd-preview-dialog .el-dialog__header .el-dialog__title {
+  font-size: 14px;
+  font-weight: 600;
+  color: #333651;
+  opacity: 1;
+}
+
+// 弹窗头部关闭按钮
+.jxd-el-dialog .el-dialog__header .el-dialog__headerbtn,
+.jxd-preview-dialog .el-dialog__header .el-dialog__headerbtn {
+  top: 0;
+  right: 0;
+  width: 38px;
+  line-height: inherit;
+}
+
+// 弹窗头部关闭按钮图标
+.jxd-el-dialog .el-dialog__header .el-dialog__headerbtn i,
+.jxd-preview-dialog .el-dialog__header .el-dialog__headerbtn i {
+  color: #969696;
+  font-size: 14px;
+  transition-duration: 0.3s;
+  transition-property: transform;
+  transition-timing-function: ease-in-out;
+}
+
+// 弹窗头部关闭按钮悬浮效果
+.jxd-el-dialog .el-dialog__header .el-dialog__headerbtn:hover i,
+.jxd-preview-dialog .el-dialog__header .el-dialog__headerbtn:hover i {
+  transform: rotate(90deg);
+}
+
+// 弹窗头部自定义标题 --
+.jxd-el-dialog .el-dialog__header .dialog-title,
+.jxd-preview-dialog .el-dialog__header .dialog-title {
+  font-size: 14px;
+  font-weight: 600;
+  color: #333333;
+  opacity: 1;
+}
+
+// 弹窗头部自定义关闭 --
+.jxd-el-dialog .el-dialog__header .closeBtn,
+.jxd-preview-dialog .el-dialog__header .closeBtn {
+  position: absolute;
+  display: inline-block;
+  width: 16px;
+  height: 16px;
+  // padding: 0 5px;
+  right: 11px;
+  top: 8px;
+  cursor: pointer;
+}
+
+.jxd-el-dialog .el-dialog__body {
+  height: calc(100% - 72px);
+  padding: 16px;
+  overflow: auto;
+  color: #333333;
+  font-weight: 400;
+}
+
+.modularModal .el-select {
+  display: block;
+}
+
+// .jxd-el-dialog .el-dialog__body .el-input__inner {
+//   border: none;
+//   border-bottom: 1px solid #E7E7E7;
+//   border-radius: unset;
+//   height: 24px;
+//   line-height: 24px;
+//   font-size: 12px;
+//   font-weight: 400;
+//   padding-left: unset;
+//   color: #333333;
+// }
+// .jxd-el-dialog .el-dialog__body .el-input__inner:hover,
+// .jxd-el-dialog .el-dialog__body .el-input__inner:focus {
+//   border-bottom-color: #348FE0;
+// }
+.jxd-el-dialog .el-dialog__body .workflow-search .el-input__inner {
+  padding: 0 5px 0 20px;
+}
+
+.jxd-el-dialog .el-cascader {
+  line-height: 18px;
+}
+
+.jxd-el-dialog .el-select .el-input .el-select__caret,
+.jxd-el-dialog .el-cascader .el-input .el-icon-arrow-down {
+  font-size: 16px;
+  height: 20px;
+  line-height: 20px;
+}
+
+//.jxd-el-dialog .el-input__suffix-inner .el-icon-arrow-down:before {
+//  content: "\e790";
+//}
+.jxd-el-dialog .el-dialog__footer,
+.jxd-preview-dialog .el-dialog__footer {
+  position: relative;
+  padding: 0 16px;
+  background: #fff;
+  height: 40px;
+}
+
+/*蓝框按钮交互样式按钮*/
+.btns-finish button {
+  width: 44px;
+  height: 20px;
+  background: #348fe0;
+  border-radius: 2px;
+  border: none;
+  color: #fff;
+  line-height: 20px;
+}
+
+.btns-finish button:hover {
+  background: #2e81ca;
+}
+
+//.btns-finish {
+//  position: absolute;
+//  right: 16px;
+//}
+
+.master-btns {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 100%;
+  height: 48px;
+  font-size: 12px;
+  line-height: 50px;
+
+  span {
+    color: #727272;
+    text-decoration: underline;
+    cursor: pointer;
+
+    &:hover {
+      color: #348fe0;
+    }
+  }
+
+  button {
+    width: 44px;
+    line-height: 18px;
+    font-size: 12px;
+    background: #348fe0;
+    border-radius: 2px;
+    border: none;
+    color: #ffffff;
+    cursor: pointer;
+
+    &:hover {
+      background-color: #2e81ca;
+    }
+  }
+}
+
+/*弹出层按钮交互样式按钮字数大于4个*/
+.jxd-el-dialog .dialog-footer .button-long span,
+.jxd-preview-dialog .dialog-footer .button-long span,
+.jxd-el-message-box .dialog-footer .button-long span {
+  margin-left: 14px;
+  margin-right: 14px;
+}
+
+/*弹出层按钮交互样式*/
+.jxd-el-dialog .dialog-footer .el-button,
+.jxd-preview-dialog .dialog-footer .el-button,
+.jxd-el-message-box .dialog-footer .el-button,
+.n-message-push-drawer .btn-footer .el-button {
+  padding: 0;
+  min-width: 60px;
+  height: 24px;
+  // line-height: 18px;
+  border-radius: 2px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.jxd-el-dialog .el-dialog__footer button {
+  margin-left: 8px;
+}
+
+.jxd-preview-dialog .el-dialog__footer button,
+.n-message-push-drawer .btn-footer button {
+  margin-left: 10px;
+}
+
+.jxd-preview-dialog .dialog-footer .el-button--primary {
+  background-color: #348fe0;
+  border-color: #348fe0;
+  color: #ffffff;
+}
+
+.jxd-preview-dialog .dialog-footer .el-button--primary:focus,
+.jxd-preview-dialog .dialog-footer .el-button--primary:hover {
+  background-color: #2e81ca;
+  border-color: #2e81ca;
+}
+
+.jxd-el-dialog .dialog-footer .el-button--primary {
+  @include button_designer_main_style;
+}
+
+.jxd-el-dialog .el-dialog__footer .doNothing,
+.jxd-preview-dialog .el-dialog__footer .doNothing {
+  color: #348fe0;
+  border-color: #348fe0;
+  margin-left: 10px;
+}
+
+.jxd-el-dialog .el-dialog__footer .doNothing:hover,
+.jxd-preview-dialog .el-dialog__footer .doNothing:hover,
+.jxd-el-dialog .el-dialog__footer .doNothing:focus,
+.jxd-preview-dialog .el-dialog__footer .doNothing:focus {
+  color: #ffffff;
+  background-color: #348fe0;
+  border-color: #348fe0;
+}
+
+.jxd-el-dialog .el-dialog__footer .dialog-footer,
+.jxd-preview-dialog .el-dialog__footer .dialog-footer {
+  width: max-content;
+  text-align: center;
+  float: right;
+}
+
+// 去掉弹窗底部分割线
+.jxd-el-dialog .el-dialog__footer:before,
+.jxd-preview-dialog .el-dialog__footer:before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  background: transparent;
+  height: 1px;
+}
+
+.jxd-widget-editing:after {
+  content: '';
+  position: absolute;
+  top: 0;
+  right: 0;
+  bottom: 0;
+  left: 0;
+  border: 1px dashed #a0a0a0;
+  pointer-events: none;
+  z-index: 5;
+}
+
+.hussar-hidden {
+  opacity: 0.3;
+}
+
+/* 弹出层输入框错误提示样式 */
+.jxd-el-dialog .el-form-item__error {
+  margin-top: 1px;
+  padding: 0 8px;
+  color: #f44e63;
+  font-size: 12px;
+  background-color: #fef0f0;
+  line-height: 22px;
+}
+
+.jxd-el-dialog .el-form-item__error span {
+  line-height: 16px;
+}
+
+@-moz-document url-prefix() {
+  .jxd-widget-editing:after {
+    border-width: 2px;
+  }
+}
+
+.jxd-widget-editing:hover {
+  cursor: default;
+}
+
+// 图标基础样式
+.jxdGodAxe {
+  width: 24px;
+  height: 24px;
+  line-height: 24px;
+  font-size: 24px;
+}
+
+/* 文字提示框样式 */
+.tip-popover.el-popover,
+.tip-popover.el-tooltip__popper.is-light {
+  padding: 2px 6px;
+  width: auto;
+  min-width: 50px;
+  font-size: 12px;
+  color: #606a7c;
+}
+
+.tip-popover.el-popover,
+.tip-popover.el-tooltip__popper {
+  max-width: 500px;
+}
+
+.tip-popover.el-popover[x-placement^='bottom'],
+.tip-popover.el-tooltip__popper[x-placement^='bottom'] {
+  margin-top: 8px;
+}
+
+.tip-popover.el-tooltip__popper[x-placement^='right'] {
+  margin-left: 8px;
+}
+
+.tip-popover.el-tooltip__popper[x-placement^='left'] {
+  margin-right: 8px;
+}
+
+.tip-popover.el-tooltip__popper[x-placement^='top'] {
+  margin-bottom: 8px;
+}
+
+.tip-popover.el-tooltip__popper[x-placement^='left'] .popper__arrow,
+.tip-popover.el-tooltip__popper[x-placement^='left'] .popper__arrow::after {
+  border-left-color: #ffffff;
+}
+
+.tip-popover.el-tooltip__popper[x-placement^='right'] .popper__arrow,
+.tip-popover.el-tooltip__popper[x-placement^='right'] .popper__arrow::after {
+  border-right-color: #ffffff;
+}
+
+.tip-popover.el-tooltip__popper[x-placement^='bottom'] .popper__arrow,
+.tip-popover.el-tooltip__popper[x-placement^='bottom'] .popper__arrow::after {
+  border-bottom-color: #ffffff;
+}
+
+.tip-popover.el-tooltip__popper[x-placement^='top'] .popper__arrow,
+.tip-popover.el-tooltip__popper[x-placement^='top'] .popper__arrow::after {
+  border-top-color: #ffffff;
+}
+
+.tip-popover.el-tooltip__popper {
+  background: #ffffff;
+  color: #333651;
+  padding: 8px 10px !important;
+  max-width: 188px;
+  line-height: 16px;
+  box-shadow: 0px 0px 8px 0px rgba(0, 0, 0, 0.2);
+}
+
+//同步，表名、注释文字提示
+.tip-popover.el-tooltip-widen.el-tooltip__popper {
+  max-width: 400px;
+}
+
+.jxd-tip-popover.el-popper,
+.tip-popover.el-tooltip__popper,
+.tip-popover.el-popover.dark-popover {
+  min-width: unset;
+  margin-top: 0;
+  padding: 0 8px !important;
+  background: #ffffff;
+  border: 1px solid #ececd8;
+  border-radius: 0;
+  line-height: 22px;
+  font-size: 12px;
+  color: #333;
+}
+
+.tip-popover.el-popover .popper__arrow {
+  display: none;
+}
+
+//添加原因未知 低代码移植 现弹窗组件之前相互覆盖 故删除查看效果
+// .el-popover {
+//   z-index: 2147483646 !important;
+// }
+// .el-select-dropdown.el-popper {
+//   z-index: 2147483647 !important;
+// }
+// .el-message-box__wrapper {
+//   z-index: 2147483646 !important;
+// }
+.flow-btn-popover,
+.n-button-special-dialog,
+.n-field-alias-edit-dialog {
+  z-index: 2001 !important;
+}
+
+/* 新建模块样式 */
+.warningChangeVar {
+  color: #de9c34;
+  margin: 0 -38px 8px 0;
+  position: relative;
+}
+
+.warningChangeVar .warningLabel {
+  position: absolute;
+  left: -28px;
+}
+
+.modularModal .filter-top {
+  display: block;
+}
+
+.modularModal .el-form-cell {
+  position: relative;
+  width: 100%;
+  margin-bottom: 24px;
+}
+
+.setting .el-form-item__content .el-select {
+  width: 100%;
+}
+
+.setting .line {
+  text-align: center;
+}
+
+/* context page右键*/
+.menu-list {
+  position: absolute;
+  z-index: 100;
+}
+
+.tree_contextmenu {
+  padding: 4px 0;
+  width: 110px;
+  background: #fff;
+  box-shadow: 0 2px 8px 0 rgba(0, 0, 0, 0.1);
+  -webkit-box-shadow: 0 2px 8px 0 rgba(0, 0, 0, 0.1);
+}
+
+.tree_contextmenu .menu_item_group li {
+  height: 28px;
+  line-height: 28px;
+  padding: 0 12px;
+  cursor: pointer;
+}
+
+.tree_contextmenu .menu_item_group li:not(.noOperate):hover {
+  background: #f0f0f0;
+  color: #058bf9;
+}
+
+.tree_contextmenu .menu_item_group li.noOperate {
+  color: #c1c1c1;
+  cursor: not-allowed;
+}
+
+.tree_contextmenu .menu_item_divider {
+  height: 0;
+  margin: 5px 0;
+  border-bottom: 1px solid #e8e8e8;
+}
+
+/* 必填 */
+.required-flg {
+  color: #ff0000;
+}
+
+/*必填标识*/
+.required-flag-label {
+  width: 100%;
+  height: 25px;
+  line-height: 25px;
+  display: block;
+  float: unset;
+  text-align: left;
+}
+
+.required-flag-label>span {
+  float: left;
+}
+
+.required-flag-label>span:first-child {
+  max-width: calc(100% - 14px);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.is-error input {
+  /*border: 1px solid #F56C6C !important;*/
+}
+
+.foot-bar .el-progress {
+  margin-top: 8px;
+  margin-left: 10px;
+}
+
+/* vxe-table */
+.vxe-table .vxe-body--row:first-child .vxe-cell--valid,
+.vxe-table .vxe-body--row:nth-child(2) .vxe-cell--valid {
+  bottom: auto;
+  top: calc(100% - 1px);
+}
+
+.vxe-table .vxe-body--column.col--valid-error .vxe-cell--valid {
+  // height: 26px;
+  // line-height: 26px;
+  margin-bottom: -1px;
+  left: 10px;
+  transform: translateX(0);
+  text-align: left;
+  z-index: 5;
+}
+
+.vxe-table .vxe-body--column.col--valid-error .vxe-cell--valid .vxe-cell--valid-msg {
+  padding: 0 8px;
+  background: #fff1f3;
+  border-radius: 0;
+  font-size: 12px;
+  color: #f44e63;
+  line-height: 22px;
+}
+
+.light-btn-item {
+  color: #2a81ff;
+  border-color: #93bfff;
+}
+
+.light-btn-item:hover,
+.light-btn-item:focus {
+  border-color: #93bfff;
+  background-color: #ffffff;
+}
+
+.dark-btn-item {
+  background-color: #ffffff;
+  color: #2a81ff;
+  border-color: #93bfff;
+}
+
+.dark-btn-item,
+.light-btn-item {
+  width: 100%;
+  height: 34px;
+  line-height: 34px;
+  font-size: 14px;
+  padding: 0;
+  text-align: center;
+  border-radius: 2px;
+}
+
+.dark-btn-item:hover,
+.dark-btn-item:focus {
+  background-color: #ffffff;
+  color: #2a81ff;
+  border-color: #93bfff;
+}
+
+.light-btn-item.is-focusing,
+.light-btn-item.is-focusing:focus {
+  background-color: #ffffff;
+  color: #2a81ff;
+  border-color: #93bfff;
+}
+
+.dark-btn-item.is-focusing,
+.dark-btn-item.is-focusing:focus {
+  background-color: #ffffff;
+  border-color: #93bfff;
+}
+
+/*未配置，已配置，配置错误，禁止配置*/
+.noConfig,
+.alreadyConfig,
+.errorConfig {
+  cursor: pointer;
+}
+
+.noConfig {
+  color: #689ae3;
+}
+
+.alreadyConfig {
+  color: #41b883;
+}
+
+.errorConfig {
+  color: #ff0000;
+}
+
+.disableConfig {
+  color: #ddd;
+  cursor: no-drop;
+}
+
+/*滚动条宽度*/
+.el-scrollbar__bar.is-vertical {
+  width: 5px;
+}
+
+.el-scrollbar__bar {
+  right: 0;
+}
+
+/*超限制截断显示样式*/
+.jxd-shear {
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.auto-panel {
+  /* position: absolute; */
+  width: 100%;
+  height: 100%;
+}
+
+.drag-help-v {
+  position: relative;
+  top: 10%;
+  width: 5px;
+  height: 80%;
+  background: yellow;
+}
+
+.drag-help-h {
+  position: absolute;
+  width: 100%;
+  height: 5px;
+  background: yellow;
+}
+
+.single-panel-title {
+  width: 100%;
+  height: 38px;
+  background: #fcfcfc;
+  border-bottom: 1px solid #d1d1d1;
+  display: inline-flex;
+}
+
+.title-name {
+  width: 24px;
+  height: 38px;
+  padding: 3px 0 0;
+  font-size: 12px;
+  font-weight: 400;
+  color: #323333;
+  line-height: 38px;
+}
+
+.title-name:hover,
+.title-name.active {
+  cursor: pointer;
+  font-weight: 600;
+  color: #348fe0;
+  border-bottom: 3px solid #348fe0;
+}
+
+/*弹出层共用样式*/
+// .jxd-el-dialog-axure {
+//   box-shadow: 0 0 8px 0 rgba(0,0,0,0.2);
+// }
+// .jxd-el-dialog-axure .el-dialog__header {
+//   height: 30px;
+//   padding: 0 0 0 14px;
+//   line-height: 30px;
+//   font-weight: 600;
+//   background-color: #F4F4F4;
+// }
+// .jxd-el-dialog-axure .el-dialog__title {
+//   font-size: 14px;
+//   color: #333;
+// }
+// .jxd-el-dialog-axure .el-dialog__headerbtn {
+//   top: 0;
+//   right: 10px;
+// }
+// .jxd-el-dialog-axure .el-dialog__body,
+// .jxd-el-dialog-axure .el-checkbox {
+//   color: #333;
+// }
+.axure-dark-btn,
+.axure-light-btn {
+  padding: 0;
+  font-size: 12px;
+  border-radius: 2px;
+}
+
+.axure-dark-btn,
+.axure-dark-btn:hover,
+.axure-dark-btn:focus {
+  color: #fff;
+  background-color: #348fe0;
+  border-color: #348fe0;
+}
+
+.axure-light-btn,
+.axure-light-btn:hover,
+.axure-light-btn:focus {
+  color: #348fe0;
+  background-color: #fff;
+  border-color: #348fe0;
+}
+
+// .jxd-el-dialog-axure .tool-div .axure-dark-btn,
+// .jxd-el-dialog-axure .tool-div .axure-light-btn {
+//   width: 104px;
+//   height: 24px;
+//   line-height: 24px;
+//   border-radius: 2px;
+// }
+
+/*两侧面板中的搜索框样式*/
+.panel-search {
+  position: relative;
+  height: 34px;
+  padding: 0 16px;
+}
+
+.panel-search input {
+  width: 100%;
+  height: 34px;
+  border: none;
+  border-bottom: 1px solid #e7e7e7;
+  padding: 0 20px;
+}
+
+.panel-search input:hover,
+.panel-search input:focus {
+  border-bottom: 1px solid #348fe0;
+}
+
+.panel-search i.j-search {
+  position: absolute;
+  top: 7px;
+  font-size: 18px;
+  color: #9e9e9e;
+}
+
+.panel-search i.j-search:hover {
+  background-color: #eee;
+}
+
+.panel-search i.j-add {
+  position: absolute;
+  top: 8px;
+  right: 16px;
+  font-size: 16px;
+  color: #9e9e9e;
+}
+
+.panel-search i.j-add:hover {
+  color: #348fe0;
+  cursor: pointer;
+}
+
+/*axure版本复选框*/
+.el-checkbox__input.is-checked .el-checkbox__inner,
+.el-checkbox__input.is-indeterminate .el-checkbox__inner {
+  background: #348fe0;
+  border-color: #348fe0;
+}
+
+.el-checkbox__inner:hover {
+  border-color: #348fe0;
+}
+
+/* 右侧面板 */
+.panel-div .attr-editors {
+  margin-top: 1px;
+}
+
+/*右侧面板输入框样式*/
+.panel-div .attr-editors input.el-input__inner::placeholder,
+.panel-div .event-editor input.el-input__inner::placeholder {
+  color: #b3b3b3;
+}
+
+.panel-div .attr-editors input.el-input__inner:hover,
+.panel-div .attr-editors input.el-input__inner:focus,
+.panel-div .event-editor input.el-input__inner:hover,
+.panel-div .event-editor input.el-input__inner:focus {
+  border-bottom-color: #348fe0;
+}
+
+.panel-div .attr-editors textarea.el-textarea__inner:hover,
+.panel-div .attr-editors textarea.el-textarea__inner:focus {
+  border-color: #348fe0;
+}
+
+.panel-div .attr-editors input.el-input__inner[readonly] {
+  color: #727272;
+}
+
+.panel-div .attr-editors input.el-input__inner[readonly]:hover,
+.panel-div .attr-editors input.el-input__inner[readonly]:focus {
+  border-bottom-color: #e7e7e7;
+}
+
+// 右侧面板 数据来源 样式
+.panel-div .attr-editors .el-collapse-item.data-source-config {
+  >div>.el-collapse-item__header {
+    display: none;
+  }
+}
+
+/* 确认框 */
+.jxd-el-message-box.el-message-box {
+  width: 420px;
+  height: 160px;
+  border-radius: 4px;
+  padding-bottom: 16px;
+  border: 1px solid #e7e7e7;
+  box-shadow: 0px 15px 50px 0px rgba(0, 0, 0, 0.2);
+}
+
+/* 确认框顶部 */
+.jxd-el-message-box .el-message-box__header {
+  padding: 6px 16px;
+  height: 32px;
+  background-color: #f4f4f4;
+}
+
+.jxd-el-message-box .el-message-box__header .el-message-box__title {
+  font-size: 14px;
+  font-weight: 600;
+  color: #333651;
+  height: 20px;
+  line-height: 20px;
+}
+
+.jxd-el-message-box .el-message-box__header .el-message-box__headerbtn {
+  top: 0;
+  right: 0;
+  height: 32px;
+  line-height: 0;
+  width: 38px;
+  border-radius: 0 3px 0 0;
+}
+
+.jxd-el-message-box .el-message-box__header .el-message-box__headerbtn .el-message-box__close {
+  color: #969696;
+  font-size: 14px;
+}
+
+.jxd-el-message-box .el-message-box__header .el-message-box__headerbtn:hover .el-message-box__close {
+  color: #727272;
+}
+
+/* 确认框中间内容 */
+.jxd-el-message-box .el-message-box__content {
+  display: flex;
+  height: calc(100% - 56px);
+  padding: 16px 16px;
+  font-size: 12px;
+  font-weight: 400;
+  color: #333333;
+}
+
+.jxd-el-message-box .el-message-box__container {
+  //top: 50%;
+  //left: 50%;
+  //transform: translate(-50%, -50%);
+  display: inline-block;
+}
+
+.jxd-el-message-box .el-message-box__content .el-message-box__status {
+  //float: left;
+  font-size: 16px !important;
+  color: #ef9a00;
+}
+
+.el-message-box__status.ele-warning-confirm,
+.jxd-el-message-box.jxd-alert-box .el-message-box__status {
+  min-width: 56px;
+  height: 56px;
+  background-image: url('../img/attributes/confirm/confirm_warning.png');
+  background-repeat: no-repeat;
+}
+
+.jxd-el-message-box.jxd-alert-box .el-message-box__content .el-message-box__status:before {
+  content: '';
+}
+
+.jxd-el-message-box.jxd-alert-box .el-message-box__content .el-message-box__message p {
+  padding: 16px 0;
+}
+
+.jxd-el-message-box .el-message-box__content .el-message-box__status+.el-message-box__message {
+  //float: left;
+  margin-left: 56px;
+  width: 330px;
+  padding: 0;
+  color: #333651;
+}
+
+/* 当有且只有一行提示语时的样式*/
+.jxd-el-message-box .el-message-box__content .el-message-box__status+.el-message-box__message div p:nth-last-child(1):first-child {
+  margin: 16px 0;
+}
+
+/* 当有且只有两行提示语时的样式（第一行）*/
+.jxd-el-message-box .el-message-box__content .el-message-box__status+.el-message-box__message div p:nth-last-child(2):first-child {
+  margin-top: 5px;
+  font-weight: bold;
+  font-size: 14px;
+  color: #333651;
+  text-align: justify;
+  line-height: 20px;
+}
+
+/* 当有且只有两行提示语时的样式（第二行）*/
+.jxd-el-message-box .el-message-box__content .el-message-box__status+.el-message-box__message div p:nth-last-child(2):first-child~p {
+  height: 17px;
+  font-weight: normal;
+  font-size: 12px;
+  color: #333651;
+}
+
+/* 确认框底部按钮 */
+.jxd-el-message-box .el-message-box__btns {
+  height: 24px;
+  padding: 0 16px;
+}
+
+.jxd-el-message-box .el-message-box__btns button {
+  padding: 0 14px;
+  height: 24px;
+  margin-left: 10px;
+  // line-height: 24px;
+  min-width: 60px;
+  border-color: #348fe0;
+  color: #348fe0;
+  border-radius: 2px;
+  font-size: 14px;
+  font-weight: 400;
+}
+
+/* 取消按钮悬浮 */
+.jxd-el-message-box .el-message-box__btns button:hover {
+  color: #ffffff;
+  background-color: #348fe0;
+  border-color: #348fe0;
+}
+
+/* 确定按钮悬浮 */
+.jxd-el-message-box .el-message-box__btns button.el-button--primary:hover {
+  background-color: #2e81ca;
+  color: #ffffff;
+}
+
+.jxd-el-message-box .el-message-box__btns button.el-button--primary {
+  background: #348fe0;
+  border-color: #348fe0;
+  color: #fff;
+}
+
+.jxd-el-message-box .el-message-box__btns button.el-button--primary:hover {
+  background-color: #2e81ca;
+  border-color: #2e81ca;
+}
+
+.jxd-el-message-box .el-message-box__btns .el-button+.el-button {
+  margin-left: 10px;
+}
+
+.jxd-el-message-box .el-message-box__btns button:nth-child(2) {
+  margin-left: 0;
+}
+
+/*消息提示框*/
+.jxd-el-message.el-message {
+  min-width: 40px;
+  max-width: 694px;
+  margin-top: 9vh;
+  border-radius: 2px;
+  padding: 10px 14px;
+  font-size: 14px;
+  font-weight: 400;
+  box-shadow: 0px 4px 8px 0px rgba(0, 0, 0, 0.1);
+  align-items: inherit;
+  z-index: 9999 !important;
+}
+
+.el-message.el-message--success.is-center {
+  padding: 10px 14px;
+  height: 42px;
+  min-width: 40px;
+}
+
+.jxd-el-message .el-message__icon {
+  margin-right: 5px;
+  height: 20px;
+  line-height: 20px;
+}
+
+.jxd-el-message.el-message--success .el-message__content,
+.jxd-el-message.el-message--warning .el-message__content,
+.jxd-el-message.el-message--error .el-message__content {
+  line-height: 20px;
+  // height: 20px;
+  color: #333651;
+}
+
+/*成功类消息提示框*/
+.jxd-el-message.el-message--success {
+  border-color: #b8e3a8;
+  background-color: #f3faf0;
+}
+
+.jxd-el-message.el-message--success .el-icon-success {
+  color: #62c13b;
+}
+
+/*警告类消息提示框*/
+.jxd-el-message.el-message--warning {
+  border-color: #f8d28d;
+  background-color: #fef7eb;
+}
+
+.jxd-el-message.el-message--warning .el-icon-warning {
+  color: #ffab17;
+}
+
+/*错误类消息提示框*/
+.jxd-el-message.el-message--error {
+  border-color: #fbafb9;
+  background-color: #fff1f3;
+}
+
+.jxd-el-message.el-message--error .el-icon-error {
+  color: #f44e63;
+}
+
+.jf-tool-content .resource-wapper,
+.tree-wrap {
+  width: calc(100% - 1px);
+}
+
+/* 公共的下拉框弹出层样式 */
+.select-dropdowm.el-select-dropdown {
+  border: 1px solid #d1d1d1;
+  border-radius: 0;
+  box-shadow: 0px 0px 8px 0px rgba(0, 0, 0, 0.2);
+}
+
+.select-dropdowm.el-select-dropdown.el-popper[x-placement^='bottom'] {
+  margin-top: 2px;
+  margin-bottom: 0;
+}
+
+/* 小三角 */
+.select-dropdowm.el-select-dropdown.el-popper[x-placement^='bottom'] .popper__arrow,
+.select-dropdowm.el-popper[x-placement^='top'] .popper__arrow {
+  display: none;
+}
+
+.select-dropdowm.el-select-dropdown .el-select-dropdown__list {
+  padding: 2px 0;
+}
+
+.select-dropdowm.el-select-dropdown .el-select-dropdown__item {
+  height: 28px;
+  line-height: 28px;
+  color: #333;
+  font-size: 12px;
+}
+
+.select-dropdowm.el-select-dropdown .el-select-dropdown__item.hover,
+.select-dropdowm.el-select-dropdown .el-select-dropdown__item:hover {
+  background-color: #eaf3fb;
+}
+
+.el-select-dropdown__item.selected {
+  color: #333;
+  font-weight: 400;
+}
+
+/*替换下拉框右侧图标*/
+.select-small-arrow.el-select .el-input__suffix {
+  right: 0;
+  top: 0;
+  transform: rotate(180deg);
+}
+
+/*级联选择小图标修改*/
+.cascader-small-arrow.el-cascader .el-input__suffix {
+  right: -2px;
+  top: 0;
+}
+
+.select-small-arrow.el-select .el-input__suffix .el-icon-arrow-up,
+.cascader-small-arrow.el-cascader .el-input__suffix .el-icon-arrow-down {
+  font-size: 16px !important;
+  width: 14px;
+  color: #d1d1d1;
+}
+
+.select-small-arrow.el-select .el-input__suffix .el-icon-arrow-up:before,
+.cascader-small-arrow.el-cascader .el-input__suffix .el-icon-arrow-down:before {
+  content: '\e721';
+  font-family: 'jxdAxe';
+}
+
+.select-small-arrow.el-select .el-input__suffix .el-icon-circle-close,
+.cascader-small-arrow.el-cascader .el-input__suffix .el-icon-circle-close {
+  font-size: 16px !important;
+  width: 14px;
+  color: #d1d1d1;
+}
+
+.select-small-arrow.el-select .el-input__suffix .el-icon-circle-close:before,
+.cascader-small-arrow.el-cascader .el-input__suffix .el-icon-circle-close:before {
+  content: '\e708';
+  font-family: 'jxdAxe';
+}
+
+/*替换输入框右侧清空图标*/
+.input-small-close.el-input .el-input__suffix {
+  right: 0;
+  top: 0;
+}
+
+.input-small-close.el-input .el-input__suffix .el-input__icon.el-icon-circle-close {
+  font-size: 16px !important;
+  width: 14px;
+  color: #d1d1d1;
+}
+
+.input-small-close.el-input .el-input__suffix .el-input__icon.el-icon-circle-close:before,
+.input-pwd.el-input.el-input--suffix .el-input__suffix .el-input__suffix-inner .el-icon-circle-close:before {
+  content: '\e708';
+  font-size: 16px;
+  font-family: 'jxdAxe';
+}
+
+/*----- 页面面板、大纲面板浮窗[toolTip]样式 内边距10px -----*/
+.project-tip.el-tooltip__popper {
+  transform: translate(-10px, -2px);
+  margin: 0;
+  padding: 10px 10px !important;
+  background-color: #ffffff !important;
+  max-width: 220px;
+  border-radius: 0;
+  font-size: 12px;
+  color: #333333;
+  box-shadow: 0px 0px 8px 0px rgba(0, 0, 0, 0.2) !important;
+}
+
+/* 文字超长...显示 */
+.project-tip.el-tooltip__popper .project-tip-inner {
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  overflow: hidden;
+}
+
+.project-tip.el-tooltip__popper.is-light {
+  border: none !important;
+}
+
+.project-tip.el-tooltip__popper[x-placement^='top'] .popper__arrow,
+.project-tip.el-tooltip__popper[x-placement^='top'] .popper__arrow:after {
+  border-top-color: #ffffff;
+}
+
+/* 下拉框样式 */
+.jxd-cascader,
+.jxd-el-dialog .jxd-select,
+.jxd-el-dialog .jxd-cascader,
+.panel-div .attr-editors .el-select {
+  width: 100%;
+}
+
+.jxd-input,
+.jxd-cascader,
+.jxd-input-number,
+.jxd-el-dialog .el-input,
+.jxd-el-dialog .el-cascader,
+.jxd-el-dialog .el-input-number,
+.panel-div .attr-editors .el-input,
+.panel-div .attr-editors .el-select .el-input {
+  height: 20px;
+  line-height: 18px;
+}
+
+/* 下拉框图标 */
+.action-param .el-select .el-input__suffix .el-select__caret,
+.jxd-el-dialog .el-select .el-input__suffix .el-select__caret,
+.panel-div .attr-editors .el-select .el-input__suffix .el-select__caret {
+  width: 16px;
+  color: #d1d1d1;
+  line-height: 20px;
+  font-size: 16px;
+}
+
+.action-param .el-select .el-select__caret.el-icon-arrow-up,
+.jxd-el-dialog .el-select .el-select__caret.el-icon-arrow-up,
+.panel-div .attr-editors .el-select .el-select__caret.el-icon-arrow-up {
+  transform: rotateZ(0);
+}
+
+.jxd-cascader .el-input .el-icon-arrow-down.is-reverse,
+.jxd-el-dialog .el-cascader .el-input .el-icon-arrow-down.is-reverse,
+.action-param .el-select .el-select__caret.el-icon-arrow-up.is-reverse,
+.jxd-el-dialog .el-select .el-select__caret.el-icon-arrow-up.is-reverse,
+.panel-div .attr-editors .el-select .el-select__caret.el-icon-arrow-up.is-reverse {
+  transform: rotateZ(180deg);
+}
+
+/* 输入框样式 */
+.jxd-input .el-input__inner,
+.jxd-cascader .el-input__inner,
+.jxd-el-dialog .el-input__inner,
+.panel-div .attr-editors input.el-input__inner,
+.panel-div .event-editor input.el-input__inner,
+.panel-div .attr-editors .el-select .el-input__inner,
+.panel-div .attr-editors .el-input-number .el-input__inner {
+  height: 20px;
+  padding-left: 0;
+  border: none;
+  border-bottom: 1px solid #e7e7e7;
+  border-radius: 0;
+  line-height: 20px;
+  font-size: 12px;
+  font-weight: 400;
+  color: #333;
+  text-align: left;
+}
+
+.panel-div .attr-editors .el-input-number .el-input__inner:disabled {
+  color: #d1d1d1;
+}
+
+/* 输入框悬浮、获取焦点样式 */
+.jxd-input .el-input__inner:hover,
+.jxd-input .el-input__inner:focus,
+.jxd-cascader .el-input .el-input__inner:focus,
+.jxd-cascader .el-input.is-focus .el-input__inner,
+.jxd-el-dialog .el-dialog__body .el-input__inner:hover,
+.jxd-el-dialog .el-dialog__body .el-input__inner:focus,
+.jxd-el-dialog .el-cascader .el-input.is-focus .el-input__inner,
+.panel-div .attr-editors .el-input-number .el-input__inner:focus {
+  border-bottom-color: #348fe0;
+}
+
+.jxd-input .el-input__suffix,
+.action-param .el-input__suffix,
+.jxd-el-dialog .el-input__suffix,
+.panel-div .attr-editors .el-input__suffix {
+  right: -2px;
+}
+
+.action-param .el-input__suffix .el-icon-close,
+.jxd-input .el-input__suffix .el-input__clear.el-icon-circle-close,
+.action-param .el-input__suffix .el-input__clear.el-icon-circle-close,
+.jxd-el-dialog .el-input__suffix .el-input__clear.el-icon-circle-close {
+  width: 16px;
+  line-height: 20px;
+  color: #d1d1d1;
+  font-size: 16px;
+}
+
+.action-param .el-input__suffix .el-icon-close::before,
+.action-param .el-select .el-icon-circle-close::before,
+.jxd-el-dialog .el-select .el-icon-circle-close::before,
+.jxd-cascader .el-input__suffix .el-icon-circle-close::before,
+.panel-div .attr-editors .el-select .el-icon-circle-close::before,
+.jxd-input .el-input__suffix .el-input__clear.el-icon-circle-close::before,
+.jxd-el-dialog .el-cascader .el-input__suffix .el-icon-circle-close::before,
+.jxd-el-dialog .el-input__suffix .el-input__clear.el-icon-circle-close::before {
+  font-family: 'jxdAxe';
+  content: '\e7fd';
+}
+
+/* 级联选择 */
+.jxd-cascader .el-input__suffix,
+.jxd-cascader .el-input .el-icon-arrow-down,
+.jxd-el-dialog .elcascader .el-input__suffix,
+.jxd-el-dialog .el-cascader .el-input .el-icon-arrow-down {
+  right: -2px;
+  width: 16px;
+  height: 20px;
+  line-height: 20px;
+  font-size: 16px;
+  color: #d1d1d1;
+}
+
+.panel-div .el-select .el-icon-arrow-up::before,
+.jxd-cascader .el-input__suffix .el-icon-arrow-up:before,
+.jxd-cascader .el-input__suffix .el-icon-arrow-down:before,
+.action-param .el-select .el-select__caret.el-icon-arrow-up::before,
+.panel-div .attr-editors .el-input-number .el-input-number__decrease .el-icon-arrow-down::before,
+.panel-div .attr-editors .el-input-number .el-input-number__increase .el-icon-arrow-up::before,
+.jxd-el-dialog .el-icon-arrow-up::before,
+.jxd-el-dialog .el-cascader .el-input__suffix .el-icon-arrow-up:before,
+.jxd-el-dialog .el-cascader .el-input__suffix .el-icon-arrow-down:before,
+.jxd-el-dialog .el-input-number .el-input-number__decrease .el-icon-arrow-down::before,
+.jxd-el-dialog .el-input-number .el-input-number__increase .el-icon-arrow-up::before {
+  font-family: 'jxdAxe';
+  content: '\e721';
+}
+
+.jxd-cascader .el-input__suffix .el-icon-circle-close,
+.jxd-cascader .el-input__suffix .el-icon-circle-close,
+.jxd-el-dialog .el-cascader .el-input__suffix .el-icon-circle-close,
+.jxd-el-dialog .el-cascader .el-input__suffix .el-icon-circle-close {
+  font-size: 16px;
+  width: 16px;
+  color: #d1d1d1;
+}
+
+/* 下拉框样式 */
+.jxd-el-dialog .jxd-select,
+.jxd-el-dialog .jxd-cascader {
+  width: 100%;
+}
+
+.jxd-el-dialog .el-input,
+.jxd-el-dialog .el-cascader,
+.jxd-el-dialog .el-input-number {
+  height: 20px;
+  line-height: 18px;
+}
+
+/* 下拉框图标 */
+.jxd-el-dialog .el-select .el-input__suffix .el-select__caret {
+  width: 16px;
+  color: #d1d1d1;
+  line-height: 20px;
+  font-size: 16px;
+}
+
+.jxd-el-dialog .el-select .el-select__caret.el-icon-arrow-up {
+  transform: rotateZ(0);
+}
+
+.jxd-el-dialog .el-cascader .el-input .el-icon-arrow-down.is-reverse,
+.jxd-el-dialog .el-select .el-select__caret.el-icon-arrow-up.is-reverse {
+  transform: rotateZ(180deg);
+}
+
+/* 输入框样式 */
+.jxd-el-dialog .el-input__inner {
+  height: 20px;
+  padding-left: 0;
+  border: none;
+  border-bottom: 1px solid #e7e7e7;
+  border-radius: 0;
+  line-height: 20px;
+  font-size: 12px;
+  font-weight: 400;
+  color: #333;
+  text-align: left;
+}
+
+/* 输入框悬浮、获取焦点样式 */
+.jxd-el-dialog .el-dialog__body .el-input__inner:hover,
+.jxd-el-dialog .el-dialog__body .el-input__inner:focus,
+.jxd-el-dialog .el-cascader .el-input.is-focus .el-input__inner {
+  border-bottom-color: #348fe0;
+}
+
+.jxd-el-dialog .el-input__suffix {
+  right: -2px;
+}
+
+.jxd-el-dialog .el-input__suffix .el-input__clear.el-icon-circle-close {
+  width: 16px;
+  line-height: 20px;
+  color: #d1d1d1;
+  font-size: 16px;
+}
+
+.jxd-el-dialog .el-select .el-icon-circle-close::before,
+.jxd-el-dialog .el-cascader .el-input__suffix .el-icon-circle-close::before,
+.jxd-el-dialog .el-input__suffix .el-input__clear.el-icon-circle-close::before {
+  font-family: 'jxdAxe';
+  content: '\e7fd';
+}
+
+/* 级联选择 */
+.jxd-el-dialog .elcascader .el-input__suffix,
+.jxd-el-dialog .el-cascader .el-input .el-icon-arrow-down {
+  right: -2px;
+  width: 16px;
+  height: 20px;
+  line-height: 20px;
+  font-size: 16px;
+  color: #d1d1d1;
+}
+
+.jxd-el-dialog .el-icon-arrow-up::before,
+.jxd-el-dialog .el-cascader .el-input__suffix .el-icon-arrow-up:before,
+.jxd-el-dialog .el-cascader .el-input__suffix .el-icon-arrow-down:before,
+.jxd-el-dialog .el-input-number .el-input-number__decrease .el-icon-arrow-down::before,
+.jxd-el-dialog .el-input-number .el-input-number__increase .el-icon-arrow-up::before {
+  font-family: 'jxdAxe';
+  content: '\e721';
+}
+
+.jxd-el-dialog .el-cascader .el-input__suffix .el-icon-circle-close,
+.jxd-el-dialog .el-cascader .el-input__suffix .el-icon-circle-close {
+  font-size: 16px;
+  width: 16px;
+  color: #d1d1d1;
+}
+
+/* 数字 */
+.jxd-el-dialog .el-input-number {
+  position: relative;
+  width: 100%;
+  height: 20px;
+  font-size: 12px;
+  line-height: 20px;
+  text-align: left;
+}
+
+.jxd-el-dialog .el-input-number input.el-input__inner {
+  font-size: 14px;
+}
+
+.jxd-el-dialog .el-input-number.is-controls-right .el-input__inner {
+  padding: 0;
+}
+
+/* 右侧箭头容器 */
+.jxd-el-dialog .el-input-number.el-input-number.is-controls-right>span {
+  right: -2px;
+  height: 11px;
+  width: 16px;
+  background-color: transparent;
+  border: none;
+  line-height: 13px;
+  font-size: 16px;
+  color: #d1d1d1;
+}
+
+/* 箭头 */
+.jxd-el-dialog .el-input-number.is-controls-right .el-input-number__decrease,
+.jxd-el-dialog .el-input-number.is-controls-right .el-input-number__increase {
+  display: none;
+}
+
+.jxd-el-dialog .el-input-number:hover .el-input-number__decrease,
+.jxd-el-dialog .el-input-number:hover .el-input-number__increase {
+  display: inline-block;
+  width: 16px;
+  background: transparent;
+  border: none;
+}
+
+.jxd-el-dialog .el-input-number .el-input-number__increase {
+  transform: rotateZ(180deg);
+  top: 0;
+}
+
+.jxd-el-dialog .el-input-number .is-controls-right .el-input-number__decrease {
+  bottom: 0;
+}
+
+.jxd-el-dialog .el-input-number.is-controls-right .el-input-number__decrease [class*='el-icon'],
+.jxd-el-dialog .el-input-number.is-controls-right .el-input-number__increase [class*='el-icon'] {
+  transform: scale(1);
+}
+
+/* 鼠标悬浮效果 */
+.jxd-el-dialog .el-input-number.el-input-number .el-input-number__decrease:hover,
+.jxd-el-dialog .el-input-number.el-input-number .el-input-number__increase:hover {
+  color: #348fe0;
+}
+
+/* 弹窗取消按钮 */
+.jxd-el-dialog .dialog-footer .jxd-dialog-cancel,
+.jxd-el-dialog .dialog-footer.bottom .jxd-dialog-cancel {
+  @include button_designer_secondary_style;
+}
+
+/* 禁用效果 */
+.jxd-el-dialog .el-input-number.el-input.is-disabled .el-input__innerr {
+  display: none;
+  background-color: #ffffff;
+  color: #d1d1d1;
+}
+
+.jxd-el-dialog .el-input-number.el-input.is-disabled .el-input__inner:hover {
+  border-bottom: 1px solid #e7e7e7;
+}
+
+/* 数字 */
+.jxd-el-dialog .el-input-number,
+.panel-div .attr-editors .el-input-number {
+  position: relative;
+  width: 100%;
+  height: 20px;
+  font-size: 12px;
+  line-height: 20px;
+  text-align: left;
+}
+
+.jxd-el-dialog .el-input-number input.el-input__inner,
+.panel-div .attr-editors .el-input-number input.el-input__inner {
+  font-size: 14px;
+}
+
+.jxd-el-dialog .el-input-number.is-controls-right .el-input__inner,
+.panel-div .attr-editors .el-input-number.is-controls-right .el-input__inner {
+  padding: 0;
+}
+
+/*鼠标悬浮时底部边框颜色*/
+.panel-div .attr-editors .el-input-number.is-controls-right:hover .el-input__inner {
+  border-color: #409eff;
+}
+
+/* 右侧箭头容器 */
+.jxd-el-dialog .el-input-number.el-input-number.is-controls-right>span,
+.panel-div .attr-editors .el-input-number.el-input-number.is-controls-right>span {
+  right: -2px;
+  height: 11px;
+  width: 16px;
+  background-color: transparent;
+  border: none;
+  line-height: 13px;
+  font-size: 16px;
+  color: #d1d1d1;
+}
+
+/* 箭头 */
+.jxd-el-dialog .el-input-number.is-controls-right .el-input-number__decrease,
+.jxd-el-dialog .el-input-number.is-controls-right .el-input-number__increase,
+.panel-div .attr-editors .el-input-number.is-controls-right .el-input-number__decrease,
+.panel-div .attr-editors .el-input-number.is-controls-right .el-input-number__increase {
+  display: none;
+}
+
+.jxd-el-dialog .el-input-number:hover .el-input-number__decrease,
+.jxd-el-dialog .el-input-number:hover .el-input-number__increase,
+.panel-div .attr-editors .el-input-number:hover .el-input-number__decrease,
+.panel-div .attr-editors .el-input-number:hover .el-input-number__increase {
+  display: inline-block;
+  width: 16px;
+  background: transparent;
+  border: none;
+}
+
+.jxd-el-dialog .el-input-number .el-input-number__increase,
+.panel-div .attr-editors .el-input-number .el-input-number__increase {
+  transform: rotateZ(180deg);
+  top: 0;
+}
+
+.jxd-el-dialog .el-input-number .is-controls-right .el-input-number__decrease,
+.panel-div .attr-editors .el-input-number .is-controls-right .el-input-number__decrease {
+  bottom: 0;
+}
+
+.jxd-el-dialog .el-input-number.is-controls-right .el-input-number__decrease [class*='el-icon'],
+.jxd-el-dialog .el-input-number.is-controls-right .el-input-number__increase [class*='el-icon'],
+.panel-div .attr-editors .el-input-number.is-controls-right .el-input-number__decrease [class*='el-icon'],
+.panel-div .attr-editors .el-input-number.is-controls-right .el-input-number__increase [class*='el-icon'] {
+  transform: scale(1);
+}
+
+/* 鼠标悬浮效果 */
+.jxd-el-dialog .el-input-number.el-input-number .el-input-number__decrease:hover,
+.jxd-el-dialog .el-input-number.el-input-number .el-input-number__increase:hover,
+.panel-div .attr-editors .el-input-number.el-input-number .el-input-number__decrease:hover,
+.panel-div .attr-editors .el-input-number.el-input-number .el-input-number__increase:hover {
+  color: #348fe0;
+}
+
+/* 禁用效果 */
+.jxd-el-dialog .el-input-number.el-input.is-disabled .el-input__inner,
+.panel-div .attr-editors .el-input-number.el-input.is-disabled .el-input__inner {
+  display: none;
+  background-color: #ffffff;
+  color: #d1d1d1;
+}
+
+.jxd-el-dialog .el-input-number.el-input.is-disabled .el-input__inner:hover,
+.panel-div .attr-editors .el-input-number.el-input.is-disabled .el-input__inner:hover {
+  border-bottom: 1px solid #e7e7e7;
+}
+
+/* 输入框…… 的错误提示 */
+.jxd-form-error {
+  position: absolute;
+  top: calc(100% + 1px);
+  padding: 0 8px;
+  background-color: #fff1f3;
+  color: #f44e63;
+  font-size: 12px;
+  line-height: 22px;
+}
+
+/* esc退出组件选择消息提示框的样式 */
+.esc-notification {
+  border: 1px solid #e7e7e7;
+  box-shadow: 0 15px 50px 0 rgba(0, 0, 0, 0.2);
+  border-radius: 4px;
+}
+
+.esc-notification .el-notification__title {
+  font-weight: 600;
+  font-size: 14px;
+  color: #333651;
+}
+
+.esc-notification .el-notification__content {
+  font-width: 179.46px;
+  font-height: 9.54px;
+  margin-top: 2px;
+  font-size: 12px;
+}
+
+.jxd-select-popper {
+  max-width: 50vw;
+}
+
+// 关联表单选择数据弹窗
+.data-table-wrapper {
+  ::-webkit-scrollbar {
+    width: 16px;
+    height: 16px;
+    overflow: auto;
+  }
+
+  // 垂直滚动条
+  ::-webkit-scrollbar-thumb:vertical {
+    background: (rgba(209, 209, 209, 0.7));
+    border-radius: 7px;
+    background-clip: content-box;
+    border-right: 4px solid transparent;
+    border-left: 4px solid transparent;
+
+    &:hover {
+      background: (rgba(209, 209, 209, 1));
+      background-clip: content-box;
+      border-right: 4px solid transparent;
+      border-left: 4px solid transparent;
+    }
+  }
+
+  // 轨道
+  ::-webkit-scrollbar-track {
+    background-color: inherit;
+    border: 0;
+  }
+
+  // 水平滚动条
+  ::-webkit-scrollbar-thumb:horizontal {
+    background: (rgba(209, 209, 209, 0.7));
+    border-radius: 7px;
+    background-clip: content-box;
+    border-bottom: 4px solid transparent;
+    border-top: 4px solid transparent;
+
+    &:hover {
+      background: (rgba(209, 209, 209, 1));
+      background-clip: content-box;
+      border-bottom: 4px solid transparent;
+      border-top: 4px solid transparent;
+    }
+  }
+
+  // 水平滚动条轨道
+  ::-webkit-scrollbar-track:horizontal {
+    background-color: inherit;
+    border: 0;
+  }
+}
+
+.jxd-select {
+  .el-input {
+    height: 20px;
+    line-height: 18px;
+
+    &__inner {
+      height: 20px;
+      padding-left: 0;
+      border: none;
+      border-bottom: 1px solid #e7e7e7;
+      border-radius: 0;
+      line-height: 20px;
+      font-size: 12px;
+      font-weight: 400;
+      color: #333;
+      text-align: left;
+
+      &:hover,
+      &:focus {
+        border-bottom-color: #348fe0;
+      }
+    }
+
+    &__suffix {
+      right: -2px;
+
+      .el-input__clear.el-icon-circle-close {
+        width: 16px;
+        line-height: 20px;
+        color: #d1d1d1;
+        font-size: 16px;
+
+        &::before {
+          font-family: 'jxdAxe';
+          content: '\e7fd';
+        }
+      }
+
+      .el-select__caret {
+        width: 16px;
+        color: #d1d1d1;
+        line-height: 20px;
+        font-size: 16px !important;
+      }
+    }
+
+    .el-select__caret {
+      font-size: 16px;
+      height: 20px;
+      line-height: 20px;
+    }
+  }
+
+  .el-select__caret.el-icon-arrow-up {
+    transform: rotateZ(0);
+  }
+
+  .el-select__caret.el-icon-arrow-up.is-reverse {
+    transform: rotateZ(180deg);
+  }
+
+  .el-icon-circle-close::before {
+    font-family: 'jxdAxe';
+    content: '\e7fd';
+  }
+
+  .el-icon-arrow-up:before {
+    font-family: jxdAxe;
+    content: '\e721';
+  }
+}
+
+// 屏蔽数据表格的部分功能 START
+.jxdn-noCode-table-data-filter.__h_filter-dialog {
+  .el-dialog__body {
+
+    // 屏蔽「自定义筛选」
+    div[id='tab-custom'] {
+      display: none;
+    }
+  }
+
+  // 屏蔽「保存为查询方案」
+  .el-dialog__footer {
+    .dialog-footer__left {
+      .save-filter {
+        display: none;
+      }
+    }
+  }
+}
+
+.add-filter-item-popover {
+  .add-filter-item-dropdown-menu {
+    .dropdown-item-list {
+      max-height: 250px;
+    }
+  }
+}
+
+// 设计器-用户、组织选择样式
+.n-el-dialog-custom-style.el-dialog {
+  .el-dialog__body {
+    .bottom.dialog-footer {
+      height: 24px;
+
+      .el-button.button {
+        &.confirm{
+          @include button_designer_main_style;
+        }
+        &.cancel {
+          @include button_designer_secondary_style;
+        }
+      }
+    }
+  }
+}
+// css脚本导入样式
+.jxd-el-dialog.small-dialog.scrip-import.jxd-new-el-dialog-style {
+  width: 460px;
+
+  .el-dialog__body {
+    padding: 0px 0px $--dialog-bottom-padding-size 0px !important;
+
+    .import-body {
+      .import-body-description {
+        margin: 0 16px;
+      }
+
+      .import-body-group {
+        margin: 24px 16px;
+
+        .import-body-group-label {
+          width: 73px;
+
+        }
+      }
+
+      .import-body-upload {
+        margin: 0 16px;
+      }
+    }
+  }
+}
+
+// 设计器-二次确认弹窗自定义样式
+.n-confirm-dialog-custom-style.el-dialog {
+  .j-message-box-container {
+    &-content {
+      font-size: 12px;
+    }
+    &-footer {
+      &-cancel .el-button {
+        @include button_designer_secondary_style;
+      }
+      &-ok .el-button {
+        @include button_designer_main_style;
+      }
+    }
+  }
+}
+
+.jxd-el-dialog.jxd-new-el-dialog-style,
+.jxd-n-el-dialog.jxd-new-el-dialog-style {
+  display: flex;
+  flex-direction: column;
+  height: unset;
+  border-radius: $--dialog-border-radius-size !important;
+
+  .el-dialog__header {
+    @include dialog_body_padding;
+    height: unset;
+    line-height: unset;
+    background-color: #fff;
+    display: flex;
+    justify-content: space-between;
+    border-radius: $--dialog-border-radius-size $--dialog-border-radius-size 0 0;
+
+    .el-dialog__headerbtn {
+      @include dialog_header__headerbtn;
+      position: unset;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+
+      .el-dialog__close {
+        @include dialog_header_close;
+      }
+
+      &:hover {
+        .el-dialog__close {
+          color: $--dialog-header-close-color;
+          transform: unset;
+        }
+      }
+    }
+
+    .el-dialog__title {
+      @include dialog_body_header_title;
+      text-align: left;
+      font-size: $--dialog-header-font-size;
+      font-weight: normal;
+    }
+  }
+
+  .el-dialog__body {
+    padding: 0 $--dialog-padding-size $--dialog-bottom-padding-size $--dialog-padding-size;
+    flex: 1;
+    overflow: hidden;
+    height: unset;
+    border-radius: 0px 0px $--dialog-border-radius-size $--dialog-border-radius-size;
+
+    .n-batch-edit-option {
+      padding: 0;
+    }
+  }
+
+  &.user-org-select-dialog .el-dialog__body {
+    padding: 0 $--dialog-padding-size $--dialog-bottom-padding-size $--dialog-padding-size !important;
+  }
+  .el-dialog__footer{
+    border-radius: 0px 0px $--dialog-border-radius-size $--dialog-border-radius-size;
+  }
+}
+
+// 屏蔽数据表格的部分功能 END
+

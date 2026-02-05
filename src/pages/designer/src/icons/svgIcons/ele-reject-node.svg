@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 40 40" class="design-iconfont">
+  <defs>
+    <linearGradient x1="50%" y1="136%" x2="50%" y2="-63%" id="me9n5sigia">
+      <stop stop-color="#F57200" offset="0%"/>
+      <stop stop-color="#FF992F" offset="52%"/>
+      <stop stop-color="#FF9F38" offset="55%"/>
+      <stop stop-color="#FFD883" offset="100%"/>
+    </linearGradient>
+    <linearGradient x1="50%" y1="100%" x2="50%" y2="0%" id="s6wlox07pb">
+      <stop stop-color="#006EE9" offset="0%"/>
+      <stop stop-color="#299AFF" offset="25%"/>
+      <stop stop-color="#83C4FF" offset="100%"/>
+    </linearGradient>
+    <linearGradient x1="49.6666667%" y1="135.333333%" x2="49.6666667%" y2="-63.6666667%" id="cklssppf5c">
+      <stop stop-color="#F57200" offset="0%"/>
+      <stop stop-color="#FF992F" offset="52%"/>
+      <stop stop-color="#FF9F38" offset="55%"/>
+      <stop stop-color="#FFD883" offset="100%"/>
+    </linearGradient>
+    <linearGradient x1="104.636364%" y1="50%" x2="-78.3636364%" y2="50%" id="m0uujvepfd">
+      <stop stop-color="#006EE9" offset="0%"/>
+      <stop stop-color="#299AFF" offset="25%"/>
+      <stop stop-color="#83C4FF" offset="100%"/>
+    </linearGradient>
+  </defs>
+  <g fill="none" fill-rule="evenodd">
+    <path d="M32,22 C34.7614237,22 37,24.2385763 37,27 C37,29.7614237 34.7614237,32 32,32 C29.2385763,32 27,29.7614237 27,27 C27.0376541,24.2543243 29.2543243,22.0376541 32,22 L32,22 Z M34.12,23.46 L32,25.59 L29.88,23.46 L28.46,24.88 L30.59,27 L28.46,29.12 L29.88,30.54 L32,28.41 L34.12,30.54 L35.54,29.12 L33.41,27 L35.54,24.88 L34.12,23.46 Z" fill="url(#me9n5sigia)" fill-rule="nonzero"/>
+    <path d="M4,27 C4,29.7614237 6.23857625,32 9,32 C11.7614237,32 14,29.7614237 14,27 C14,24.2385763 11.7614237,22 9,22 C6.23857625,22 4,24.2385763 4,27 Z" fill="url(#s6wlox07pb)" fill-rule="nonzero"/>
+    <path fill="url(#cklssppf5c)" d="M10 17L12 17 9 21 6 17 8 17 8 9 33 9 33 21 31 21 31 11 10 11z"/>
+    <path fill="url(#m0uujvepfd)" d="M23 25L26 27 23 29 23 28 15 28 15 26 23 26z"/>
+  </g>
+</svg>

@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 40 40" class="design-iconfont">
+  <defs>
+    <linearGradient x1="50%" y1="100%" x2="50%" y2="0%" id="01bkz8xmka">
+      <stop stop-color="#006EE9" offset="0%"/>
+      <stop stop-color="#299AFF" offset="25%"/>
+      <stop stop-color="#83D9FF" offset="100%"/>
+    </linearGradient>
+    <linearGradient x1="50%" y1="100%" x2="50%" y2="0%" id="pz7o69pukb">
+      <stop stop-color="#F57200" offset="0%"/>
+      <stop stop-color="#FF992F" offset="25%"/>
+      <stop stop-color="#FFD883" offset="100%"/>
+    </linearGradient>
+  </defs>
+  <g fill-rule="nonzero" fill="none">
+    <path d="M15,19.5 C15,22.555 17.446,25 20.5,25 C23.344,25 25.69,22.762 26,20 L20,20 L20,14 C17.238,14.309 15,16.624 15,19.469" fill="url(#01bkz8xmka)"/>
+    <path d="M19,9.045 L19,11.055 C14.506,11.554 11,15.375 11,20 C11,24.963 15.037,29 20,29 C24.625,29 28.446,25.494 28.945,21 L30.955,21 C30.448,26.599 25.729,31 20,31 C13.935,31 9,26.065 9,20 C9,14.271 13.401,9.552 19,9.045 M20,8 C13.373,8 8,13.373 8,20 C8,26.627 13.373,32 20,32 C26.627,32 32,26.627 32,20 L28,20 C28,24.418 24.418,28 20,28 C15.582,28 12,24.418 12,20 C12,15.582 15.582,12 20,12 L20,8 L20,8 Z" fill="url(#01bkz8xmka)"/>
+    <path d="M21,8 L21,12.037 C24.634,12.491 27.509,15.366 27.963,19 L32,19 C31.516,13.145 26.855,8.484 21,8 Z" fill="url(#pz7o69pukb)"/>
+    <path d="M20,14 C16.686,14 14,16.686 14,20 C14,23.314 16.686,26 20,26 C23.314,26 26,23.314 26,20 L20,20 L20,14 Z" fill="url(#01bkz8xmka)"/>
+    <path d="M21,14.09 L21,19 L25.91,19 C25.488,16.489 23.511,14.512 21,14.09 Z" fill="url(#pz7o69pukb)"/>
+  </g>
+</svg>

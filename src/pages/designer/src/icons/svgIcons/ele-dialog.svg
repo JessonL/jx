@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 40 40" class="design-iconfont">
+  <defs>
+    <linearGradient x1="50.2857143%" y1="100.166667%" x2="50.2857143%" y2=".16666667%" id="b9854vq3ta">
+      <stop stop-color="#99A8B8" offset="0%"/>
+      <stop stop-color="#BCC8D5" offset="100%"/>
+    </linearGradient>
+    <linearGradient x1="50%" y1="100.153846%" x2="50%" y2="7.15384615%" id="0b0a0kiwub">
+      <stop stop-color="#006EE9" offset="0%"/>
+      <stop stop-color="#299AFF" offset="25%"/>
+      <stop stop-color="#83D9FF" offset="100%"/>
+    </linearGradient>
+    <linearGradient x1="50%" y1="97%" x2="50%" y2="-20%" id="68y03tz3ic">
+      <stop stop-color="#006EE8" offset="0%"/>
+      <stop stop-color="#2999FF" offset="16%"/>
+      <stop stop-color="#7FD6FF" offset="100%"/>
+      <stop stop-color="#82D8FF" offset="100%"/>
+    </linearGradient>
+    <linearGradient x1="50.3333333%" y1="142.333333%" x2="50.3333333%" y2="-151.666667%" id="c0noivpejd">
+      <stop stop-color="#F57200" offset="0%"/>
+      <stop stop-color="#FF992F" offset="25%"/>
+      <stop stop-color="#FFD883" offset="100%"/>
+    </linearGradient>
+    <linearGradient x1="49.5%" y1="142.333333%" x2="49.5%" y2="-151.666667%" id="oogv9mcene">
+      <stop stop-color="#F57200" offset="0%"/>
+      <stop stop-color="#FF992F" offset="25%"/>
+      <stop stop-color="#FFD883" offset="100%"/>
+    </linearGradient>
+  </defs>
+  <g fill="none" fill-rule="evenodd">
+    <path d="M34,8 L34,32 L6,32 L6,8 L34,8 Z M32.48,9 L7.65,9 L11.223,12 L10,12 L10,12.276 L7,9.76 L7,30.38 L10,27.863 L10,28 L11.391,28 L7.82,31 L32.31,31 L28.735,28 L30,28 L30,27.753 L33,30.27 L33,9.87 L30,12.386 L30,12 L28.903,12 L32.48,9 Z" fill="url(#b9854vq3ta)"/>
+    <g fill-rule="nonzero">
+      <path d="M19,4 L19,15 L1,15 L1,4 L19,4 M20,3 L0,3 L0,16 L20,16 L20,3 Z" fill="url(#0b0a0kiwub)" transform="translate(10 12)"/>
+      <path fill="url(#68y03tz3ic)" d="M0 0H20V4H0z" transform="translate(10 12)"/>
+      <path fill="url(#c0noivpejd)" d="M4 6H16V9H4z" transform="translate(10 12)"/>
+      <path fill="url(#oogv9mcene)" d="M4 10H12V13H4z" transform="translate(10 12)"/>
+    </g>
+  </g>
+</svg>

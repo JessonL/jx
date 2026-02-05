@@ -1,0 +1,44 @@
+// 文字按钮按钮组
+.btn-box {
+  font-size: 14px;
+  color: #2794F8;
+  line-height: 20px;
+
+  .b-tn-text {
+    cursor: pointer;
+    color: #0966EB;
+
+    &:hover {
+      color: #54aaf8;
+    }
+
+    &:active {
+      color: #2281D9;
+    }
+  }
+  .b-tn-text-disabled {
+    //pointer-events: none;
+    cursor: not-allowed;
+    color: var(--c-placeholderIconColor);
+  }
+}
+// 按钮组
+.jxd-button-group-item.el-dropdown-menu__item:not(.is-disabled):hover, .el-dropdown-menu__item:focus {
+  background-color: var(--c-lightColor);
+  color: var(--theme-mainText-color);
+}
+// 覆盖elementui按钮默认禁用交互样式
+.el-button.is-disabled:hover{
+  background: var(--c-themeColor);
+}
+.el-button.jxd_ins_elButton span i{
+  font-size: inherit;
+}
+.el-button.jxd_ins_elButton span:has( i) span{
+  margin: auto 5px;
+}
+
+// 按钮图标对齐方式
+.el-button .b-tn-icon {
+  vertical-align: text-bottom;
+}

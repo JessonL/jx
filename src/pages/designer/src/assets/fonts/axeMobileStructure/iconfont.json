@@ -1,0 +1,275 @@
+{
+  "id": "2485657",
+  "name": "axeMobile",
+  "font_family": "jxdAxeMobile",
+  "css_prefix_text": "mobile-",
+  "description": "",
+  "glyphs": [
+    {
+      "icon_id": "21647138",
+      "name": "大纲_轮播",
+      "font_class": "swipe-dom",
+      "unicode": "e74a",
+      "unicode_decimal": 59210
+    },
+    {
+      "icon_id": "21647139",
+      "name": "大纲_通知栏",
+      "font_class": "noticeBar-dom",
+      "unicode": "e74b",
+      "unicode_decimal": 59211
+    },
+    {
+      "icon_id": "21647140",
+      "name": "元件_通知栏",
+      "font_class": "noticeBar",
+      "unicode": "e74c",
+      "unicode_decimal": 59212
+    },
+    {
+      "icon_id": "21647141",
+      "name": "元件_轮播",
+      "font_class": "swipe",
+      "unicode": "e74d",
+      "unicode_decimal": 59213
+    },
+    {
+      "icon_id": "21302512",
+      "name": "大纲_垂直容器",
+      "font_class": "vertical-container-dom",
+      "unicode": "e73a",
+      "unicode_decimal": 59194
+    },
+    {
+      "icon_id": "21302513",
+      "name": "大纲_横向进度条 副本",
+      "font_class": "progress-dome",
+      "unicode": "e73b",
+      "unicode_decimal": 59195
+    },
+    {
+      "icon_id": "21302514",
+      "name": "大纲_及联选择器",
+      "font_class": "cascader-dom",
+      "unicode": "e73c",
+      "unicode_decimal": 59196
+    },
+    {
+      "icon_id": "21302515",
+      "name": "大纲_水平容器",
+      "font_class": "horizontal-container-dom",
+      "unicode": "e73d",
+      "unicode_decimal": 59197
+    },
+    {
+      "icon_id": "21302516",
+      "name": "大纲_九宫格",
+      "font_class": "grid-dom",
+      "unicode": "e73e",
+      "unicode_decimal": 59198
+    },
+    {
+      "icon_id": "21302517",
+      "name": "大纲_搜索",
+      "font_class": "search-dom",
+      "unicode": "e73f",
+      "unicode_decimal": 59199
+    },
+    {
+      "icon_id": "21302518",
+      "name": "大纲_页面标题",
+      "font_class": "title-dom",
+      "unicode": "e740",
+      "unicode_decimal": 59200
+    },
+    {
+      "icon_id": "21302519",
+      "name": "大纲_列表",
+      "font_class": "list-dom",
+      "unicode": "e741",
+      "unicode_decimal": 59201
+    },
+    {
+      "icon_id": "21302520",
+      "name": "大纲_定位",
+      "font_class": "location-dom",
+      "unicode": "e742",
+      "unicode_decimal": 59202
+    },
+    {
+      "icon_id": "21302521",
+      "name": "大纲_星级",
+      "font_class": "rate-dom",
+      "unicode": "e743",
+      "unicode_decimal": 59203
+    },
+    {
+      "icon_id": "21302522",
+      "name": "大纲_栅格容器",
+      "font_class": "layout-dom",
+      "unicode": "e744",
+      "unicode_decimal": 59204
+    },
+    {
+      "icon_id": "21302523",
+      "name": "大纲_扫码",
+      "font_class": "scan-dom",
+      "unicode": "e745",
+      "unicode_decimal": 59205
+    },
+    {
+      "icon_id": "21302524",
+      "name": "大纲_开关",
+      "font_class": "switch-dom",
+      "unicode": "e746",
+      "unicode_decimal": 59206
+    },
+    {
+      "icon_id": "12586187",
+      "name": "关  闭",
+      "font_class": "close",
+      "unicode": "e600",
+      "unicode_decimal": 58880
+    },
+    {
+      "icon_id": "21235243",
+      "name": "默认样式_搜索",
+      "font_class": "morenyangshi_sousuo",
+      "unicode": "e72d",
+      "unicode_decimal": 59181
+    },
+    {
+      "icon_id": "21155016",
+      "name": "移动端_返回箭头",
+      "font_class": "yidongduan_fanhuijiantou",
+      "unicode": "e727",
+      "unicode_decimal": 59175
+    },
+    {
+      "icon_id": "21155017",
+      "name": "移动端_日期",
+      "font_class": "yidongduan_riqi",
+      "unicode": "e728",
+      "unicode_decimal": 59176
+    },
+    {
+      "icon_id": "21155018",
+      "name": "移动端_定位",
+      "font_class": "yidongduan_dingwei",
+      "unicode": "e729",
+      "unicode_decimal": 59177
+    },
+    {
+      "icon_id": "21155019",
+      "name": "移动端_向右箭头",
+      "font_class": "yidongduan_xiangyoujiantou",
+      "unicode": "e72a",
+      "unicode_decimal": 59178
+    },
+    {
+      "icon_id": "21155020",
+      "name": "移动端_扫码",
+      "font_class": "yidongduan_saoma",
+      "unicode": "e72b",
+      "unicode_decimal": 59179
+    },
+    {
+      "icon_id": "21155022",
+      "name": "移动端_文件",
+      "font_class": "yidongduan_wenjian",
+      "unicode": "e72c",
+      "unicode_decimal": 59180
+    },
+    {
+      "icon_id": "20998529",
+      "name": "元件_搜索",
+      "font_class": "search",
+      "unicode": "e725",
+      "unicode_decimal": 59173
+    },
+    {
+      "icon_id": "20998530",
+      "name": "元件_九宫格",
+      "font_class": "grid",
+      "unicode": "e726",
+      "unicode_decimal": 59174
+    },
+    {
+      "icon_id": "20972977",
+      "name": "元件(手机端)_表单_定位组件",
+      "font_class": "location",
+      "unicode": "e722",
+      "unicode_decimal": 59170
+    },
+    {
+      "icon_id": "20972978",
+      "name": "元件(手机端)_布局_列表",
+      "font_class": "list",
+      "unicode": "e723",
+      "unicode_decimal": 59171
+    },
+    {
+      "icon_id": "20972979",
+      "name": "元件(手机端)_表单_开关",
+      "font_class": "switch",
+      "unicode": "e724",
+      "unicode_decimal": 59172
+    },
+    {
+      "icon_id": "20972955",
+      "name": "移动端_表单_页面标题",
+      "font_class": "title",
+      "unicode": "e71a",
+      "unicode_decimal": 59162
+    },
+    {
+      "icon_id": "20972956",
+      "name": "移动端_表单_级联选择器",
+      "font_class": "cascader",
+      "unicode": "e71b",
+      "unicode_decimal": 59163
+    },
+    {
+      "icon_id": "20972957",
+      "name": "元件(移动端)_其它_星级",
+      "font_class": "rate",
+      "unicode": "e71c",
+      "unicode_decimal": 59164
+    },
+    {
+      "icon_id": "20972958",
+      "name": "移动端_布局_垂直容器",
+      "font_class": "vertical-container",
+      "unicode": "e71d",
+      "unicode_decimal": 59165
+    },
+    {
+      "icon_id": "20972959",
+      "name": "移动端_其它_横线进度条",
+      "font_class": "progress",
+      "unicode": "e71e",
+      "unicode_decimal": 59166
+    },
+    {
+      "icon_id": "20972960",
+      "name": "移动端_布局_栅格容器",
+      "font_class": "layout",
+      "unicode": "e71f",
+      "unicode_decimal": 59167
+    },
+    {
+      "icon_id": "20972961",
+      "name": "移动端_布局_水平容器",
+      "font_class": "horizontal-container",
+      "unicode": "e720",
+      "unicode_decimal": 59168
+    },
+    {
+      "icon_id": "20972962",
+      "name": "元件(移动端)_其它_扫码",
+      "font_class": "scan",
+      "unicode": "e721",
+      "unicode_decimal": 59169
+    }
+  ]
+}

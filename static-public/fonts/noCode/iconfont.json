@@ -1,0 +1,16 @@
+{
+  "id": "4771763",
+  "name": "零代码",
+  "font_family": "noCode",
+  "css_prefix_text": "ele-",
+  "description": "",
+  "glyphs": [
+    {
+      "icon_id": "42711885",
+      "name": "system-secrecy-add",
+      "font_class": "system-secrecy-add",
+      "unicode": "e601",
+      "unicode_decimal": 58881
+    }
+  ]
+}

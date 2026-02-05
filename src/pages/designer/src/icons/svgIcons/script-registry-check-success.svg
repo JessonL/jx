@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="56px" height="56px" viewBox="0 0 56 56" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+    <title>提示_成功</title>
+    <defs>
+        <linearGradient x1="50.0022222%" y1="110.692222%" x2="50.0022222%" y2="-11.1977778%" id="linearGradient-1">
+            <stop stop-color="#00A809" offset="0%"></stop>
+            <stop stop-color="#2BC746" offset="35.59%"></stop>
+            <stop stop-color="#55ED84" offset="100%"></stop>
+        </linearGradient>
+    </defs>
+    <g id="选择文件&amp;应用-最新" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd">
+        <g id="注册前端脚本_检查脚本-无异常" transform="translate(-485.000000, -221.000000)">
+            <g id="编组-3" transform="translate(386.000000, 221.000000)">
+                <g id="提示_成功" transform="translate(99.000000, 0.000000)">
+                    <rect id="矩形_1_" x="0" y="0" width="56" height="56"></rect>
+                    <path d="M46,28 C46,37.941 37.941,46 28,46 C18.059,46 10,37.941 10,28 C10,18.059 18.059,10 28,10 C37.941,10 46,18.059 46,28 Z M21.485,26.78 C20.684,26.011 19.914,25.919 19.363,26.541 C18.705,27.284 19.025,27.917 19.656,28.518 C21.33,30.114 22.982,31.73 24.656,33.328 C25.602,34.231 26.128,34.225 27.093,33.298 C30.175,30.336 33.252,27.369 36.323,24.397 C37.123,23.622 37.22,22.883 36.575,22.351 C35.806,21.717 35.15,22.022 34.523,22.629 C31.932,25.141 29.33,27.641 26.73,30.144 C26.458,30.405 26.173,30.652 25.81,30.981 C24.34,29.551 22.92,28.158 21.485,26.78 Z" id="形状" fill="url(#linearGradient-1)" fill-rule="nonzero"></path>
+                </g>
+            </g>
+        </g>
+    </g>
+</svg>

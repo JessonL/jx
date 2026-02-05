@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 40 40" class="design-iconfont">
+  <defs>
+    <linearGradient x1="50%" y1="100%" x2="50%" y2="0%" id="21o27y0vg__5bvfp7p9ba">
+      <stop stop-color="#F57200" offset="0%"/>
+      <stop stop-color="#FF992F" offset="25%"/>
+      <stop stop-color="#FFD883" offset="100%"/>
+    </linearGradient>
+    <linearGradient x1="50%" y1="100%" x2="50%" y2="0%" id="21o27y0vg__ina5rplppb">
+      <stop stop-color="#F57200" offset="0%"/>
+      <stop stop-color="#FF992F" offset="25%"/>
+      <stop stop-color="#FFD883" offset="100%"/>
+    </linearGradient>
+    <linearGradient x1="50%" y1="100%" x2="50%" y2="0%" id="21o27y0vg__ysb7t1gnoc">
+      <stop stop-color="#F57200" offset="0%"/>
+      <stop stop-color="#FF992F" offset="25%"/>
+      <stop stop-color="#FFD883" offset="100%"/>
+    </linearGradient>
+    <linearGradient x1="50%" y1="100%" x2="50%" y2="0%" id="21o27y0vg__x843x2iurd">
+      <stop stop-color="#006EE9" offset="0%"/>
+      <stop stop-color="#299AFF" offset="25%"/>
+      <stop stop-color="#83D9FF" offset="100%"/>
+    </linearGradient>
+    <linearGradient x1="50%" y1="100%" x2="50%" y2="0%" id="21o27y0vg__11nd96i3de">
+      <stop stop-color="#006EE9" offset="0%"/>
+      <stop stop-color="#299AFF" offset="25%"/>
+      <stop stop-color="#83D9FF" offset="100%"/>
+    </linearGradient>
+    <linearGradient x1="50%" y1="100%" x2="50%" y2="0%" id="21o27y0vg__7jsv2o8dzf">
+      <stop stop-color="#006EE9" offset="0%"/>
+      <stop stop-color="#299AFF" offset="25%"/>
+      <stop stop-color="#83D9FF" offset="100%"/>
+    </linearGradient>
+    <linearGradient x1="50%" y1="100%" x2="50%" y2="0%" id="21o27y0vg__6lbc415d2g">
+      <stop stop-color="#99A8B8" offset=".2397487%"/>
+      <stop stop-color="#BCC8D5" offset="100%"/>
+    </linearGradient>
+  </defs>
+  <g fill-rule="nonzero" fill="none">
+    <path fill="url(#21o27y0vg__5bvfp7p9ba)" d="M7 0H10V10H7z" transform="translate(8 8)"/>
+    <path fill="url(#21o27y0vg__ina5rplppb)" d="M1 6H4V14H1z" transform="translate(8 8)"/>
+    <path fill="url(#21o27y0vg__ysb7t1gnoc)" d="M13 11H16V17H13z" transform="translate(8 8)"/>
+    <path fill="url(#21o27y0vg__5bvfp7p9ba)" d="M19 4H22V14H19z" transform="translate(8 8)"/>
+    <path fill="url(#21o27y0vg__x843x2iurd)" d="M13 17H16V22H13z" transform="translate(8 8)"/>
+    <path fill="url(#21o27y0vg__11nd96i3de)" d="M7 10H10V22H7z" transform="translate(8 8)"/>
+    <path fill="url(#21o27y0vg__7jsv2o8dzf)" d="M19 14H22V22H19z" transform="translate(8 8)"/>
+    <path fill="url(#21o27y0vg__7jsv2o8dzf)" d="M1 14H4V22H1z" transform="translate(8 8)"/>
+    <path fill="url(#21o27y0vg__6lbc415d2g)" d="M0 23H24V24H0z" transform="translate(8 8)"/>
+  </g>
+</svg>

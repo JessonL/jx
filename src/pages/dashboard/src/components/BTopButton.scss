@@ -1,0 +1,23 @@
+.b-top-button {
+  min-width: 60px;
+  display: inline-flex;
+  align-items: center;
+  cursor: pointer;
+  margin-left: 16px;
+  &__icon.h-icon {
+    width: 26px;
+    height: 26px;
+    display: block;
+  }
+  &__name {
+    font-weight: 400;
+    font-size: 14px;
+    color: #1D2129;
+  }
+  &:active {
+    opacity: 0.75;
+  }
+  &:hover {
+    opacity: 0.7;
+  }
+}

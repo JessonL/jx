@@ -1,0 +1,71 @@
+@font-face {
+  font-family: "jxdCommonIcon"; /* Project id 4033660 */
+  src: url('iconfont.woff2?t=1684130987280') format('woff2'),
+       url('iconfont.woff?t=1684130987280') format('woff'),
+       url('iconfont.ttf?t=1684130987280') format('truetype');
+}
+
+.jxdCommonIcon {
+  font-family: "jxdCommonIcon" !important;
+  font-size: 16px;
+  font-style: normal;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+.icon-xianxing_dachahao:before {
+  content: "\e8f7";
+}
+
+.icon-xianxing_jiesuo:before {
+  content: "\e8f5";
+}
+
+.icon-xianxing_suoding:before {
+  content: "\e8f6";
+}
+
+.icon-xianxing_fangda:before {
+  content: "\e8ea";
+}
+
+.icon-xianxing_guolv:before {
+  content: "\e8eb";
+}
+
+.icon-mianxing_jiantou_xia:before {
+  content: "\e8ec";
+}
+
+.icon-xianxing_gengduo_shuxiang:before {
+  content: "\e8ed";
+}
+
+.icon-mianxing_shanchu2:before {
+  content: "\e8ee";
+}
+
+.icon-xianxing_shuaxin:before {
+  content: "\e8ef";
+}
+
+.icon-mianxing_jiantou_shang:before {
+  content: "\e8f0";
+}
+
+.icon-xianxing_suoxiao:before {
+  content: "\e8f1";
+}
+
+.icon-xianxing_shezhi1:before {
+  content: "\e8f2";
+}
+
+.icon-xianxing_jiantou_xia:before {
+  content: "\e8f3";
+}
+
+.icon-xianxing_chahao:before {
+  content: "\e8f4";
+}
+

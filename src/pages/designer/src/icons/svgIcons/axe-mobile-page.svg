@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="16px" height="16px" viewBox="0 0 16 16" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+    <defs>
+        <linearGradient x1="50%" y1="201.992857%" x2="50%" y2="-72.1628571%" id="linearGradient-1">
+            <stop stop-color="#006EE9" offset="0%"></stop>
+            <stop stop-color="#299AFF" offset="25%"></stop>
+            <stop stop-color="#83D9FF" offset="100%"></stop>
+        </linearGradient>
+        <linearGradient x1="50%" y1="114.029286%" x2="50%" y2="-22.0042857%" id="linearGradient-2">
+            <stop stop-color="#006EE9" offset="0%"></stop>
+            <stop stop-color="#299AFF" offset="25%"></stop>
+            <stop stop-color="#83D9FF" offset="100%"></stop>
+        </linearGradient>
+    </defs>
+    <g id="页面-1" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd">
+        <g id="资源面板交互" transform="translate(-156.000000, -300.000000)">
+            <g id="默认样式" transform="translate(100.000000, 50.000000)">
+                <g id="资源面板" transform="translate(0.000000, 50.000000)">
+                    <g id="编组" transform="translate(0.000000, 87.000000)">
+                        <g id="资源+大纲/列表项备份-12" transform="translate(56.000000, 112.000000)">
+                            <g id="资源面板图标_移动页面-02" transform="translate(0.000000, 1.000000)">
+                                <rect id="矩形-2" x="0" y="0" width="16" height="16"></rect>
+                                <rect id="矩形" fill="url(#linearGradient-1)" fill-rule="nonzero" x="5" y="3" width="6" height="7"></rect>
+                                <path d="M12,1 L4,1 C3.448,1 3,1.448 3,2 L3,14 C3,14.552 3.448,15 4,15 L12,15 C12.552,15 13,14.552 13,14 L13,2 C13,1.448 12.552,1 12,1 Z M8,14 C7.448,14 7,13.552 7,13 C7,12.448 7.448,12 8,12 C8.552,12 9,12.448 9,13 C9,13.552 8.552,14 8,14 Z M12,11 L4,11 L4,2 L12,2 L12,11 Z" id="形状" fill="url(#linearGradient-2)" fill-rule="nonzero"></path>
+                            </g>
+                        </g>
+                    </g>
+                </g>
+            </g>
+        </g>
+    </g>
+</svg>

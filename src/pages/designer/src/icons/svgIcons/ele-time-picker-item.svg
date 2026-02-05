@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 40 40" class="design-iconfont">
+  <defs>
+    <linearGradient x1="49.5%" y1="107.818182%" x2="49.5%" y2="-20.1818182%" id="uayhhu5jt__4bldegiixa">
+      <stop stop-color="#006EE8" offset="0%"/>
+      <stop stop-color="#2999FF" offset="25%"/>
+      <stop stop-color="#82D8FF" offset="100%"/>
+    </linearGradient>
+    <linearGradient x1="50%" y1="104.714286%" x2="50%" y2="-24.2857143%" id="uayhhu5jt__1zw0fsl96b">
+      <stop stop-color="#F57200" offset="0%"/>
+      <stop stop-color="#FF992F" offset="52%"/>
+      <stop stop-color="#FF9F38" offset="55%"/>
+      <stop stop-color="#FFD883" offset="100%"/>
+    </linearGradient>
+  </defs>
+  <g fill-rule="nonzero" fill="none">
+    <path d="M36,9 L36,31 L4,31 L4,9 L36,9 Z M25,10 L5,10 L5,30 L25,30 L25,10 Z M33,19 L28,19 L30.5,22 L33,19 Z" fill="url(#uayhhu5jt__4bldegiixa)"/>
+    <path d="M13,13 L22,13 L22,27 L8,27 L8,13 L13,13 Z M21,17 L9,17 L9,26 L21,26 L21,17 Z M15,19 L15,21 C15.5522847,21 16,21.4477153 16,22 L19,22 L19,23 L14,23 L14,19 L15,19 Z" fill="url(#uayhhu5jt__1zw0fsl96b)"/>
+  </g>
+</svg>

@@ -1,0 +1,18 @@
+.product-list {
+  list-style: none;
+  > li {
+    height: 40px;
+    margin-bottom: 20px;
+    border: 1px solid #ddd;
+    font-weight: bold;
+    line-height: 40px;
+    padding: 0 10px;
+    cursor: pointer;
+    &:hover {
+      background-color: #f1f1f1;
+    }
+    &.product-item-selected {
+      border-color: var(--n-themeColor);
+    }
+  }
+}

@@ -1,0 +1,54 @@
+/**
+ * @description:适配低分辨率及右侧面板缩小至最小宽度时，面板内部样式
+ */
+/** 右侧面板适配样式 start **/
+.pullSmallPanelSize .auto-panel .data-source-config .el-collapse-item__content .refer-attr {
+  margin: 0 -6px 0 -16px;
+}
+.pullSmallPanelSize .auto-panel .el-collapse-item__wrap>.el-collapse-item__content{
+    padding: 0 6px 0 16px;
+}
+.pullSmallPanelSize .auto-panel .el-collapse-item__wrap>.el-collapse-item__content .jxd-interactions{
+    padding: 0 16px;
+}
+.pullSmallPanelSize .interactive-styles .collapse-interactive-style .interactionsCollapse-item.el-collapse-item{
+    padding-left: 0px;
+}
+.pullSmallPanelSize .editor-blue-border-common{
+    width: calc( 100% + 22px);
+    margin-left: -16px;
+    border: 2px solid #348fe0 !important;
+    padding: 0px;
+}
+.pullSmallPanelSize .editor-blue-border-common.interactionsCollapse-item,
+.pullSmallPanelSize .event-self-wrap.editor-blue-border-common {
+  width: 100%;
+  margin-left: 0;
+}
+.pullBigPanelSize .auto-panel .el-collapse-item__wrap>.el-collapse-item__content{
+    padding: 0 0 0 29px;
+}
+.pullBigPanelSize .editor-blue-border-common{
+    width: calc( 100% + 32px );
+    margin-left: -32px;
+    border: 2px solid #348fe0 !important;
+    padding: 0px;
+}
+@media (max-width:1366px) {
+    .auto-panel .el-collapse-item__wrap>.el-collapse-item__content{
+        padding: 0 16px;
+    }
+    .editor-blue-border-common{
+        width: calc( 100% + 32px );
+        margin-left: -16px;
+        border: 2px solid #348fe0 !important;
+        padding: 0px;
+    }
+    .jxd-interactions{
+        padding: 0 16px;
+    }
+    .interactive-styles .collapse-interactive-style .interactionsCollapse-item.el-collapse-item{
+        padding-left: 0px;
+    }
+}
+/** 右侧面板适配样式 end **/

@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 40 40" class="design-iconfont">
+  <defs>
+    <linearGradient x1="50%" y1="100%" x2="50%" y2="0%" id="a5gcg7r4ba">
+      <stop stop-color="#99A8B8" offset="0%"/>
+      <stop stop-color="#BCC8D5" offset="100%"/>
+    </linearGradient>
+    <linearGradient x1="50%" y1="100%" x2="50%" y2="0%" id="zanktkub7b">
+      <stop stop-color="#006EE8" offset="0%"/>
+      <stop stop-color="#2999FF" offset="16.43%"/>
+      <stop stop-color="#7FD6FF" offset="100%"/>
+      <stop stop-color="#82D8FF" offset="100%"/>
+    </linearGradient>
+    <linearGradient x1="50%" y1="-21.0325%" x2="50%" y2="146.1125%" id="6nl8qlfcpc">
+      <stop stop-color="#F57200" offset="0%"/>
+      <stop stop-color="#FF992F" offset="25%"/>
+      <stop stop-color="#FFD883" offset="100%"/>
+    </linearGradient>
+    <linearGradient x1="50%" y1="99.0883333%" x2="50%" y2="-23.4233333%" id="rltj3xoprd">
+      <stop stop-color="#006EE8" offset="0%"/>
+      <stop stop-color="#2999FF" offset="16.43%"/>
+      <stop stop-color="#82D8FF" offset="100%"/>
+    </linearGradient>
+  </defs>
+  <g fill-rule="nonzero" fill="none">
+    <path fill="url(#a5gcg7r4ba)" d="M32 33L8 33 8 26 7 26 7 33 7 34 8 34 32 34 33 34 33 33 33 26 32 26z"/>
+    <path fill="url(#zanktkub7b)" d="M12 29H28V32H12z"/>
+    <path fill="url(#6nl8qlfcpc)" d="M17 27L17 24 19 24 16 20 13 24 15 24 15 27z"/>
+    <path fill="url(#6nl8qlfcpc)" transform="matrix(1 0 0 -1 0 47)" d="M25 27L25 24 27 24 24 20 21 24 23 24 23 27z"/>
+    <path d="M23.648,12.293 L22.318,12.293 L22.318,15.011 L23.648,15.011 C24.954,15.011 25.705,14.565 25.705,13.587 C25.705,12.685 24.978,12.293 23.648,12.293 Z M15.013,9.021 L14.277,9.021 L14.277,14.968 L15.013,14.968 C16.751,14.968 17.687,13.957 17.687,11.967 C17.687,9.968 16.751,9.021 15.013,9.021 Z M25.25,10.131 C25.25,9.293 24.659,8.978 23.478,8.978 L22.319,8.978 L22.319,11.337 L23.443,11.337 C24.716,11.337 25.25,10.881 25.25,10.131 Z M7,6 L7,18 L33,18 L33,6 L7,6 Z M15.167,16 L13,16 L13,8 L15.102,8 C17.588,8 19.007,9.359 19.007,11.967 C19.007,14.565 17.588,16 15.167,16 Z M23.795,16 L21,16 L21,8 L23.59,8 C25.306,8 26.545,8.521 26.545,9.967 C26.545,10.727 26.102,11.456 25.353,11.695 L25.353,11.749 C26.307,11.945 27,12.565 27,13.652 C27,15.239 25.647,16 23.795,16 Z" fill="url(#rltj3xoprd)"/>
+  </g>
+</svg>

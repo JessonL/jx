@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="40px" height="41px" viewBox="0 0 40 41" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+    <defs>
+        <linearGradient x1="50%" y1="107.967143%" x2="50%" y2="-37.5528571%" id="linearGradient-1">
+            <stop stop-color="#006EE8" offset="0%"></stop>
+            <stop stop-color="#2999FF" offset="25%"></stop>
+            <stop stop-color="#82D8FF" offset="100%"></stop>
+        </linearGradient>
+        <linearGradient x1="50%" y1="107.608182%" x2="50%" y2="-20.5063636%" id="linearGradient-2">
+            <stop stop-color="#006EE8" offset="0%"></stop>
+            <stop stop-color="#2999FF" offset="25%"></stop>
+            <stop stop-color="#82D8FF" offset="100%"></stop>
+        </linearGradient>
+        <linearGradient x1="50.0028571%" y1="135.71%" x2="50.0028571%" y2="-63.82%" id="linearGradient-3">
+            <stop stop-color="#F57200" offset="0%"></stop>
+            <stop stop-color="#FF992F" offset="51.67%"></stop>
+            <stop stop-color="#FF9F38" offset="54.69%"></stop>
+            <stop stop-color="#FFD883" offset="100%"></stop>
+        </linearGradient>
+    </defs>
+    <g id="页面-1" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd">
+        <g id="组件面板" transform="translate(-486.000000, -543.000000)">
+            <g id="组件/组件面板备份" transform="translate(452.000000, 429.000000)">
+                <g id="-mockplus-" transform="translate(18.000000, 114.000000)">
+                    <g id="组件图标_计数器项" transform="translate(16.000000, 0.000000)">
+                        <rect id="矩形_38_" x="0" y="0" width="40" height="40"></rect>
+                        <polygon id="路径_6_" fill="url(#linearGradient-1)" fill-rule="nonzero" points="6 10 4 10 4 9 9 9 9 10 7 10 7 16 6 16"></polygon>
+                        <path d="M27,9 L11,9 L11,31 L27,31 L36,31 L36,9 L27,9 Z M27,30 L12,30 L12,10 L27,10 L27,30 Z M31.5,25 L29,22 L34,22 L31.5,25 Z M29,18 L31.5,15 L34,18 L29,18 Z" id="形状" fill="url(#linearGradient-2)" fill-rule="nonzero"></path>
+                        <path d="M16.087,24.107 C19.246,21.547 20.875,19.641 20.875,18.026 C20.875,16.96 20.249,16.227 19.056,16.227 C18.212,16.227 17.514,16.72 16.946,17.32 L16,16.467 C16.917,15.56 17.863,15 19.261,15 C21.225,15 22.491,16.173 22.491,17.946 C22.491,19.84 20.847,21.8 18.577,23.787 C19.13,23.733 19.799,23.693 20.323,23.693 L23,23.693 L23,25 L16.087,25 L16.087,24.107 Z" id="形状结合_13_" fill="url(#linearGradient-3)"></path>
+                    </g>
+                </g>
+            </g>
+        </g>
+    </g>
+</svg>

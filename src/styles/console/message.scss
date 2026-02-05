@@ -1,0 +1,110 @@
+//----------------------二次确认弹框------------
+.lcdp-message.el-message-box {
+  width: 460px;
+  min-height: 112px;
+  padding: 0;
+  border-radius: 8px;
+  background: #ffffff;
+  box-shadow:
+    0 6px 16px 0 #00000014,
+    0 9px 28px 0 #0000000d,
+    0 12px 48px 16px #00000008;
+}
+
+.lcdp-message {
+  .el-message-box__header {
+    padding: 16px 16px 0;
+  }
+
+  .el-message-box__title span {
+    font-size: 16px;
+    font-weight: 400;
+    color: #1f1f1f;
+    display: flex;
+    align-items: center;
+
+    &::before {
+      content: "\E7A5";
+      font-family: "font_family" !important;
+      font-size: 24px;
+      font-style: normal;
+      -webkit-font-smoothing: antialiased;
+      color: #ffb31b;
+      margin-right: 12px;
+    }
+  }
+
+  .el-message-box__status.el-icon-warning {
+    display: none;
+  }
+
+  .el-message-box__content {
+    padding: 8px 16px 24px 52px;
+    font-size: 14px;
+    font-weight: 400;
+    color: #999999;
+
+    .el-message-box__container {
+      // min-height: 40px;
+    }
+  }
+
+  .el-message-box__status + .el-message-box__message {
+    padding: 0;
+    word-break: break-all;
+
+    p {
+      line-height: 17px;
+    }
+
+    .msg-highlight {
+      color: #ff4d4f;
+    }
+  }
+
+  .el-message-box__btns {
+    padding: 0 16px 16px;
+    display: flex;
+    justify-content: flex-end;
+  }
+
+  .dialog-save.dialog-grade-save {
+    min-width: 80px;
+  }
+}
+
+.el-message--success {
+  min-width: 100px;
+}
+.el-message--error {
+  min-width: 100px;
+}
+.el-message--warning {
+  min-width: 100px;
+}
+.el-message--info {
+  min-width: 100px;
+}
+
+// 操作需要二次认证弹窗
+.lcdp-message.checkSafe {
+  .el-message-box__header {
+    .el-message-box__title span {
+      display: flex;
+      align-items: center;
+
+      &:before {
+        content: "\E7A5";
+        font-family: "font_family" !important;
+        font-size: 24px;
+        font-style: normal;
+        -webkit-font-smoothing: antialiased;
+        color: #ffb31b;
+        margin-right: 12px;
+      }
+    }
+  }
+  .el-message-box__content {
+    padding: 8px 16px 6px 52px;
+  }
+}

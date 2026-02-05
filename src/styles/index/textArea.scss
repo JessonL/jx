@@ -1,0 +1,6 @@
+/*-----------------多行文本----------------*/
+// 滚动条下方拖拽图标
+.jxd-textareaicon-item .el-textarea__inner::-webkit-resizer {
+  background: url("~@/assets/img/index/textArea/resizer.png") no-repeat bottom right;
+  background-size: cover;
+}

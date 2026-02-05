@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 40 40" class="design-iconfont">
+  <defs>
+    <linearGradient x1="49.9936842%" y1="107.213158%" x2="49.9936842%" y2="-10.7168421%" id="gxvfn9r0fa">
+      <stop stop-color="#99A8B8" offset="0%"/>
+      <stop stop-color="#BCC8D5" offset="100%"/>
+    </linearGradient>
+    <linearGradient x1="51.9387883%" y1="107.315435%" x2="52.7745025%" y2="-40.3981044%" id="bgvxgj7wgb">
+      <stop stop-color="#006EE8" offset="0%"/>
+      <stop stop-color="#2999FF" offset="16.64%"/>
+      <stop stop-color="#3BA6FF" offset="76.09%"/>
+      <stop stop-color="#82D8FF" offset="100%"/>
+      <stop stop-color="#82D8FF" offset="100%"/>
+    </linearGradient>
+    <linearGradient x1=".25428571%" y1="50%" x2="100%" y2="50%" id="vbt1qnnzfc">
+      <stop stop-color="#FE972C" offset="16.15%"/>
+      <stop stop-color="#FF992F" offset="59.28%"/>
+      <stop stop-color="#FFA33C" offset="100%"/>
+    </linearGradient>
+  </defs>
+  <g fill="none" fill-rule="evenodd">
+    <path stroke="url(#gxvfn9r0fa)" d="M10.5 10.5H29.5V29.5H10.5z"/>
+    <path d="M27,27 L32,27 L32,32 L27,32 L27,27 Z M8,27 L13,27 L13,32 L8,32 L8,27 Z M27,13 L27,8 L32,8 L32,13 L27,13 Z M8,8 L13,8 L13,13 L8,13 L8,8 Z" fill="url(#bgvxgj7wgb)"/>
+    <path d="M22,13 L13,22 L13,24 L24,13 L22,13 Z M18,13 L13,18 L13,20 L20,13 L18,13 Z M25.55,13 L13,25.55 L13,27 L14.45,27 L27,14.45 L27,13 L25.55,13 Z M18,27 L27,18 L27,16 L16,27 L18,27 Z M22,27 L27,22 L27,20 L20,27 L22,27 Z" fill="url(#vbt1qnnzfc)" fill-rule="nonzero"/>
+  </g>
+</svg>

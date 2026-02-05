@@ -1,0 +1,660 @@
+.interactive-styles .collapse-interactive-style .interact-dialog .el-collapse-item .el-collapse-item__content{
+  padding-top: 6px;
+  padding-left: 24px;
+}
+.interactive-styles .collapse-interactive-style .attr-editors .interact-dialog .el-collapse-item {
+  padding-bottom: 25px;
+}
+.interactive-styles .collapse-interactive-style .interact-dialog  .editor-container{
+  padding-top: 5px;
+}
+.interactive-styles .collapse-interactive-style .interact-dialog  .el-collapse-item .el-collapse-item__header > .el-icon-arrow-right{
+  display: none;
+}
+.interactive-styles .collapse-interactive-style .interact-dialog  .j-right-top .el-collapse-item__header{
+  height: 38px;
+  line-height: 38px;
+  color: #333333;
+  font-size: 14px;
+}
+
+/*!* 弹窗样式 *!*/
+.interact-dialog .el-tabs--border-card>.el-tabs__content {
+  padding-left: 0px;
+}
+.interactive-styles .collapse-interactive-style .interact-dialog .j-right-top .el-collapse-item .el-collapse-item__content{
+  width: 90%;
+  margin: 0 auto;
+}
+.interactive-styles .collapse-interactive-style .interact-dialog .el-button--text.open-dialog:active,.el-button--text.open-dialog:hover{
+  font-weight: 400;
+}
+.interactive-styles .collapse-interactive-style .interact-dialog .previewing{
+  float: left;
+}
+.interactive-styles .collapse-interactive-style .interact-dialog .dialog-footer {
+  float: none;
+}
+.interactive-styles .collapse-interactive-style .interact-dialog .el-checkbox__input.is-checked+.el-checkbox__label{
+  color: #333333;
+}
+.interactive-styles .collapse-interactive-style .interact-dialog .el-tabs--border-card{
+  box-shadow: none;
+}
+.interactive-styles .collapse-interactive-style .interact-dialog .el-tabs__item{
+  min-width: 55px;
+  margin-right: 12px;
+  height: 30px;
+  line-height: 30px;
+  text-align: center;
+  display: inline-block;
+}
+.interactive-styles .collapse-interactive-style .interact-dialog .el-tabs--border-card>.el-tabs__header{
+  background: none;
+  border-bottom: none;
+}
+.interactive-styles .collapse-interactive-style .interact-dialog .el-tabs--border-card{
+  height: 100%;
+  width: 100%;
+  border: none;
+}
+.interactive-styles .collapse-interactive-style .interact-dialog .el-tabs--border-card>.el-tabs__content{
+   height: calc(100% - 30px);
+   width: 100%;
+   padding: 19px 25px;
+   overflow-y: scroll;
+   border: 1px solid #E7E7E7;
+}
+.interactive-styles .collapse-interactive-style .interact-dialog .el-tabs--border-card>.el-tabs__header .el-tabs__item{
+  background: #E7E7E7;
+  color: #333333;
+  border-bottom: none;
+  width: 80px!important;
+  padding-left: 12px!important;
+  padding-right: 12px!important;
+  font-size: 14px!important;
+  margin-left: 0px;
+  margin-top: 0px;
+}
+.interactive-styles .collapse-interactive-style .interact-dialog .el-tabs--border-card>.el-tabs__header .el-tabs__item.is-active{
+  border: 1px solid #E7E7E7;
+  background: #fff;
+  border-bottom: none;
+  /* border-top: 2px solid #00E1DB; */
+}
+.interactive-styles .collapse-interactive-style .interact-dialog .el-tabs__nav{
+  z-index: 2;
+}
+.interactive-styles .collapse-interactive-style .interact-dialog .editor-container-all .label {
+  display: inline-block;
+  font-size: 12px;
+  color: #333333;
+  line-height: 24px;
+  height: 24px;
+  margin-bottom: 1px;
+  margin-bottom: 1px;
+  max-width: calc(100% - 35px);
+  min-width: 40%;
+  vertical-align: top;
+}
+.interactive-styles .collapse-interactive-style .interact-dialog .editor-container-all .label.label-border {
+  margin-top: 16px;
+}
+.interactive-styles .collapse-interactive-style .interact-dialog .editor-container-all:after{
+  clear: both;
+  content: '';
+  display: block;
+}
+.interactive-styles .collapse-interactive-style .interact-dialog .editor-container-all .value {
+  display: inline-block;
+  vertical-align: middle;
+  margin-top: 3px;
+}
+
+.interactive-styles .collapse-interactive-style .interact-dialog .value.value-border .all-border .border-item-value{
+  padding-left: 20px;
+}
+.interactive-styles .collapse-interactive-style .interact-dialog .value.value-border  .border-item{
+  padding-left: 20px;
+}
+
+.interactive-styles .collapse-interactive-style .interact-dialog .value.value-shadow{
+  float: left;
+  margin-top: -26px;
+  width: 100%;
+  margin-left: 53px;
+}
+.interactive-styles .collapse-interactive-style .interact-dialog .value.value-border{
+  float: left;
+  margin-top: -22px;
+  margin-left: -2px;
+  margin-bottom: 16px;
+  width: 100%;
+}
+.interactive-styles .collapse-interactive-style .interact-dialog  .value.value-border .el-button-group{
+  /* float: left; */
+  margin-left: 54px;
+}
+
+.interactive-styles .collapse-interactive-style .interact-dialog .el-collapse-item__header i{
+  margin-right: 10px;
+}
+.interactive-styles .collapse-interactive-style .interact-dialog .el-collapse-item > div{
+  background-image: none;
+}
+.interactive-styles .collapse-interactive-style .interact-dialog .attr-editors .el-collapse{
+  border: none;
+  width: 50%;
+}
+.interactive-styles .collapse-interactive-style .interact-dialog .el-tabs__nav-wrap{
+  height: 30px;
+  line-height: 30px;
+}
+/*添加鼠标悬停样式*/
+.el-popover.interact-popover {
+  padding: 0px;
+  z-index: 2000;
+  right: 1px!important;
+  left: auto!important;
+  margin-top: -15px;
+  box-shadow: 0px 2px 10px 0px rgba(0,0,0,0.25);
+  padding: 2px 0px;
+  border-radius: 0px!important;
+}
+.el-popover.interact-popover .popover-content .content-item {
+  height: 28px;
+  line-height: 28px;
+  font-size: 12px;
+  color: #333333;
+  padding: 0px 16px;
+}
+.el-popover.interact-popover .popover-content :hover{
+  background:#EAF3FB;
+  cursor: pointer;
+}
+.interactive-styles .collapse-interactive-style .open--dialog:hover{
+  color: #348FE0;
+}
+.interactive-styles .collapse-interactive-style .open--dialog:hover .axe-plus:before{
+  color: #348FE0;
+}
+.interactive-styles .collapse-interactive-style .axe-plus{
+  font-size: 12px;
+}
+.interactive-styles .collapse-interactive-style .open--dialog [class*=el-icon-]+span {
+  margin-left: 8px;
+}
+.interactive-styles .collapse-interactive-style .value-readonly-component{
+  pointer-events: none;
+}
+.scheme-attrs .el-scrollbar__wrap .value-readonly-component.attr-border-editor span.el-input__suffix-inner {
+  pointer-events: none;
+}
+.interactive-styles .collapse-interactive-style .value-readonly-component.attr-border-editor span.el-input__suffix-inner {
+  pointer-events: none;
+}
+.interactive-styles .collapse-interactive-style .interact-dialog .el-checkbox{
+  font-size: 12px;
+}
+.interactive-styles .collapse-interactive-style .interact-dialog .el-checkbox__inner::after{
+  border: 2px solid #fff;
+  border-left: 0px;
+  border-top: 0px;
+  top: 1px;
+  left: 4px;
+  height: 6px;
+}
+
+/** 右侧面板公共样式 start **/
+.auto-panel .el-collapse-item .el-collapse-item__header > .el-icon-arrow-right {
+  display: none;
+}
+.auto-panel .paddingEcharts .el-collapse-item__wrap > .el-collapse-item__content{
+  display: flex;
+}
+.auto-panel .paddingEcharts .el-collapse-item__wrap > .el-collapse-item__content .editor-container {
+  margin: 0 10px 0 0;
+}
+.auto-panel .paddingEcharts .el-collapse-item__wrap > .el-collapse-item__content .no1-level .label{
+  position: relative;
+  top: 28px;
+}
+.auto-panel .paddingEcharts .el-collapse-item__wrap > .el-collapse-item__content .no1-level .value{
+  position: relative;
+  bottom: 20px;
+}
+.auto-panel .el-collapse-item__header {
+  position: relative;
+  line-height: 37px;
+  height: 37px;
+  padding-left: 16px;
+  padding-right: 16px;
+  background: transparent;
+  color: #333651;
+  border-bottom-color: transparent;
+  font-weight: 400;
+  font-size: 12px;
+  opacity: 1;
+}
+span.collapse-item-title{
+  font-weight: 600;
+  color: #333651;
+}
+.auto-panel .el-collapse-item {
+  border-bottom: 1px solid #D1D1D1;
+}
+.auto-panel .el-collapse-item__header > .title-right-arrow {
+  transition: transform .3s;
+  font-weight: 300;
+  color: #969696;
+}
+.auto-panel .is-active .el-collapse-item__header > .title-right-arrow {
+  transform:rotate(90deg);
+  color: #969696;
+}
+.auto-panel .is-disabled .el-collapse-item__header > .title-right-arrow {
+  transform: rotate(0);
+  /*display: none;*/
+}
+.auto-panel .el-collapse-item.is-disabled .el-collapse-item__header {
+  color: #727272;
+}
+.auto-panel .el-collapse-item.is-disabled .el-collapse-item__header{
+  cursor: default;
+}
+.auto-panel .el-collapse-item .el-collapse-item__wrap,.auto-panel .el-collapse-item:last-child,.auto-panel .el-collapse{
+  border: none;
+}
+.auto-panel .el-collapse-item__wrap>.el-collapse-item__content{
+  padding: 0 21px 0 32px;
+}
+.auto-panel .el-collapse-item__wrap>.el-collapse-item__content>div:last-child {
+  padding-bottom: 10px;
+}
+.auto-panel .editor-container.two-col-layout .label {
+  float: left;
+}
+.auto-panel .editor-container.two-col-layout .value {
+  position: relative;
+  top: 3px;
+  float: right;
+}
+.auto-panel .editor-container.two-col-layout:after,.auto-panel .editor-container  {
+  content:"";
+  display:block;
+  clear:both;
+  margin: 6px 0 10px;
+}
+.auto-panel .editor-container:last-child{
+  margin: 10px 0 6px;
+}
+.auto-panel .editor-container.two-col-layout:last-child,
+.auto-panel .editor-container.two-col-layout.indent-space:last-child {
+  margin-bottom: 15px;
+}
+.auto-panel .editor-container:first-child{
+  margin: 0 0 10px 0;
+}
+.editor-container.two-col-layout,.editor-container.indent-space {
+  /*max-width: 196px;*/
+}
+.autoSwitch .editor-container.two-col-layout,.editor-container.indent-space {
+  max-width: unset;
+}
+/*放到下边会影响 .auto-panel .editor-container .label的样式*/
+.auto-panel .no1-level,.auto-panel .no1-level .label{
+  color: #727272;
+}
+.auto-panel .editor-container .label {
+  font-size: 12px;
+  color: #545672;
+  font-weight: 400;
+  line-height: 20px;
+}
+.auto-panel .editor-container .value {
+  line-height: 20px;
+}
+.auto-panel .editor-container.free-self-adaption {
+  width: 200px;
+  margin: 0 auto;
+}
+
+.auto-panel .two-col-layout .label{
+  color: #333333;
+}
+
+.auto-panel .no2-level{
+  color: #545672;
+  /*margin-bottom: 4px;*/
+}
+.auto-panel .no2-level .label {
+  color: #545672;
+  margin-bottom: 4px;
+}
+.auto-panel .no2-level .value {
+  padding-left: 16px;
+}
+.auto-panel .indent-space{
+  padding-left: 16px;
+  margin: 0px;
+}
+/*适配*/
+.auto-panel .indent-space + .two-col-layout{
+  margin-top: 10px;
+}
+/* .auto-panel .no2-level + .indent-space{
+  margin-top: -4px;
+} */
+.auto-panel .indent-space + .indent-space.two-col-layout{
+  margin: 0;
+}
+.editor-container.config-display.indent-space{
+  margin-top: 0;
+}
+/** 右侧面板公共样式 end **/
+
+/** 交互面板特殊样式 start **/
+.shape-con .attr-editors {
+  padding-bottom: 4px;
+}
+.interact-editors>.attr-editors.attr-editors-arr {
+  /*border-top: 1px solid #D1D1D1;*/
+  overflow: hidden;
+  height: auto;
+  /*padding-bottom: 100px;*/
+}
+.interactive-styles .collapse-interactive-style .interactionsCollapse-item > div >div.el-collapse-item__header{
+  height: 20px;
+  line-height: 20px;
+  margin-bottom: 0px;
+
+}
+.interactive-styles .collapse-interactive-style .interactionsCollapse-item > div >div.el-collapse-item__header.active{
+  margin-bottom: 13px;
+  border-bottom: 1px solid #B3B3B3;
+}
+.interactive-styles .collapse-interactive-style .interactionsCollapse-item  .el-collapse-item__header {
+  border-bottom: none;
+}
+.interactive-styles .collapse-interactive-style .interactionsCollapse-item>div>.el-collapse-item__header span{
+  font-weight: 600;
+  margin-left: 6px;
+}
+.interactive-styles .collapse-interactive-style .interactionsCollapse-item .editor-value {
+  width: auto;
+  display: inline-block;
+}
+.interactive-styles .collapse-interactive-style .interactionsCollapse-item .value.value-border{
+  /* float: left; */
+  margin-top: -22px;
+  width: 100%;
+}
+.interactive-styles .collapse-interactive-style .interactionsCollapse-item .value.value-border .all-border .border-item-value{
+  padding-left: 18px;
+}
+.interactive-styles .collapse-interactive-style .interactionsCollapse-item .value.value-border .border-item{
+  padding-left: 20px;
+}
+.interactive-styles .collapse-interactive-style .interactionsCollapse-item .value.value-shadow{
+  /* float: left; */
+  margin-top: -36px;
+  width: 100%;
+  margin-left: 25%;
+}
+.interactive-styles .collapse-interactive-style .interactionsCollapse-item .value.value-shadow .padding-array-list{
+  height: 50px;
+}
+.interactive-styles .collapse-interactive-style .interactionsCollapse-item .value.value-shadow .padding-array-item{
+  width: 32px;
+}
+.interactive-styles .collapse-interactive-style .interactionsCollapse-item .el-collapse-item{
+  padding-bottom: 13px;
+}
+.interactive-styles .collapse-interactive-style .interactionsCollapse-item .el-collapse-item:last-child{
+  padding-bottom: 16px;
+}
+.interactive-styles .collapse-interactive-style .interactionsCollapse .el-icon-plus {
+  width: 5px;
+  height: 5px;
+  font-size: 5px;
+}
+.interactive-styles .collapse-interactive-style .attr-editors .interactionsCollapse .el-collapse-item{
+  border-bottom: none;
+}
+.interactive-styles .collapse-interactive-style .interactionsCollapse-item  .value.value-border .el-button-group{
+  /* float: left; */
+  margin-left: 25%;
+}
+.interactive-styles .collapse-interactive-style .interactionsCollapse-item .editor-container-all .value {
+  display: inline-block;
+}
+.interactive-styles .collapse-interactive-style .interactionsCollapse .interactionsCollapse-item.el-collapse-item.is-active>.el-collapse-item__wrap {
+  border: none;
+  border-top: 1px solid #B3B3B3;
+  padding-top: 13px;
+}
+.interactive-styles .collapse-interactive-style .interactionsCollapse .editor-container .label {
+  display: inline-block;
+  font-size: 12px;
+  color: #333333;
+  line-height: 24px;
+  height: 24px;
+  margin-bottom: 2px;
+  margin-top: 2px;
+  width:55%;
+}
+.interactive-styles .collapse-interactive-style .interactionsCollapse .editor-container .label.label-border {
+  margin-top: 11px;
+}
+.interactive-styles .collapse-interactive-style .interactionsCollapse .editor-container .label.label-shadow {
+  margin-top: 23px;
+}
+.interactive-styles .collapse-interactive-style .interactionsCollapse-item .el-checkbox{
+  font-size: 12px;
+}
+.interactive-styles .collapse-interactive-style .interactionsCollapse-item .el-checkbox__inner::after{
+  /*border: 2px solid #fff;*/
+  /*border-left: 0px;*/
+  /*border-top: 0px;*/
+  /*top: 1px;*/
+  /*left: 4px;*/
+  /*height: 6px;*/
+  box-sizing: content-box;
+  content: "";
+  border: 2px solid #FFF;
+  border-left: 0;
+  border-top: 0;
+  height: 6px;
+  left: 3px;
+  top: 0px;
+  width: 3px;
+}
+.interactive-styles .collapse-interactive-style .interactionsCollapse-item.el-collapse-item.is-active {
+  opacity: 1;
+  border: 2px solid #348fe0;
+  box-sizing: border-box;
+  padding-left: 0px;
+  margin-bottom: 0px;
+}
+.interactive-styles .collapse-interactive-style .interactionsCollapse-item.el-collapse-item.is-active .editor-container{
+  max-width: 260px;
+}
+.interactive-styles .collapse-interactive-style .interactionsCollapse-item.el-collapse-item {
+  padding-left: 16px;
+}
+/* 去掉显示的箭头 */
+.interactive-styles .collapse-interactive-style .interactionsCollapse  .el-collapse-item .el-collapse-item__header > .el-icon-arrow-right{
+  display: none;
+}
+.interactive-styles .collapse-interactive-style .interactionsCollapse  .el-collapse-item .el-collapse-item__header{
+  border-bottom: none;
+}
+.interactive-styles .collapse-interactive-style .interactionsCollapse  .el-collapse-item .el-collapse-item__content{
+  padding-bottom: 0px;
+  padding-left: 16px;
+  padding-right: 16px;
+}
+.interactive-styles .collapse-interactive-style .interactionsCollapse .interactionsCollapse-item > div > div.el-collapse-item__header{
+  color: #333333;
+  font-weight: 600;
+  font-size: 12px;
+  padding-left: 15px;
+  height: 24px;
+  line-height: 24px;
+}
+.interactive-styles .collapse-interactive-style .interactionsCollapse  .el-collapse-item__header{
+  color: #727272;
+  font-size: 12px;
+}
+
+.interactive-styles .collapse-interactive-style .interactionsCollapse  .el-collapse-item > div{
+  background-image: none;
+}
+.interactive-styles .collapse-interactive-style .axe-interactive-style{
+  color: #9c9c9c;
+  font-weight: 100;
+}
+.interactive-styles .collapse-interactive-style{
+  border-bottom: 1px solid #D1D1D1 !important;
+}
+.interactive-styles .interact-editors .editor-container.indent-space .label-right{
+  display: inline;
+}
+.two-col-layout.indent-space .value{
+  max-width: 75%;
+}
+/** 交互面板特殊样式 end **/
+/** 右侧面板蓝色边框编辑器公共样式 start **/
+.editor-blue-border-common{
+  width: calc( 100% + 48px );
+  margin-left: -29px;
+  border: 2px solid #348fe0 !important;
+  padding: 0px;
+}
+/** 右侧面板蓝色边框编辑器公共样式 end **/
+/** 右侧面板编辑器最大宽度公共样式 start **/
+.editor-max-width-common,.editor-container.config-display{
+  /*max-width: 196px;*/
+}
+/** 右侧面板编辑器最大宽度公共样式 end **/
+
+
+/** 已配置、未配置公共样式 **/
+.before-config {
+  position: relative;
+  right: 4px;
+  color: #EF9A00;
+  font-size: 12px;
+  cursor: pointer;
+}
+.after-config {
+  position: relative;
+  right: 4px;
+  color: #348FE0;
+  font-size: 12px;
+  cursor: pointer;
+}
+.error-config {
+  position: relative;
+  right: 4px;
+  color: #ef3430;
+  font-size: 12px;
+  cursor: pointer;
+}
+
+.error-config-icon {
+  color: #ef3430;
+}
+
+.before-config-icon {
+  color: #EF9A00;
+}
+.after-config-icon {
+  color: #348FE0;
+}
+/*设置图标微调*/
+.config-setting {
+  position: relative;
+  top: 3px;
+  width: 16px;
+  height: 16px;
+  cursor: pointer;
+}/*设置图标微调*/
+.config-setting-icon {
+  position: relative;
+  top: 2px;
+  width: 16px;
+  height: 16px;
+  font-size: 17px;
+  cursor: pointer;
+}
+.before-config-formCheck {
+  position: relative;
+  right: 5px;
+  color: #D1D1D1;
+  font-size: 12px;
+  cursor: pointer;
+}
+.after-config-formCheck {
+  position: relative;
+  right: 5px;
+  color: #727272;
+  font-size: 12px;
+  cursor: pointer;
+}
+.config-setting-formCheck {
+  position: relative;
+  top: 3px;
+  width: 16px;
+  height: 16px;
+  cursor: pointer;
+}
+/*----- tooltip -----*/
+.el-tooltip__popper.is-dark.float-group-tooltip {
+  background: #ffffff;
+  color: #333651;
+  padding: 8px 10px !important;
+  max-width: 188px;
+  line-height: 16px;
+  box-shadow: 0px 0px 8px 0px rgba(0,0,0,0.20);
+}
+.float-group-tooltip.el-tooltip__popper[x-placement^=bottom] {
+  margin-top: 8px;
+}
+.float-group-tooltip.el-tooltip__popper[x-placement^=right] {
+  margin-left: 8px;
+}
+.float-group-tooltip.el-tooltip__popper[x-placement^=left] {
+  margin-right: 8px;
+}
+.float-group-tooltip.el-tooltip__popper[x-placement^=top] {
+  margin-bottom: 8px;
+}
+.float-group-tooltip.el-tooltip__popper[x-placement^=left] .popper__arrow,
+.float-group-tooltip.el-tooltip__popper[x-placement^=left] .popper__arrow::after{
+  border-left-color: #ffffff;
+}
+.float-group-tooltip.el-tooltip__popper[x-placement^=right] .popper__arrow,
+.float-group-tooltip.el-tooltip__popper[x-placement^=right] .popper__arrow::after {
+  border-right-color: #ffffff;
+}
+.float-group-tooltip.el-tooltip__popper[x-placement^=bottom] .popper__arrow,
+.float-group-tooltip.el-tooltip__popper[x-placement^=bottom] .popper__arrow::after {
+  border-bottom-color: #ffffff;
+}
+.float-group-tooltip.el-tooltip__popper[x-placement^=top] .popper__arrow,
+.float-group-tooltip.el-tooltip__popper[x-placement^=top] .popper__arrow::after {
+  border-top-color: #ffffff;
+}
+
+/*二级标题*/
+.second-title{
+  color: #545672 !important;
+}
+/*单行文本*/
+.prompt-config .el-collapse-item__wrap .el-collapse-item__content .editor-container .value .color-attr.icon-color-size{
+  margin: -40px 0 0 70px;
+}
+.prompt-config .el-collapse-item__wrap .el-collapse-item__content .editor-container .value .select-create-config{
+  margin-top: 5px;
+}

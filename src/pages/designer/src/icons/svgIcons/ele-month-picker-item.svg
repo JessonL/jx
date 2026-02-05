@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 40 40" class="design-iconfont">
+  <defs>
+    <linearGradient x1="50.125%" y1="107.590909%" x2="50.125%" y2="-20.4090909%" id="jxi62jpmn__41bjxkr4sa">
+      <stop stop-color="#006EE8" offset="0%"/>
+      <stop stop-color="#2999FF" offset="25%"/>
+      <stop stop-color="#82D8FF" offset="100%"/>
+    </linearGradient>
+    <linearGradient x1="50%" y1="105.066667%" x2="50%" y2="-23.9333333%" id="jxi62jpmn__wi51pwhbjb">
+      <stop stop-color="#F57200" offset="0%"/>
+      <stop stop-color="#FF992F" offset="52%"/>
+      <stop stop-color="#FF9F38" offset="55%"/>
+      <stop stop-color="#FFD883" offset="100%"/>
+    </linearGradient>
+  </defs>
+  <g fill-rule="nonzero" fill="none">
+    <path d="M36,9 L36,31 L4,31 L4,9 L36,9 Z M25,10 L5,10 L5,30 L25,30 L25,10 Z M33,19 L28,19 L30.5,22 L33,19 Z" fill="url(#jxi62jpmn__41bjxkr4sa)"/>
+    <path d="M13,12 L13,13 L17,13 L17,12 L19,12 L19,13 L22,13 L22,27 L8,27 L8,13 L11,13 L11,12 L13,12 Z M21,17 L9,17 L9,26 L21,26 L21,17 Z M12.68,25 C13.36,24.38 13.73,23.52 13.92,22.64 L17.07,22.64 L17.07,23.78 C17.07,23.95 17.01,24.01 16.83,24.01 L16.77,24.01 C16.77,24.01 16.37,24.01 16.37,24.01 C16.12,24.01 15.81,24.01 15.53,23.99 C15.67,24.25 15.85,24.7 15.9,24.98 C16.66,24.98 17.17,24.96 17.53,24.8 C17.87,24.64 17.99,24.37 17.99,23.81 L17.99,18.01 L13.2,18.01 L13.2,20.61 C13.2,21.81 13.1,23.32 11.99,24.33 C12.18,24.46 12.53,24.81 12.67,25.01 L12.68,25 Z M17.08,19.88 L14.13,19.88 L14.13,18.92 L17.08,18.92 L17.08,19.88 Z M17.08,21.73 L14.08,21.73 C14.11,21.4 14.12,21.07 14.13,20.77 L17.08,20.77 L17.08,21.73 Z" fill="url(#jxi62jpmn__wi51pwhbjb)"/>
+  </g>
+</svg>

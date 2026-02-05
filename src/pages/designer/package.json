@@ -1,0 +1,25 @@
+{
+	"name": "designer",
+	"private": true,
+	"version": "9.4.0-release-alpha.4",
+	"scripts": {
+		"serve": "vue-cli-service serve --mode=serve",
+		"build": "vue-cli-service build --mode=production",
+		"fix-memory-limit": "cross-env LIMIT=40960 increase-memory-limit"
+	},
+	"devDependencies": {
+		"@babel/core": "7.20.12",
+		"@babel/plugin-proposal-nullish-coalescing-operator": "7.17.12",
+		"@babel/plugin-proposal-optional-chaining": "7.20.7",
+		"@vue/babel-helper-vue-jsx-merge-props": "1.4.0",
+		"@vue/babel-plugin-transform-vue-jsx": "1.4.0",
+		"@vue/cli-service": "5.0.8",
+		"@vue/cli-plugin-babel": "5.0.8",
+		"@vue/cli-plugin-eslint": "5.0.8"
+	},
+	"postcss": {
+		"plugins": {
+			"autoprefixer": {}
+		}
+	}
+}

@@ -1,0 +1,86 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 40 40" class="design-iconfont">
+  <defs>
+    <linearGradient x1="50%" y1="118.75%" x2="50%" y2="-23.25%" id="n3psp9cj7__b6lu47s84a">
+      <stop stop-color="#F57200" offset="0%"/>
+      <stop stop-color="#FF992F" offset="52%"/>
+      <stop stop-color="#FF9F38" offset="55%"/>
+      <stop stop-color="#FFD883" offset="100%"/>
+    </linearGradient>
+    <linearGradient x1="-19.6875%" y1="50%" x2="135.1875%" y2="50%" id="n3psp9cj7__eg097wq4rb">
+      <stop stop-color="#99A8B8" offset="0%"/>
+      <stop stop-color="#BCC8D5" offset="100%"/>
+    </linearGradient>
+    <linearGradient x1="6%" y1="50.3333333%" x2="171%" y2="50.3333333%" id="n3psp9cj7__4barg51t5c">
+      <stop stop-color="#006EE9" offset="0%"/>
+      <stop stop-color="#299AFF" offset="25%"/>
+      <stop stop-color="#83D9FF" offset="100%"/>
+    </linearGradient>
+    <linearGradient x1="-12340.75%" y1="-72983.5%" x2="-12329%" y2="-72983.5%" id="n3psp9cj7__4ny7kfcefd">
+      <stop stop-color="#006EE9" offset="0%"/>
+      <stop stop-color="#299AFF" offset="25%"/>
+      <stop stop-color="#83D9FF" offset="100%"/>
+    </linearGradient>
+    <linearGradient x1="6%" y1="50.3333333%" x2="171%" y2="50.3333333%" id="n3psp9cj7__emev30n24f">
+      <stop stop-color="#006EE9" offset="0%"/>
+      <stop stop-color="#299AFF" offset="25%"/>
+      <stop stop-color="#83D9FF" offset="100%"/>
+    </linearGradient>
+    <linearGradient x1="-12480%" y1="-72983.5%" x2="-12468.25%" y2="-72983.5%" id="n3psp9cj7__3xbjtanjbg">
+      <stop stop-color="#006EE9" offset="0%"/>
+      <stop stop-color="#299AFF" offset="25%"/>
+      <stop stop-color="#83D9FF" offset="100%"/>
+    </linearGradient>
+    <linearGradient x1="-12619.25%" y1="-72983.5%" x2="-12607.5%" y2="-72983.5%" id="n3psp9cj7__7z7l8ckoli">
+      <stop stop-color="#006EE9" offset="0%"/>
+      <stop stop-color="#299AFF" offset="25%"/>
+      <stop stop-color="#83D9FF" offset="100%"/>
+    </linearGradient>
+    <linearGradient x1="-12758.5%" y1="-72983.5%" x2="-12746.75%" y2="-72983.5%" id="n3psp9cj7__d0eguxztwk">
+      <stop stop-color="#006EE9" offset="0%"/>
+      <stop stop-color="#299AFF" offset="25%"/>
+      <stop stop-color="#83D9FF" offset="100%"/>
+    </linearGradient>
+    <linearGradient x1="-12897.75%" y1="-72983.5%" x2="-12886%" y2="-72983.5%" id="n3psp9cj7__0lfa2cp3nm">
+      <stop stop-color="#006EE9" offset="0%"/>
+      <stop stop-color="#299AFF" offset="25%"/>
+      <stop stop-color="#83D9FF" offset="100%"/>
+    </linearGradient>
+    <linearGradient x1="50%" y1="201.333333%" x2="50%" y2="-458.666667%" id="n3psp9cj7__mvyarbz6ho">
+      <stop stop-color="#F57200" offset="0%"/>
+      <stop stop-color="#FF992F" offset="52%"/>
+      <stop stop-color="#FF9F38" offset="55%"/>
+      <stop stop-color="#FFD883" offset="100%"/>
+    </linearGradient>
+    <path id="n3psp9cj7__a76901elde" d="M2 2H6V4H2z"/>
+    <path id="n3psp9cj7__5zfdypfs7h" d="M8 2H12V4H8z"/>
+    <path id="n3psp9cj7__k2o3gvaqpj" d="M14 2H18V4H14z"/>
+    <path id="n3psp9cj7__whap8i4i6l" d="M20 2H24V4H20z"/>
+    <path id="n3psp9cj7__gfwhin5izn" d="M26 2H30V4H26z"/>
+  </defs>
+  <g fill="none" fill-rule="evenodd">
+    <path fill="url(#n3psp9cj7__b6lu47s84a)" d="M28 10L26 11.6 26 24.4 28 26 22 26 24 24.4 24 11.6 22 10z" transform="translate(4 8)"/>
+    <path d="M0,0 L0,22 L22,22 L22,21 L1,21 L1,6 L31,6 L31,21 L28,21 L28,22 L32,22 L32,0 L0,0 Z M1,5 L1,1 L31,1 L31,5 L1,5 Z" fill="url(#n3psp9cj7__eg097wq4rb)" fill-rule="nonzero" transform="translate(4 8)"/>
+    <path fill="url(#n3psp9cj7__4barg51t5c)" fill-rule="nonzero" d="M4 9H18V12H4z" transform="translate(4 8)"/>
+    <g fill-rule="nonzero" transform="translate(4 8)">
+      <use fill="url(#n3psp9cj7__4ny7kfcefd)" xlink:href="#n3psp9cj7__a76901elde"/>
+      <use fill="url(#n3psp9cj7__emev30n24f)" xlink:href="#n3psp9cj7__a76901elde"/>
+    </g>
+    <g fill-rule="nonzero" transform="translate(4 8)">
+      <use fill="url(#n3psp9cj7__3xbjtanjbg)" xlink:href="#n3psp9cj7__5zfdypfs7h"/>
+      <use fill="url(#n3psp9cj7__emev30n24f)" xlink:href="#n3psp9cj7__5zfdypfs7h"/>
+    </g>
+    <g fill-rule="nonzero" transform="translate(4 8)">
+      <use fill="url(#n3psp9cj7__7z7l8ckoli)" xlink:href="#n3psp9cj7__k2o3gvaqpj"/>
+      <use fill="url(#n3psp9cj7__emev30n24f)" xlink:href="#n3psp9cj7__k2o3gvaqpj"/>
+    </g>
+    <g fill-rule="nonzero" transform="translate(4 8)">
+      <use fill="url(#n3psp9cj7__d0eguxztwk)" xlink:href="#n3psp9cj7__whap8i4i6l"/>
+      <use fill="url(#n3psp9cj7__emev30n24f)" xlink:href="#n3psp9cj7__whap8i4i6l"/>
+    </g>
+    <g fill-rule="nonzero" transform="translate(4 8)">
+      <use fill="url(#n3psp9cj7__0lfa2cp3nm)" xlink:href="#n3psp9cj7__gfwhin5izn"/>
+      <use fill="url(#n3psp9cj7__emev30n24f)" xlink:href="#n3psp9cj7__gfwhin5izn"/>
+    </g>
+    <path fill="url(#n3psp9cj7__mvyarbz6ho)" fill-rule="nonzero" d="M4 15H14V18H4z" transform="translate(4 8)"/>
+  </g>
+</svg>

@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="40px" height="40px" viewBox="0 0 40 40" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+    <defs>
+        <linearGradient x1="-18.7446429%" y1="50.0624107%" x2="149.789286%" y2="49.9094643%" id="linearGradient-1">
+            <stop stop-color="#F57200" offset="0%"></stop>
+            <stop stop-color="#FF992F" offset="25%"></stop>
+            <stop stop-color="#FFD883" offset="100%"></stop>
+        </linearGradient>
+        <linearGradient x1="0%" y1="50%" x2="100%" y2="50%" id="linearGradient-2">
+            <stop stop-color="#006EE9" offset="0%"></stop>
+            <stop stop-color="#299AFF" offset="25%"></stop>
+            <stop stop-color="#83C4FF" offset="100%"></stop>
+        </linearGradient>
+    </defs>
+    <g id="页面-1" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd">
+        <g id="组件面板" transform="translate(-1568.000000, -463.000000)">
+            <g id="编组-6备份-2" transform="translate(1414.000000, 93.000000)">
+                <g id="编组-10备份-2" transform="translate(66.000000, 82.000000)">
+                    <g id="-mockplus-" transform="translate(72.000000, 288.000000)">
+                        <g id="组件图标_动态面板" transform="translate(16.000000, 0.000000)">
+                            <rect id="矩形" x="0" y="0" width="40" height="40"></rect>
+                            <path d="M34,20 L20,12 L6,20 L10.4,22.5 L6,25 L20,33 L34,25 L29.6,22.5 L34,20 Z M20,13.2 L32,20 L20,26.8 L8,20 L20,13.2 Z M20,31.8 L8,25 L11.2,23.2 L19.5,27.9 L20,28.2 L20.5,27.9 L28.8,23.2 L32,25 L20,31.8 Z" id="形状" fill="url(#linearGradient-1)" fill-rule="nonzero"></path>
+                            <polygon id="路径" fill="url(#linearGradient-2)" fill-rule="nonzero" points="34 15 20 23 6 15 20 7"></polygon>
+                        </g>
+                    </g>
+                </g>
+            </g>
+        </g>
+    </g>
+</svg>

@@ -1,0 +1,13 @@
+/*
+脚本使用示例，请参考：http://help.hussar.jxdinfo.com/help/xxxxxx.html
+*/
+
+
+/* 表格隔行背景色 */
+.jxd_additional .jxd_ins_hTableV1.default .__h_table_container .el-table tbody tr:nth-of-type(even){
+  background-color: #F9F2D8FF;
+}
+/* 表格悬浮背景色 */
+.jxd_additional .jxd_ins_hTableV1.default .__h_table_container .el-table .el-table__body tbody tr.el-table__row.hover-row{
+  background-color: #F7EBC1FF;
+}

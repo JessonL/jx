@@ -1,0 +1,33 @@
+// 切换表单类型的样式
+.form-type-messageBox {
+  color: red;
+  .el-message-box__header {
+    background: #f4f4f4;
+    height: 32px;
+    padding: 6px 16px;
+    display: flex;
+    align-items: center;
+
+    .el-message-box__title {
+      color: #333651;
+      font-size: 14px;
+    }
+  }
+  .el-message-box__content {
+    .el-message-box__message {
+      .form-reload-message {
+        font-weight: 600;
+        font-size: 14px;
+        color: #333651;
+      }
+    }
+  }
+  .el-message-box__btns {
+    .el-button {
+      font-size: 14px;
+      color: #ffffff;
+      background: #348FE0;
+      padding: 6px 9px;
+    }
+  }
+}

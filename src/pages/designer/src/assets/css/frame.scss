@@ -1,0 +1,568 @@
+/**
+ * @ClassName: frame.scss
+ * @Description: 框架样式
+ * @Author: YoungMan
+ * @Date: 20211009
+ */
+
+/*顶部工具栏popover弹框*/
+.promote-popper {
+  padding: 8px 0;
+  min-width: unset;
+}
+.promote-popper li {
+  height: 32px;
+  padding: 0 20px;
+  line-height: 32px;
+  margin-top: 8px;
+  cursor: pointer;
+  font-size: 12px;
+}
+.promote-popper li.disabled {
+  pointer-events: none;
+  cursor: not-allowed;
+  opacity: .3;
+}
+.promote-popper li[disabled] {
+  pointer-events: none;
+  cursor: not-allowed;
+  opacity: .3;
+}
+.promote-popper li:first-child {
+  margin-top: 0;
+}
+.promote-popper li .jxdAxe {
+  float: left;
+  width: 16px;
+  height: 16px;
+  margin-right: 3px;
+  margin-top: 8px;
+}
+.promote-popper li:hover {
+  opacity: .7;
+}
+
+/*工具栏设置边框弹框*/
+.border-side-popper.el-popover {
+  width: 110px;
+  min-width: 110px;
+  padding: 12px 0;
+}
+.border-side-popper li {
+  height: 28px;
+  padding: 0 10px;
+  line-height: 28px;
+  display: flex;
+}
+.border-side-popper li:hover,.border-side-popper li.active {
+  background-color: #F5F7FA;
+  color: #2A81FF;
+}
+.border-side-popper .jxdGodAxe {
+  font-size: 20px;
+  width: 20px;
+  height: 28px;
+  margin-right: 6px;
+}
+
+/*布局*/
+.j-index {
+  height: 100%;
+  overflow: hidden;
+  width: 100%;
+  position: relative;
+  z-index: 11;
+}
+.j-page {
+  height: calc(100vh - 56px);
+  font-size: 12px;
+  color: #333333;
+  overflow: hidden;
+  width: 100%;
+  min-width: 1024px;
+  position: relative;
+}
+.hLineMouse {
+  cursor: row-resize;
+}
+.vLineMouse {
+  cursor: col-resize;
+}
+.j-main {
+  position: relative;
+  height: 100%;
+  overflow: hidden;
+  background: #E7E8EA;
+  z-index: 11;
+}
+.bpmView .j-main, .bpmView .j-index {
+  height: 100%;
+}
+.j-page.bpmView {
+  min-width: 0;
+}
+.bpmView .j-panel-center {
+  left: 0 !important;
+  right: 0 !important;
+}
+.j-page.bpmView .j-panel-console {
+  display: none;
+}
+
+/*顶部logo*/
+.j-header {
+  height: 36px;
+  line-height: 36px;
+  border-bottom: 1px solid #d1d1d1;
+  background: #FFFFFF;
+  opacity: 1;
+  position: absolute;
+  z-index: 10;
+}
+.j-header .j-btn {
+  position: relative;
+  height: 100%;
+  margin-left: 0;
+  padding: 0;
+  font-size: 12px;
+  color: #333651;
+  cursor: pointer;
+  outline: none;
+  border: none;
+  background: none;
+  display: flex;
+  align-items: center;
+}
+
+/*顶部工具栏左侧*/
+.j-header-l {
+  height: 100%;
+  float: left;
+  box-sizing: border-box;
+  text-align: center;
+}
+/*顶部工具栏右侧*/
+.j-header-r {
+  position: absolute;
+  right: 0;
+  top: 0;
+  height: 100%;
+}
+.j-header-r button span {
+  display: block;
+  margin-top: -4px;
+}
+/*顶部工具栏按钮图标交互*/
+.j-header-l .j-btn[disabled]:hover .jxdAxe,
+.j-header-l .j-btn[disabled]:focus .jxdAxe {
+  background-color: transparent;
+}
+.j-header-r .j-btn {
+  float: right;
+  width: 32px;
+  margin-right: 26px;
+}
+
+/*右侧关联表字间距*/
+.el-tooltip__popper {
+  padding: 6px 10px !important;
+}
+
+.picker .el-color-picker__trigger {
+  border-radius: 2px;
+  &:hover {
+    border: 1px solid #409EFF;
+  }
+}
+.j-btn .btn-icon.jxd-underline {
+  margin-top: 1px;
+}
+.el-tooltip:focus:not(.focusing), .el-tooltip:focus:hover, .el-tooltip.focusing, .el-tooltip.focusing:hover {
+  outline: none !important;
+}
+
+.el-tooltip label {
+  display: block;
+  line-height: 20px;
+  cursor: pointer;
+}
+
+/*左中右侧面板*/
+.j-panel-left, .j-panel-right, .j-panel-right-float {
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  transition: width .3s;
+}
+.j-panel-right {
+  z-index: 20;
+  right: 0;
+  width: 260px;
+  background: #fff;
+  transition: right .3s;
+  border-left: 1px solid #D1D1D1;
+}
+/*右侧页面选择浮动区域*/
+.j-panel-right-float {
+  z-index: 18;
+  right: 260px;
+  width: 248px;
+  height: 100%;
+  background: #fff;
+  transition: width .3s;
+  box-shadow: rgba(39, 54, 78, 0.11) 0px -2px 30px 0px;
+}
+.j-panel-right-float .j-resource {
+  height: 100%;
+}
+
+/*左侧区域*/
+.j-panel-left {
+  z-index: 14;
+  left: 0;
+  transition: left .3s, right .3s, width .3s;
+  background: #fff;
+  border-right: 1px solid #D1D1D1;
+}
+.j-back-cover {
+  position: absolute;
+  left: 0;
+  width: 100%;
+  top: 0;
+  height: 100%;
+}
+.j-panel-left .j-resource {
+  height: calc(100% - 32px);
+}
+.j-panel-left .j-resource.showHalf {
+  height: 37%;
+}
+/*中间区域*/
+.j-panel-center {
+  position: absolute;
+  left: 218px;
+  right: 255px;
+  bottom: 34px;
+  top: 0;
+  margin-top: 36px;
+  pointer-events: none;
+  transition: bottom .3s;
+}
+.expandConsole .j-panel-center {
+  bottom: 160px;
+}
+/*全屏*/
+.fullScreen .j-main {
+  height: 100%;
+}
+.fullScreen .j-panel-right, .fullScreen .j-panel-right-float, .fullScreen .j-panel-left {
+  width: 0 !important;
+  overflow: hidden;
+}
+.fullScreen .j-panel-console, .fullScreen .j-tool {
+  height: 0;
+  padding: 0;
+  overflow: hidden;
+}
+.fullScreen .j-panel-center{
+  left:0;
+  right:0;
+  bottom:0;
+  overflow: hidden;
+}
+.fullScreen .el-icon-full-screen {
+  color: #0091ff;
+}
+.toggle-btn {
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  width: 100%;
+  height: 40px;
+  cursor: pointer;
+  border-top: 1px solid #D8D8D8;
+  text-align: center;
+}
+.toggle-btn:hover {
+  color: #0091ff
+}
+.toggle-btn i.god-ele {
+  font-size: 22px;
+  border-radius: 0px;
+  box-shadow: none;
+  background-color: transparent;
+}
+.toggle-btn i {
+  display: block;
+  width: 100%;
+  height: 40px;
+  transition: all .3s;
+}
+
+/*画布*/
+.j-screen {
+  position: absolute;
+  left: 0;
+  top: 60px;
+  z-index: 0;
+  width: 100%;
+  bottom: 36px;
+  background:#E7E8EA;
+}
+.j-screen .outerVisualLayout{
+  position: absolute;
+  left: 0;
+  top: 0;
+  z-index: 0;
+  width: 100%;
+  height: 100%;
+  background:#E7E8EA;
+  display: flex;
+  justify-content:center;
+  align-items: center;
+  pointer-events: auto;
+}
+.j-screen.drag{
+  cursor: grab;
+}
+/*画布底部拖动调整*/
+.editor-help .drag-area {
+  position: absolute;
+  pointer-events: auto;
+}
+.editor-help .resize-y {
+  bottom: 8px;
+  left: 3px;
+  right: 3px;
+  height: 30px;
+  line-height: 30px;
+  text-align: center;
+  cursor: row-resize;
+  position: absolute;
+}
+.editor-help .resize-x {
+  right: 0;
+  width: 10px;
+  height: 100%;
+  cursor: ew-resize;
+}
+.editor-help .drag-area .size-right {
+  position: absolute;
+  display: block;
+  top: 50%;
+  margin-top: -6px;
+  left: 0;
+  width: 12px;
+  height: 12px;
+  background: url(../img/adjust-right.png) no-repeat center;
+  background-size: 100%;
+}
+.drag-area.resize-y .icon-size {
+  font-size: 18px;
+  color: #0091ff
+}
+.editor-help .drag-area .size-up, .editor-help .drag-area .size-down {
+  cursor: pointer;
+  padding: 10px;
+}
+/*页面tag标签区域*/
+.j-panel-center-top {
+  position: absolute;
+  left: 200px;
+  right: 260px;
+  height: 25px;
+  top:0;
+  background-color: #E8EAED;
+  color: #333;
+  border-bottom: 1px solid #D1D1D1;
+  z-index: 0;
+}
+
+/*控制台*/
+.j-panel-console {
+  position: absolute;
+  bottom: -124px;
+  z-index: 0;
+  left: 200px;
+  right: 260px;
+  min-width: 450px;
+  height: 160px;
+  background: #fff;
+  transition: bottom .3s;
+}
+.expandConsole .j-panel-console {
+  bottom: 0;
+}
+.outline-wrapper {
+  height: 100%;
+}
+.outline-head {
+  position: relative;
+  display: flex;
+  height: 36px;
+  line-height: 36px;
+  background: #FFF;
+  padding: 0 16px;
+  border-top: 1px solid #D8D8D8;
+  font-size: 12px;
+  color: #727272;
+  font-weight: 400;
+}
+.outline-head label+i {
+  position: absolute;
+  top: 11px;
+  line-height: 16px;
+  font-size: 16px;
+  text-align: center;
+  color: #969696;
+  transform: rotate(-90deg);
+  cursor: pointer;
+}
+.outline-head label+i:hover {
+  color: #348FE0;
+}
+.outline-body {
+  position: relative;
+  height: calc(100% - 36px);
+  overflow: auto;
+  background: #fff;
+  font-size: 12px;
+}
+.console-toggle {
+  transition: all .3s;
+  font-size: 24px
+}
+.expandConsole .j-panel-console .console-toggle {
+  transform: rotate(0);
+}
+
+/* 动画设置*/
+.j-page.enter .j-tool {
+  -webkit-animation: toolbar-show 0.2s;
+  animation: toolbar-show 0.2s
+}
+.j-page.enter .j-panel-left {
+  -webkit-animation: leftnav-show 0.2s;
+  animation: leftnav-show 0.2s
+}
+.j-page.enter .j-panel-right {
+  -webkit-animation: rightnav-show 0.2s;
+  animation: rightnav-show 0.2s
+}
+.j-page.leave .j-tool {
+  -webkit-animation: toolbar-show;
+  animation: toolbar-show;
+  -webkit-animation-duration: 0.2s;
+  animation-duration: 0.2s;
+  animation-direction: reverse;
+  -webkit-animation-fill-mode: forwards;
+  animation-fill-mode: forwards
+}
+.j-page.leave .j-panel-left {
+  -webkit-animation: leftnav-show;
+  animation: leftnav-show;
+  -webkit-animation-duration: 0.2s;
+  animation-duration: 0.2s;
+  animation-direction: reverse;
+  -webkit-animation-fill-mode: forwards;
+  animation-fill-mode: forwards
+}
+.j-page.leave .j-panel-center {
+  -webkit-animation: common-show;
+  animation: common-show;
+  -webkit-animation-duration: 0.2s;
+  animation-duration: 0.2s;
+  animation-direction: reverse;
+  -webkit-animation-fill-mode: forwards;
+  animation-fill-mode: forwards;
+}
+.j-page.leave .j-panel-right {
+  -webkit-animation: rightnav-show;
+  animation: rightnav-show;
+  -webkit-animation-duration: 0.2s;
+  animation-duration: 0.2s;
+  animation-direction: reverse;
+  -webkit-animation-fill-mode: forwards;
+  animation-fill-mode: forwards
+}
+// .j-page .dynamic-css-scope {
+//   top: -56px;
+//   height: calc(100% + 56px);
+// }
+@media screen and (max-height: 800px) {
+  .expandConsole .welcome-speech {
+    padding-top: calc(12% - 127px);
+  }
+}
+// 动画
+@keyframes leftnav-show {
+  from {
+    opacity: 0;
+    -webkit-transform: translateX(-100%);
+    transform: translateX(-100%)
+  }
+  to {
+    -webkit-transform: none;
+    transform: none
+  }
+}
+@-webkit-keyframes rightnav-show {
+  from {
+    opacity: 0;
+    -webkit-transform: translateX(100%);
+    transform: translateX(100%)
+  }
+  to {
+    -webkit-transform: none;
+    transform: none
+  }
+}
+@keyframes rightnav-show {
+  from {
+    opacity: 0;
+    -webkit-transform: translateX(100%);
+    transform: translateX(100%)
+  }
+  to {
+    -webkit-transform: none;
+    transform: none
+  }
+}
+@-webkit-keyframes common-show {
+  from {
+    opacity: 0
+  }
+  to {
+    opacity: 1
+  }
+}
+@keyframes common-show {
+  from {
+    opacity: 0
+  }
+  to {
+    opacity: 1
+  }
+}
+@-webkit-keyframes toolbar-show {
+  from {
+    opacity: 0;
+    -webkit-transform: translateY(-100%);
+    transform: translateY(-100%)
+  }
+  to {
+    -webkit-transform: none;
+    transform: none
+  }
+}
+@keyframes toolbar-show {
+  from {
+    opacity: 0;
+    -webkit-transform: translateY(-100%);
+    transform: translateY(-100%)
+  }
+  to {
+    -webkit-transform: none;
+    transform: none
+  }
+}

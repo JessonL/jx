@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 40 40" class="design-iconfont">
+  <defs>
+    <linearGradient x1="50%" y1="100.166667%" x2="50%" y2=".16666667%" id="x6bmoo17ra">
+      <stop stop-color="#99A8B8" offset="0%"/>
+      <stop stop-color="#BCC8D5" offset="100%"/>
+    </linearGradient>
+    <linearGradient x1="18%" y1="50%" x2="81%" y2="50%" id="an9lujeeyb">
+      <stop stop-color="#006EE9" offset="0%"/>
+      <stop stop-color="#3FAAFF" offset="100%"/>
+    </linearGradient>
+    <linearGradient x1="49.8461538%" y1="69.25%" x2="49.8461538%" y2="-37.75%" id="07kddv5loc">
+      <stop stop-color="#F57200" offset="0%"/>
+      <stop stop-color="#FF992F" offset="25%"/>
+      <stop stop-color="#FFD883" offset="100%"/>
+    </linearGradient>
+  </defs>
+  <g fill="none" fill-rule="evenodd">
+    <path d="M33,9 L33,31 L7,31 L7,9 L33,9 M34,8 L6,8 L6,32 L34,32 L34,8 Z" fill="url(#x6bmoo17ra)" fill-rule="nonzero"/>
+    <path fill="url(#an9lujeeyb)" fill-rule="nonzero" d="M6 8H34V15H6z"/>
+    <path d="M13,15 L13,19 L20,19 L20,15 L21,15 L21,19 L27,19 L27,15 L28,15 L28,19 L33,19 L33,21 L28,21 L28,25 L33,25 L33,27 L28,27 L28,31 L27,31 L27,27 L21,27 L21,31 L20,31 L20,27 L13,27 L13,31 L12,31 L12,27 L7,27 L7,25 L12,25 L12,21 L7,21 L7,19 L12,19 L12,15 L13,15 Z M27,25 L27,21 L21,21 L21,25 L27,25 Z M20,21 L13,21 L13,25 L20,25 L20,21 Z" fill="url(#07kddv5loc)"/>
+  </g>
+</svg>

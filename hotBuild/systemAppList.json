@@ -1,0 +1,16 @@
+{
+  "List": [
+    "dashboard",
+    "layout",
+    "login",
+    "message",
+    "organ",
+    "news",
+    "permit",
+    "redirect",
+    "taskmanage",
+    "404.vue",
+    "403.vue",
+    "423.vue"
+  ]
+}

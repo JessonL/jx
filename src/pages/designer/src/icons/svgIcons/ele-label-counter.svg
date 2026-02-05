@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 40 40" class="design-iconfont">
+  <defs>
+    <linearGradient x1="50%" y1="107.967143%" x2="50%" y2="-37.5528571%" id="sj2frjr3qa">
+      <stop stop-color="#006EE8" offset="0%"/>
+      <stop stop-color="#2999FF" offset="25%"/>
+      <stop stop-color="#82D8FF" offset="100%"/>
+    </linearGradient>
+    <linearGradient x1="50%" y1="107.967143%" x2="50%" y2="-37.5528571%" id="qfjuk5mj1b">
+      <stop stop-color="#006EE8" offset="0%"/>
+      <stop stop-color="#2999FF" offset="25%"/>
+      <stop stop-color="#82D8FF" offset="100%"/>
+    </linearGradient>
+    <linearGradient x1="50%" y1="107.608182%" x2="50%" y2="-20.5063636%" id="uz69m7q0rc">
+      <stop stop-color="#006EE8" offset="0%"/>
+      <stop stop-color="#2999FF" offset="25%"/>
+      <stop stop-color="#82D8FF" offset="100%"/>
+    </linearGradient>
+    <linearGradient x1="50.0028571%" y1="135.71%" x2="50.0028571%" y2="-63.82%" id="6h4imgbqfd">
+      <stop stop-color="#F57200" offset="0%"/>
+      <stop stop-color="#FF992F" offset="51.67%"/>
+      <stop stop-color="#FF9F38" offset="54.69%"/>
+      <stop stop-color="#FFD883" offset="100%"/>
+    </linearGradient>
+  </defs>
+  <g fill="none" fill-rule="evenodd">
+    <path fill="url(#sj2frjr3qa)" fill-rule="nonzero" d="M6 10L4 10 4 9 9 9 9 10 7 10 7 16 6 16z"/>
+    <path fill="url(#qfjuk5mj1b)" fill-rule="nonzero" d="M6 11L4 11 4 9 10 9 10 11 8 11 8 16 6 16z"/>
+    <path d="M27,9 L11,9 L11,31 L27,31 L36,31 L36,9 L27,9 Z M27,30 L12,30 L12,10 L27,10 L27,30 Z M31.5,25 L29,22 L34,22 L31.5,25 Z M29,18 L31.5,15 L34,18 L29,18 Z" fill="url(#uz69m7q0rc)" fill-rule="nonzero"/>
+    <path d="M16.087,24.107 C19.246,21.547 20.875,19.641 20.875,18.026 C20.875,16.96 20.249,16.227 19.056,16.227 C18.212,16.227 17.514,16.72 16.946,17.32 L16,16.467 C16.917,15.56 17.863,15 19.261,15 C21.225,15 22.491,16.173 22.491,17.946 C22.491,19.84 20.847,21.8 18.577,23.787 C19.13,23.733 19.799,23.693 20.323,23.693 L23,23.693 L23,25 L16.087,25 L16.087,24.107 Z" fill="url(#6h4imgbqfd)"/>
+  </g>
+</svg>

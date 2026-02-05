@@ -1,0 +1,58 @@
+/*----------清空按钮统一样式--------*/
+// 日期类
+.el-date-editor {
+  .el-input__icon.el-icon-circle-close {
+    &:hover {
+      &:before {
+        content: "\E79D";
+        color: var(--c-iconColor);
+      }
+    }
+  }
+  &:hover {
+    .el-icon-circle-close {
+      &:before {
+        content: "\E6DB";
+        color: var(--c-iconColor);
+      }
+    }
+  }
+}
+// 文本类
+.el-input {
+  .el-input__icon {
+    &.el-icon-circle-close {
+      &:before {
+        content: "\E79D";
+        color: var(--c-iconColor);
+      }
+      &:hover {
+        &:before {
+          content: "\E79D";
+          color: var(--c-iconColor);
+        }
+      }
+    }
+  }
+  &:hover {
+    .el-icon-circle-close {
+      &:before {
+        content: "\E6DB";
+        color: var(--c-iconColor);
+      }
+    }
+  }
+}
+// 附件上传
+.handleRemove .el-icon-circle-close {
+  &:before {
+    content: "\E6DB";
+    color: var(--c-iconColor);
+  }
+  &:hover{
+    &:before {
+      content: "\E79D";
+      color: var(--c-iconColor);
+    }
+  }
+}

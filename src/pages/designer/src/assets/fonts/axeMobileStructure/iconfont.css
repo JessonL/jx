@@ -1,0 +1,167 @@
+@font-face {
+  font-family: "jxdAxeMobile"; /* Project id 2485657 */
+  src: url('iconfont.woff2?t=1621303855306') format('woff2'),
+       url('iconfont.woff?t=1621303855306') format('woff'),
+       url('iconfont.ttf?t=1621303855306') format('truetype');
+}
+
+.jxdAxeMobile {
+  font-family: "jxdAxeMobile" !important;
+  font-size: 16px;
+  font-style: normal;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+.mobile-swipe-dom:before {
+  content: "\e74a";
+}
+
+.mobile-noticeBar-dom:before {
+  content: "\e74b";
+}
+
+.mobile-noticeBar:before {
+  content: "\e74c";
+}
+
+.mobile-swipe:before {
+  content: "\e74d";
+}
+
+.mobile-vertical-container-dom:before {
+  content: "\e73a";
+}
+
+.mobile-progress-dome:before {
+  content: "\e73b";
+}
+
+.mobile-cascader-dom:before {
+  content: "\e73c";
+}
+
+.mobile-horizontal-container-dom:before {
+  content: "\e73d";
+}
+
+.mobile-grid-dom:before {
+  content: "\e73e";
+}
+
+.mobile-search-dom:before {
+  content: "\e73f";
+}
+
+.mobile-title-dom:before {
+  content: "\e740";
+}
+
+.mobile-list-dom:before {
+  content: "\e741";
+}
+
+.mobile-location-dom:before {
+  content: "\e742";
+}
+
+.mobile-rate-dom:before {
+  content: "\e743";
+}
+
+.mobile-layout-dom:before {
+  content: "\e744";
+}
+
+.mobile-scan-dom:before {
+  content: "\e745";
+}
+
+.mobile-switch-dom:before {
+  content: "\e746";
+}
+
+.mobile-close:before {
+  content: "\e600";
+}
+
+.mobile-morenyangshi_sousuo:before {
+  content: "\e72d";
+}
+
+.mobile-yidongduan_fanhuijiantou:before {
+  content: "\e727";
+}
+
+.mobile-yidongduan_riqi:before {
+  content: "\e728";
+}
+
+.mobile-yidongduan_dingwei:before {
+  content: "\e729";
+}
+
+.mobile-yidongduan_xiangyoujiantou:before {
+  content: "\e72a";
+}
+
+.mobile-yidongduan_saoma:before {
+  content: "\e72b";
+}
+
+.mobile-yidongduan_wenjian:before {
+  content: "\e72c";
+}
+
+.mobile-search:before {
+  content: "\e725";
+}
+
+.mobile-grid:before {
+  content: "\e726";
+}
+
+.mobile-location:before {
+  content: "\e722";
+}
+
+.mobile-list:before {
+  content: "\e723";
+}
+
+.mobile-switch:before {
+  content: "\e724";
+}
+
+.mobile-title:before {
+  content: "\e71a";
+}
+
+.mobile-cascader:before {
+  content: "\e71b";
+}
+
+.mobile-rate:before {
+  content: "\e71c";
+}
+
+.mobile-vertical-container:before {
+  content: "\e71d";
+}
+
+.mobile-progress:before {
+  content: "\e71e";
+}
+
+.mobile-layout:before {
+  content: "\e71f";
+}
+
+.mobile-horizontal-container:before {
+  content: "\e720";
+}
+
+.mobile-scan:before {
+  content: "\e721";
+}
+

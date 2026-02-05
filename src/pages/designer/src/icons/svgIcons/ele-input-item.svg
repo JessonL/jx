@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 40 40" class="design-iconfont">
+  <defs>
+    <linearGradient x1="50.0038462%" y1="99.76%" x2="50.0038462%" y2="0%" id="am7vn3h3ja">
+      <stop stop-color="#99A8B8" offset="0%"/>
+      <stop stop-color="#BCC8D5" offset="100%"/>
+    </linearGradient>
+    <linearGradient x1="-19.6866667%" y1="50%" x2="135.203333%" y2="50%" id="qjlpljsibb">
+      <stop stop-color="#006EE8" offset="0%"/>
+      <stop stop-color="#2999FF" offset="48.88%"/>
+      <stop stop-color="#82D8FF" offset="100%"/>
+    </linearGradient>
+    <linearGradient x1="50%" y1="119.03%" x2="50%" y2="-23.4710163%" id="3vly210xuc">
+      <stop stop-color="#F57200" offset="0%"/>
+      <stop stop-color="#FF992F" offset="51.67%"/>
+      <stop stop-color="#FF9F38" offset="54.69%"/>
+      <stop stop-color="#FFD883" offset="100%"/>
+    </linearGradient>
+  </defs>
+  <g fill="none" fill-rule="evenodd">
+    <path d="M25,15 L25,16 L8,16 L8,24 L25,24 L25,25 L7,25 L7,15 L25,15 Z M33,15 L33,25 L29,25 L29,24 L32,24 L32,16 L29,16 L29,15 L33,15 Z" fill="url(#am7vn3h3ja)" fill-rule="nonzero"/>
+    <path fill="url(#qjlpljsibb)" fill-rule="nonzero" d="M10 18H22V22H10z"/>
+    <path fill="url(#3vly210xuc)" d="M30 12L28 13.6 28 26.4 30 28 24 28 26 26.4 26 13.6 24 12z"/>
+  </g>
+</svg>

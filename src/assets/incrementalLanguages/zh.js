@@ -1,0 +1,62 @@
+const ictLangZh = {
+  common: {
+    base_saveSuccessful: "保存成功！",
+    base_updateFail2: "次的密码相同）",
+    base_confirmedToDelete: "确定要删除吗？",
+    base_changedSuccessful: "修改成功！",
+    base_confirmedToCencel: "确定要取消吗？",
+    base_changedUnsuccessful: "修改失败！",
+    "base_operation Successful": "操作成功！",
+    base_confirmedToAdopt: "确定要通过吗？",
+    base_confirmedToAdoptName: "确定要通过{name}吗？",
+    importTempDownload: "导入模板下载",
+    download: "下载",
+    mainTitleCanEterUp50: "主标题最多可输入50个字符",
+    subTitleCanEterUp50: "副标题最多可输入50个字符",
+    urlCanEterUp50: "url最多可输入250个字符",
+    uploadVideoMsg: "请上传视频",
+    uploadImgMsg: "请上传图片",
+    videoTypeMsg: "请上传正确的视频格式",
+    videoSizeMsg: "视频大小不能超过50MB",
+    chooseImgMsg: "选择图片",
+    videoLabel: "视频",
+    richTextLable: "富文本",
+    indent: "缩进",
+    align: "对齐",
+    imgLabel: "图片",
+    newTypeInputMsg: "请输入新闻类型",
+    onlyVisibleToOneself: '仅自己可见',
+    visibleToDesignatedPerson: '指定人可见',
+    allVisible: '全体可见',
+    batchDelete: '批量删除',
+    selectedName: '所选名称',
+    returnToWorkbench: '返回工作台',
+    resourceNameMsg: "请输入来源名称",
+    passWordError: '密码错误，请重试',
+    passWordSuccess: "密码校验成功",
+  },
+  menu: {
+    applicationMange: "应用管理",
+  },
+  navbar: {
+    applicationCenter: "零代码应用中心",
+    setLang: "语言"
+  },
+  login: {
+    intro_title: "应用搭建，如此",
+    intro_title_1: "轻",
+    intro_title_2: "松",
+    intro: "降低企业数字化转型难度 · 释放全员数字化创造活力",
+    noCode_develop_platform: "零代码开发平台",
+  },
+  newsList: {
+    newsResource: "新闻资讯来源",
+  },
+  task_start: "发起",
+  task_cc: "传阅",
+  applyList: {
+    common_application: "常用应用",
+  },
+};
+
+export default ictLangZh

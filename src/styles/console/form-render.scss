@@ -1,0 +1,26 @@
+// 渲染器表单样式
+.form-render.el-form {
+  margin-right: calc(100% - var(--size));
+  padding: 0 4px 0 20px;
+  height: auto !important;
+
+  .jxdn-form-row .jxdn-form-col {
+
+    .jxdn-form-item.el-form-item {
+      margin: 0;
+    }
+
+    .el-form-item.is-required:not(.is-no-asterisk) > .el-form-item__label:before,
+    .el-form-item.is-required:not(.is-no-asterisk) .el-form-item__label-wrap > .el-form-item__label:before {
+      margin-left: -8px;
+    }
+  }
+}
+
+// 详情
+.form-render.form-render-detail {
+  .jxdn-form-item__title {
+    font-weight: 600;
+    color: #545672;
+  }
+}

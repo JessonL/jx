@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 40 40" class="design-iconfont">
+  <defs>
+    <linearGradient x1="50.0019231%" y1="100.000769%" x2="50.0019231%" y2=".00076923%" id="5jkem4947a">
+      <stop stop-color="#006EE9" offset="0%"/>
+      <stop stop-color="#299AFF" offset="25%"/>
+      <stop stop-color="#83D9FF" offset="100%"/>
+    </linearGradient>
+    <linearGradient x1="50%" y1="99.9989474%" x2="50%" y2="-.00105263%" id="pcumeon4kb">
+      <stop stop-color="#F57200" offset="0%"/>
+      <stop stop-color="#FF992F" offset="25%"/>
+      <stop stop-color="#FFD883" offset="100%"/>
+    </linearGradient>
+  </defs>
+  <g fill-rule="nonzero" fill="none">
+    <path d="M20.5,7 L7,16.93 L12.156,33 L28.843,33 L33,16.93 L20.5,7 Z M21,8.609 L31.684,17.205 L21,21.001 L21,8.609 Z M20,8.609 L20,11.23 L20,11.533 L20,12.995 L20,16.732 L20,21.002 L8.315,17.205 L20,8.609 Z M8.494,18.314 L19.535,21.902 L12.675,31.343 L8.494,18.314 Z M13.436,32 L20.501,22.276 L27.565,32 L13.436,32 Z M28.324,31.343 L21.464,21.902 L31.506,18.314 L28.324,31.343 Z" fill="url(#5jkem4947a)"/>
+    <path fill="url(#pcumeon4kb)" d="M20.5 10.989L13 18.989 14 29.989 24 25.989 29 18.989z"/>
+  </g>
+</svg>

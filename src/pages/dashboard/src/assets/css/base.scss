@@ -1,0 +1,177 @@
+﻿﻿/*------------------ Reset ------------------*/
+
+* {
+  box-sizing: border-box;
+  //user-select: none; //全局禁用选择
+}
+
+html,
+body,
+.page {
+  height: 100%;
+  overflow: hidden;
+  -ms-text-size-adjust: 100%;
+  -webkit-text-size-adjust: 100%;
+}
+html,
+body,
+div,
+ul,
+ol,
+li,
+dl,
+dt,
+dd,
+h1,
+h2,
+h3,
+h4,
+h5,
+h6,
+pre,
+form,
+p,
+blockquote,
+fieldset,
+input {
+  padding: 0;
+  margin: 0;
+}
+article,
+aside,
+dialog,
+footer,
+header,
+section,
+footer,
+nav,
+figure,
+menu {
+  display: block;
+}
+body {
+  font: 12px/20px -apple-system, BlinkMacSystemFont, Alibaba-PuHuiTi-Regular, PingFang, tahoma, 'arial';
+  color: #212121;
+  line-height: normal;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  -webkit-text-size-adjust: none;
+  -ms-text-size-adjust: none;
+}
+input,
+select,
+textarea {
+  font: 12px/20px Alibaba-PuHuiTi-Regular, PingFang;
+}
+i,
+cite,
+em {
+  font-style: normal;
+}
+input,
+button,
+select,
+textarea {
+  outline: none;
+}
+td,
+th,
+div,
+p,
+span {
+  word-break: break-all;
+  word-wrap: break-word;
+}
+ul,
+dl,
+ol,
+li {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+table {
+  border-collapse: collapse;
+}
+hr {
+  border: none;
+  height: 1px;
+}
+img {
+  border: none;
+}
+label {
+  font-weight: normal;
+}
+a {
+  text-decoration: none;
+  outline: none;
+}
+a:link,
+a:visited,
+a:hover,
+a:active {
+  text-decoration: none;
+  outline: none;
+}
+
+/*------------------utils------------------*/
+.clearfix:after {
+  content: '';
+  display: block;
+  clear: both;
+}
+.clearfix {
+  *zoom: 1;
+} /*IE/7/6*/
+.fl {
+  float: left !important;
+}
+.fr {
+  float: right !important;
+}
+.tl {
+  text-align: left !important;
+}
+.tc {
+  text-align: center !important;
+}
+.tr {
+  text-align: right !important;
+}
+.tjust {
+  text-align: justify !important;
+}
+.hcenter {
+  margin: 0 auto;
+}
+.textOver {
+  white-space: nowrap;
+  word-wrap: normal;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+input,
+textarea {
+  -webkit-user-select: auto !important;
+  -khtml-user-select: auto !important;
+  -moz-user-select: auto !important;
+  -ms-user-select: auto !important;
+  -o-user-select: auto !important;
+  user-select: auto !important;
+}
+.svg-line {
+  stroke-width: 2px;
+  // stroke: #aaa;
+  stroke: #99adc9;
+  stroke-linecap: round;
+  fill: url('#stripes');
+  cursor: pointer;
+  pointer-events: auto;
+}
+
+html {
+  // 禁止mac侧滑返回
+  overscroll-behavior-x: none;
+}

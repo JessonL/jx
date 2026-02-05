@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 40 40" class="design-iconfont">
+  <defs>
+    <linearGradient x1="49.5714286%" y1="99.1666667%" x2="49.5714286%" y2=".16666667%" id="65s8tyls0a">
+      <stop stop-color="#99A8B8" offset="0%"/>
+      <stop stop-color="#BCC8D5" offset="100%"/>
+    </linearGradient>
+    <linearGradient x1="50%" y1="100.25%" x2="50%" y2=".25%" id="garl2s25lb">
+      <stop stop-color="#006EE9" offset="0%"/>
+      <stop stop-color="#299AFF" offset="25%"/>
+      <stop stop-color="#83C4FF" offset="100%"/>
+    </linearGradient>
+    <linearGradient x1="50%" y1="97.8571429%" x2="50%" y2="-.14285714%" id="62uvlm68fc">
+      <stop stop-color="#F57200" offset="0%"/>
+      <stop stop-color="#FF992F" offset="25%"/>
+      <stop stop-color="#FFD883" offset="100%"/>
+    </linearGradient>
+    <linearGradient x1="49.6052037%" y1="99.586107%" x2="49.6052037%" y2="0%" id="zzuahyh09d">
+      <stop stop-color="#006EE9" offset="0%"/>
+      <stop stop-color="#299AFF" offset="25%"/>
+      <stop stop-color="#83C4FF" offset="100%"/>
+    </linearGradient>
+  </defs>
+  <g fill="none" fill-rule="evenodd">
+    <path d="M34,8 L34,32 L6,32 L6,8 L34,8 Z M32.48,9 L7.65,9 L11.223,12 L10,12 L10,12.276 L7,9.76 L7,30.38 L10,27.863 L10,28 L11.391,28 L7.82,31 L32.31,31 L28.735,28 L30,28 L30,27.753 L33,30.27 L33,9.87 L30,12.386 L30,12 L28.903,12 L32.48,9 Z" fill="url(#65s8tyls0a)"/>
+    <path d="M29,13 L29,27 L11,27 L11,13 L29,13 M30,12 L10,12 L10,28 L30,28 L30,12 Z" fill="url(#garl2s25lb)" fill-rule="nonzero"/>
+    <path d="M24,18 C24,18 22,21.53 22,22.71 C21.9255921,23.8927305 22.8180156,24.9145554 24,25 C25.1819844,24.9145554 26.0744079,23.8927305 26,22.71 C26,21.53 24,18 24,18 Z" fill="url(#62uvlm68fc)" fill-rule="nonzero"/>
+    <path d="M17.9999996,14 C18.64,14 18.9999996,14.57 18.9999996,15.27 L18.9999996,19.17 C20.1991837,19.5939753 21.0006668,20.7280738 20.9999996,22 C21.0099129,22.1364869 21.0099129,22.2735131 20.9999996,22.41 C21.0048428,22.5032705 21.0048428,22.5967295 20.9999996,22.69 C20.6974894,24.0657258 19.478593,25.0457175 18.07,25.0457175 C16.661407,25.0457175 15.4425106,24.0657258 15.14,22.69 C15.1351572,22.5967295 15.1351572,22.5032705 15.14,22.41 C15.0829254,22.2771114 15.0361216,22.1400432 14.9999996,22 C14.9993332,20.7280738 15.8008163,19.5939753 16.9999996,19.17 L16.9999996,15.27 C16.9999996,14.57 17.36,14 17.9999996,14 Z" fill="url(#zzuahyh09d)" fill-rule="nonzero"/>
+  </g>
+</svg>

@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 40 40" class="design-iconfont">
+  <defs>
+    <linearGradient x1="50%" y1="100%" x2="50%" y2="0%" id="smpwmvdoxa">
+      <stop stop-color="#99A8B8" offset="0%"/>
+      <stop stop-color="#BCC8D5" offset="100%"/>
+    </linearGradient>
+    <linearGradient x1="50%" y1="98.7483333%" x2="50%" y2="-23.2108333%" id="x60br9ac3b">
+      <stop stop-color="#006EE8" offset="0%"/>
+      <stop stop-color="#2999FF" offset="16.43%"/>
+      <stop stop-color="#82D8FF" offset="100%"/>
+    </linearGradient>
+    <linearGradient x1="50%" y1="100%" x2="50%" y2="0%" id="wxm6t27qgc">
+      <stop stop-color="#006EE8" offset="0%"/>
+      <stop stop-color="#2999FF" offset="16.43%"/>
+      <stop stop-color="#7FD6FF" offset="100%"/>
+      <stop stop-color="#82D8FF" offset="100%"/>
+    </linearGradient>
+    <linearGradient x1="50%" y1="-21.0325%" x2="50%" y2="146.1125%" id="s6turfy1ed">
+      <stop stop-color="#F57200" offset="0%"/>
+      <stop stop-color="#FF992F" offset="25%"/>
+      <stop stop-color="#FFD883" offset="100%"/>
+    </linearGradient>
+  </defs>
+  <g fill-rule="nonzero" fill="none">
+    <path fill="url(#smpwmvdoxa)" d="M32 33L8 33 8 26 7 26 7 33 7 34 8 34 32 34 33 34 33 33 33 26 32 26z"/>
+    <path d="M11.129,9.01 L10.088,9.01 L10.088,11.761 L11.129,11.761 C12.133,11.761 12.677,11.282 12.677,10.314 C12.677,9.348 12.133,9.01 11.129,9.01 Z M7,6 L7,18 L33,18 L33,6 L7,6 Z M12.771,16 L11.205,12.771 L10.089,12.771 L10.089,16 L9,16 L9,8 L11.26,8 C12.686,8 13.756,8.586 13.756,10.314 C13.756,11.554 13.183,12.293 12.311,12.608 L14,16 L12.771,16 Z M20,16 L15,16 L15,8 L19.877,8 L19.877,9.054 L16.3,9.054 L16.3,11 L19,11 L19,12.347 L16.3,12.347 L16.3,14.934 L20,14.934 L20,16 Z M23.514,16 C22.544,16 21.642,15.581 21,14.868 L21.652,14.029 C22.161,14.584 22.852,14.941 23.533,14.941 C24.387,14.941 24.867,14.502 24.867,13.851 C24.867,13.148 24.387,12.928 23.734,12.613 L22.755,12.152 C22.074,11.837 21.316,11.251 21.316,10.129 C21.316,8.913 22.295,8 23.639,8 C24.464,8 25.242,8.378 25.779,8.975 L25.194,9.751 C24.752,9.322 24.263,9.059 23.639,9.059 C22.919,9.059 22.449,9.436 22.449,10.055 C22.449,10.716 23.015,10.968 23.591,11.219 L24.561,11.67 C25.395,12.058 26,12.624 26,13.756 C26,14.994 25.059,16 23.514,16 Z M32,9.054 L30.024,9.054 L30.024,16 L28.968,16 L28.968,9.054 L27,9.054 L27,8 L32,8 L32,9.054 Z" fill="url(#x60br9ac3b)"/>
+    <path fill="url(#wxm6t27qgc)" d="M12 29H28V32H12z"/>
+    <path fill="url(#s6turfy1ed)" d="M17 27L17 24 19 24 16 20 13 24 15 24 15 27z"/>
+    <path fill="url(#s6turfy1ed)" transform="matrix(1 0 0 -1 0 47)" d="M25 27L25 24 27 24 24 20 21 24 23 24 23 27z"/>
+  </g>
+</svg>

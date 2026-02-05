@@ -1,0 +1,51 @@
+.DS_Store
+node_modules
+**/dist/*
+**/hussar-nocode-develop/*
+/packages
+
+
+# local env files
+.env.local
+.env.*.local
+
+#Lock files
+yarn.lock
+npm.lock
+package-lock.json
+
+# Log files
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Editor directories and files
+.idea
+.vscode
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+.yarn
+.yarnrc
+/static-vfg
+/static-bpm
+/static-theme
+/static-nocode
+/static-dashboard
+/static-app-frame
+/static-console
+/packages
+/public/hussarAppFrame
+/public/hussarNoCode
+/static-public/console
+/static-public/hussarvfg
+/static-public/hussartheme
+/static-public/hussarApp
+/static-public/hussarAppFrame
+/static-public/hussarbpm
+/static-public/hussarDashboard
+/static-public/hussarNoCode
+/static-public/hussarAppFrame

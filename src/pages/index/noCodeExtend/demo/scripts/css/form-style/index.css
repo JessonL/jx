@@ -1,0 +1,48 @@
+.el-form-item__content .jxd-n-date.el-date-editor .el-input__inner,
+.el-form-item__content .jxd-n-widget-select-multi.el-select div.el-input input.el-input__inner,
+.el-form-item__content .jxd-n-textarea.el-textarea .el-textarea__inner,
+.el-form-item__content .jxd-n-input.el-input .el-input__inner{
+  border: 1px solid #E4CA5DFF;
+}
+.el-form-item__content .jxd-n-input.el-input:hover input.el-input__inner,
+.el-form-item__content .jxd-n-textarea.el-textarea:hover textarea.el-textarea__inner,
+.el-form-item__content .jxd-n-widget-select-multi.el-select:hover input.el-input__inner,
+.el-form-item__content .jxd-n-date.el-date-editor:hover input.el-input__inner{
+  border-color: #CAB352FF;
+}
+/* 修改单选框悬浮按钮边框色 */
+.el-form-item__content .j-radio-group .j-radio:hover .j-radio__inner::before {
+  border-color: #CAB352FF;
+}
+/* 修改单选框选中按钮边框色 */
+.el-form-item__content .j-radio-group .j-radio__original.is-checked + .j-radio__inner:before {
+  background: #CAB352FF;
+}
+/* 修改单选框选按钮边框色 */
+.el-form-item__content .j-radio-group .j-radio__inner::before{
+  border: 1px solid #E4CA5DFF;
+}
+/* 修改开关背景色 */
+.el-form-item__content .jxd-n-switch.el-switch .el-switch__core{
+  background-color: #E4CA5DFF;
+}
+/* 修改附件上传按钮背景色 */
+.el-form-item__content .j-file-button:hover {
+  background-color: #CAB352FF;
+  border-color: #CAB352FF;
+}
+.el-form-item__content .j-file-button{
+  background-color: #E4CA5DFF;
+}
+.el-form-item__content .j-file-button:hover .j-file-button__icon.h-icon{
+  fill: #766726FF;
+}
+.el-form-item__content .j-file-button:hover .j-file-button__text {
+  color: #766726FF;
+}
+
+.jxdn-form-detail .jxdn-form .jxdn-form-item-info {
+  background: #E7E7E7;
+  border: 1px solid #CECECE;
+  padding-left: 6px;
+}

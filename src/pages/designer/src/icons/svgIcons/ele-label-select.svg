@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 40 40" class="design-iconfont">
+  <defs>
+    <linearGradient x1="50%" y1="107.97%" x2="50%" y2="-41.07%" id="xnvt2bpeya">
+      <stop stop-color="#006EE8" offset="0%"/>
+      <stop stop-color="#2999FF" offset="25%"/>
+      <stop stop-color="#82D8FF" offset="100%"/>
+    </linearGradient>
+    <linearGradient x1="50%" y1="107.967143%" x2="50%" y2="-37.5528571%" id="qhk4p660hb">
+      <stop stop-color="#006EE8" offset="0%"/>
+      <stop stop-color="#2999FF" offset="25%"/>
+      <stop stop-color="#82D8FF" offset="100%"/>
+    </linearGradient>
+    <linearGradient x1="50%" y1="110.782727%" x2="50%" y2="-22.5772727%" id="7gmojl04ic">
+      <stop stop-color="#006EE8" offset="0%"/>
+      <stop stop-color="#2999FF" offset="25%"/>
+      <stop stop-color="#82D8FF" offset="100%"/>
+    </linearGradient>
+    <linearGradient x1="3.42692308%" y1="50%" x2="136.546923%" y2="50%" id="txshpm5xbd">
+      <stop stop-color="#F57200" offset="0%"/>
+      <stop stop-color="#FF992F" offset="51.67%"/>
+      <stop stop-color="#FF9F38" offset="54.69%"/>
+      <stop stop-color="#FFD883" offset="100%"/>
+    </linearGradient>
+    <linearGradient x1="2.45692308%" y1="50%" x2="124.396923%" y2="50%" id="0p7ff9834e">
+      <stop stop-color="#006EE8" offset=".2%"/>
+      <stop stop-color="#2999FF" offset="48.88%"/>
+      <stop stop-color="#82D8FF" offset="100%"/>
+    </linearGradient>
+    <linearGradient x1="1.89692308%" y1="49.9997633%" x2="121.576923%" y2="50.0004734%" id="3kuihwujbf">
+      <stop stop-color="#006EE8" offset=".32%"/>
+      <stop stop-color="#2999FF" offset="48.88%"/>
+      <stop stop-color="#82D8FF" offset="100%"/>
+    </linearGradient>
+  </defs>
+  <g fill="none" fill-rule="evenodd">
+    <path fill="url(#xnvt2bpeya)" fill-rule="nonzero" d="M6 10L4 10 4 9 9 9 9 10 7 10 7 16 6 16z"/>
+    <path fill="url(#qhk4p660hb)" fill-rule="nonzero" d="M6 11L4 11 4 9 10 9 10 11 8 11 8 16 6 16z"/>
+    <path d="M36,9 L36,31 L11,31 L11,9 L36,9 Z M29,30 L29,10 L12,10 L12,30 L29,30 Z M35,18 L30,18 L32.5,21 L35,18 Z" fill="url(#7gmojl04ic)" fill-rule="nonzero"/>
+    <path d="M17,24 L17,26 L27,26 L27,24 L17,24 Z M14,26 L16,26 L16,24 L14,24 L14,26 Z" fill="url(#txshpm5xbd)"/>
+    <path d="M17,14 L17,16 L27,16 L27,14 L17,14 Z M14,16 L16,16 L16,14 L14,14 L14,16 Z" fill="url(#0p7ff9834e)"/>
+    <path d="M17,19 L17,21 L27,21 L27,19 L17,19 Z M14,21 L16,21 L16,19 L14,19 L14,21 Z" fill="url(#3kuihwujbf)"/>
+  </g>
+</svg>

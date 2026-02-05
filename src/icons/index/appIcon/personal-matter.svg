@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 16 16" class="design-iconfont">
+  <defs>
+    <linearGradient x1="50%" y1="5.00959308%" x2="88.0160226%" y2="95.2277611%" id="scpwbxcf1__1jhohdnpea">
+      <stop stop-color="#87D3FF" offset="0%"/>
+      <stop stop-color="#0D8EFF" offset="100%"/>
+    </linearGradient>
+    <filter x="-29.1%" y="-29.1%" width="158.1%" height="158.1%" filterUnits="objectBoundingBox" id="scpwbxcf1__otltqx9u6c">
+      <feGaussianBlur stdDeviation="1.5" in="SourceAlpha" result="shadowBlurInner1"/>
+      <feOffset dy="1" in="shadowBlurInner1" result="shadowOffsetInner1"/>
+      <feComposite in="shadowOffsetInner1" in2="SourceAlpha" operator="arithmetic" k2="-1" k3="1" result="shadowInnerInner1"/>
+      <feColorMatrix values="0 0 0 0 0 0 0 0 0 0.474509804 0 0 0 0 0.823529412 0 0 0 0.645705857 0" in="shadowInnerInner1"/>
+    </filter>
+    <path id="scpwbxcf1__1hq1abcaub" d="M4.53665548 7.97849578L7.97849578 4.53665548 11.4203361 7.97849578 7.97849578 11.4181184z"/>
+  </defs>
+  <g fill="none" fill-rule="evenodd">
+    <path fill="#0D8EFF" opacity=".10291109" d="M15.9493499 7.97783046L7.97858448 15.9486181 0.00781906407 7.97783046 7.97860666 0.00706504397z"/>
+    <g fill-rule="nonzero">
+      <use fill="url(#scpwbxcf1__1jhohdnpea)" xlink:href="#scpwbxcf1__1hq1abcaub"/>
+      <use fill="#000" filter="url(#scpwbxcf1__otltqx9u6c)" xlink:href="#scpwbxcf1__1hq1abcaub"/>
+    </g>
+  </g>
+</svg>

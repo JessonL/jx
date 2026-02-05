@@ -1,0 +1,128 @@
+{
+  "id": "3984179",
+  "name": "低代码应用平台",
+  "font_family": "lowCode",
+  "css_prefix_text": "hussar-",
+  "description": "",
+  "glyphs": [
+    {
+      "icon_id": "34884756",
+      "name": "添加1",
+      "font_class": "add-comment",
+      "unicode": "e6b0",
+      "unicode_decimal": 59056
+    },
+    {
+      "icon_id": "35440654",
+      "name": "展开",
+      "font_class": "arrow-down",
+      "unicode": "e66b",
+      "unicode_decimal": 58987
+    },
+    {
+      "icon_id": "35440679",
+      "name": "收起",
+      "font_class": "arrow-up",
+      "unicode": "e66c",
+      "unicode_decimal": 58988
+    },
+    {
+      "icon_id": "34884733",
+      "name": "全屏-缩小",
+      "font_class": "reduce-screen",
+      "unicode": "e699",
+      "unicode_decimal": 59033
+    },
+    {
+      "icon_id": "34884747",
+      "name": "全屏",
+      "font_class": "enlarge-screen",
+      "unicode": "e6a7",
+      "unicode_decimal": 59047
+    },
+    {
+      "icon_id": "20271258",
+      "name": "公共_搜索1024",
+      "font_class": "search",
+      "unicode": "e6bd",
+      "unicode_decimal": 59069
+    },
+    {
+      "icon_id": "27248896",
+      "name": "弹窗_一键清除",
+      "font_class": "delete-all",
+      "unicode": "e8a1",
+      "unicode_decimal": 59553
+    },
+    {
+      "icon_id": "33495600",
+      "name": "删除",
+      "font_class": "delete",
+      "unicode": "e8c1",
+      "unicode_decimal": 59585
+    },
+    {
+      "icon_id": "34622970",
+      "name": "0_6工作流-流程数据",
+      "font_class": "flow-data",
+      "unicode": "e63a",
+      "unicode_decimal": 58938
+    },
+    {
+      "icon_id": "34638671",
+      "name": "零代码门户图标_1通用-排序",
+      "font_class": "sort",
+      "unicode": "e633",
+      "unicode_decimal": 58931
+    },
+    {
+      "icon_id": "34638678",
+      "name": "零代码门户图标_1通用-上传",
+      "font_class": "upload",
+      "unicode": "e63b",
+      "unicode_decimal": 58939
+    },
+    {
+      "icon_id": "34638685",
+      "name": "零代码门户图标_1通用-@",
+      "font_class": "at",
+      "unicode": "e641",
+      "unicode_decimal": 58945
+    },
+    {
+      "icon_id": "34638692",
+      "name": "零代码门户图标_1通用-签名",
+      "font_class": "edit",
+      "unicode": "e648",
+      "unicode_decimal": 58952
+    },
+    {
+      "icon_id": "34638709",
+      "name": "零代码门户图标_4其它-通过",
+      "font_class": "process-complete",
+      "unicode": "e659",
+      "unicode_decimal": 58969
+    },
+    {
+      "icon_id": "34645087",
+      "name": "零代码门户图标_1通用-状态-驳回",
+      "font_class": "flow-error",
+      "unicode": "e651",
+      "unicode_decimal": 58961
+    },
+    {
+      "icon_id": "34645088",
+      "name": "零代码门户图标_1通用-状态-处理中",
+      "font_class": "flow-waiting",
+      "unicode": "e654",
+      "unicode_decimal": 58964
+    },
+    {
+      "icon_id": "34645090",
+      "name": "零代码门户图标_1通用-状态-通过",
+      "font_class": "flow-success",
+      "unicode": "e657",
+      "unicode_decimal": 58967
+    }
+  ]
+}

@@ -1,0 +1,170 @@
+// 工作台tabsList页面样式
+.list-container {
+  height: calc(100% - 16px - 16px);
+  width: calc(100% - 20px - 20px);
+  margin: 16px 20px;
+  padding: 0 !important;
+  border-radius: 4px;
+
+  .list-span {
+    font-size: 14px;
+    line-height: 28px;
+    margin-right: 6px;
+  }
+
+  :deep() {
+    .el-tabs__item:hover, .el-tabs__item:hover {
+      color: var(--c-mouseEnterColor) !important;
+    }
+  }
+}
+
+// tab页签
+.lcdp_axe {
+
+  .jxd_ins_elHTabs {
+    box-shadow: 0px 1px 5px 0px rgba(18, 29, 106, 0.2);
+  }
+
+  :deep() {
+    jxd_ins_elHTabs .el-tabs__header .el-tabs__nav-wrap {
+      height: 36px;
+    }
+
+    .jxd_ins_elHTabs.el-tabs--top .el-tabs__item {
+      height: 36px;
+      width: auto !important;
+      line-height: 36px;
+      padding-right: 10px;
+      padding-left: 10px;
+      border-bottom: none;
+      background: transparent !important;
+    }
+
+    .jxd_ins_elHTabs .el-tabs__header .el-tabs__nav.is-top {
+      margin-left: 10px !important;
+    }
+
+    .jxd_ins_elHTabs .el-tabs__header .el-tabs__nav .el-tabs__item.is-active {
+      color: var(--c-themeColor);
+    }
+
+    .jxd_ins_elHTabs.default .el-tabs__item .el-tooltip {
+      padding: 0 !important;
+    }
+
+    .jxd_ins_hTableV1.default tbody td .el-checkbox__inner::after {
+      left: 36%;
+    }
+
+    .jxd_ins_hTableV1.default theader th .el-checkbox__inner::after {
+      left: 36%;
+    }
+  }
+}
+
+:deep(.el-tabs__header) {
+  height: 36px;
+  background: #fff;
+  margin: 0px !important;
+}
+
+:deep(.el-tabs__item) {
+  padding-left: 10px !important;
+}
+
+.currTable :deep(.el-loading-mask) {
+  top: 34px;
+}
+
+.lcdp_axe {
+  :deep() {
+    .jxd_ins_elHTabs.el-tabs--top .el-tabs__content {
+      height: calc(100% - 36px) !important;
+    }
+  }
+}
+
+.table-box {
+  height: 100% !important;
+  padding: 16px 20px;
+
+  .page {
+    :deep() {
+      .el-input__inner {
+        height: 28px;
+      }
+    }
+  }
+}
+
+.table-filter {
+  padding: 0;
+  justify-content: flex-end;
+  margin-bottom: 16px;
+}
+
+.button-turnOver {
+  margin-left: auto;
+}
+
+/* 重置按钮 */
+.lcdp_axe.theme-config-personal-matters .personal-reset {
+  background-color: #FFF;
+  color: var(--c-themeColor)
+}
+
+// 删除按钮
+.btn-del {
+  border: 1px solid #FA541C !important;
+}
+
+// 列表问题按钮
+.text-btn {
+  color: var(--c-themeColor);
+  border: none !important;
+
+  &:hover {
+    color: var(--c-mouseEnterColor);
+  }
+
+  &:active {
+    color: var(--c-keyDownColor);
+  }
+}
+// 文字删除按钮
+.text-btn-del {
+  color: var(--c-warningColor);
+  border: none !important;
+
+  &:hover {
+    color: var(--c-hoverWarning);
+  }
+
+  &:active {
+    color: var(--c-keyDownWarning);
+  }
+}
+
+// 表格分页
+.lcdp_axe .jxd_ins_hTableV1 .page {
+  background: #fff;
+  height: 53px;
+  text-align: center;
+  padding: 10px 0;
+
+  .el-pagination {
+    font-weight: 400;
+    text-align: right;
+    padding: 0 20px;
+
+    :deep(span:not([class*=suffix])) {
+      line-height: 28px;
+    }
+
+  }
+
+  :deep(.el-pagination__total) {
+    margin-left: 24px;
+  }
+}

@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="16px" height="16px" viewBox="0 0 16 16" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+    <title>切片</title>
+    <g id="PC端设计稿" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd">
+        <g id="工作台编辑器-权限选择-角色备份" transform="translate(-717.000000, -428.000000)">
+            <g id="弹窗" transform="translate(240.000000, 53.000000)">
+                <g id="编组-37" transform="translate(24.000000, 110.000000)">
+                    <g id="编组-5备份-5" transform="translate(407.000000, 248.000000)">
+                        <g id="通用/icon/组织架构/机构" transform="translate(46.000000, 17.000000)">
+                            <rect id="矩形" x="0" y="0" width="16" height="16"></rect>
+                            <g id="Icon/通用/1">
+                                <rect id="矩形" opacity="0" x="0" y="0" width="16" height="16"></rect>
+                                <path d="M9.614,2 C9.802,2 9.934,2.162 9.874,2.317 L8.818,5.035 C8.8,5.08 8.798,5.128 8.812,5.174 L11.034,12.419 C11.065,12.517 11.022,12.62 10.928,12.678 L7.184,15 L6.86,15 L3.116,12.678 C3.022,12.62 2.98,12.517 3.009,12.42 L5.258,5.096 C5.272,5.049 5.27,4.999 5.251,4.953 L4.178,2.321 C4.115,2.164 4.247,2 4.437,2 L9.614,2 Z M9.983,5.628 L12.839,8.755 C13.054,8.989 13.054,9.369 12.839,9.603 L11.994,10.628 L9.983,5.628 Z" id="形状结合" fill="currentColor"></path>
+                            </g>
+                        </g>
+                    </g>
+                </g>
+            </g>
+        </g>
+    </g>
+</svg>

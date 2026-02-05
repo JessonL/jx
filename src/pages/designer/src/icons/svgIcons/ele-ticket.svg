@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 40 40" class="design-iconfont">
+  <defs>
+    <linearGradient x1="50%" y1="100%" x2="50%" y2="0%" id="zyd4769uva">
+      <stop stop-color="#99A8B8" offset="0%"/>
+      <stop stop-color="#BCC8D5" offset="100%"/>
+    </linearGradient>
+    <linearGradient x1="0%" y1="50%" x2="117.608%" y2="50%" id="0nfg6u26hb">
+      <stop stop-color="#F57200" offset="0%"/>
+      <stop stop-color="#FF992F" offset="51.67%"/>
+      <stop stop-color="#FFD883" offset="100%"/>
+    </linearGradient>
+    <linearGradient x1="0%" y1="50%" x2="117.608%" y2="50%" id="6queqm8f4c">
+      <stop stop-color="#F57200" offset="0%"/>
+      <stop stop-color="#FF992F" offset="51.67%"/>
+      <stop stop-color="#FFD883" offset="100%"/>
+    </linearGradient>
+    <linearGradient x1="50%" y1="100%" x2="50%" y2="0%" id="mgc7iho24d">
+      <stop stop-color="#99A8B8" offset="0%"/>
+      <stop stop-color="#BCC8D5" offset="100%"/>
+    </linearGradient>
+    <linearGradient x1="1.095%" y1="50%" x2="113.015714%" y2="50%" id="1vmvm1oy7e">
+      <stop stop-color="#006EE8" offset="0%"/>
+      <stop stop-color="#2999FF" offset="48.88%"/>
+      <stop stop-color="#82D8FF" offset="100%"/>
+    </linearGradient>
+    <linearGradient x1="1.095%" y1="50%" x2="113.015714%" y2="50%" id="3zsxpoodtf">
+      <stop stop-color="#006EE8" offset="0%"/>
+      <stop stop-color="#2999FF" offset="48.88%"/>
+      <stop stop-color="#82D8FF" offset="100%"/>
+    </linearGradient>
+  </defs>
+  <g fill-rule="nonzero" fill="none">
+    <path d="M11,12 L11,14 L12,14 L12,12 L11,12 Z M11,17 L12,17 L12,15 L11,15 L11,17 Z M11,20 L12,20 L12,18 L11,18 L11,20 Z M11,23 L12,23 L12,21 L11,21 L11,23 Z M11,26 L12,26 L12,24 L11,24 L11,26 Z M11,29 L12,29 L12,27 L11,27 L11,29 Z" fill="url(#zyd4769uva)"/>
+    <path fill="url(#0nfg6u26hb)" d="M14 15H29V18H14z"/>
+    <path fill="url(#6queqm8f4c)" d="M14 20H19V23H14z"/>
+    <path d="M17,28 L7,28 L7,22.829 C8.164,22.416 9,21.304 9,20 C9,18.696 8.164,17.584 7,17.171 L7,12 L31,12 L31,17 L32,17 L32,12 C32,11.448 31.552,11 31,11 L7,11 C6.448,11 6,11.448 6,12 L6,18 C7.105,18 8,18.895 8,20 C8,21.105 7.105,22 6,22 L6,28 C6,28.552 6.448,29 7,29 L17,29 L17,28 Z" fill="url(#mgc7iho24d)"/>
+    <path d="M33,19 C33.552,19 34,19.448 34,20 L34,20 L34,21 L32.5,21 C32.2546667,21 32.0504198,21.1769877 32.0080604,21.4101619 L32,21.5 L32,23.5 C32,23.776 32.224,24 32.5,24 L32.5,24 L34,24 L34,26 C34,26.5125714 33.6137143,26.9354694 33.1165685,26.9932682 L33,27 L22,27 C20.895,27 20,26.105 20,25 C20,23.774 20.693,22.654 21.788,22.106 L21.788,22.106 L27.155,19.423 C27.71,19.145 28.323,19 28.944,19 L28.944,19 Z M27.535,21 C27.463,21 27.392,21.017 27.328,21.05 L27.328,21.05 L23.256,23.11 L23.21,23.137 C23.079,23.224 23,23.372 23,23.53 C23,23.789 23.208,24 23.464,24 L23.464,24 L27.535,24 L27.59,23.997 C27.824,23.969 28,23.768 28,23.53 L28,23.53 L28,21.47 L27.996,21.415 C27.969,21.178 27.771,21 27.535,21 Z" fill="url(#1vmvm1oy7e)"/>
+    <path fill="url(#3zsxpoodtf)" d="M20 28H34V30H20z"/>
+  </g>
+</svg>

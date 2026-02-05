@@ -1,0 +1,100 @@
+{
+  "id": "2415425",
+  "name": "axeBpmStructure",
+  "font_family": "AxureBpmStructure",
+  "css_prefix_text": "bpm-",
+  "description": "",
+  "glyphs": [
+    {
+      "icon_id": "31248045",
+      "name": "大纲面板_工作流_内部子流程",
+      "font_class": "subprocess-dom",
+      "unicode": "e676",
+      "unicode_decimal": 58998
+    },
+    {
+      "icon_id": "27163124",
+      "name": "大纲_工作流_批注",
+      "font_class": "pizhu-dom",
+      "unicode": "e600",
+      "unicode_decimal": 58880
+    },
+    {
+      "icon_id": "23070267",
+      "name": "大纲_动态节点",
+      "font_class": "dynamic-task-dom",
+      "unicode": "e7e2",
+      "unicode_decimal": 59362
+    },
+    {
+      "icon_id": "22860422",
+      "name": "大纲_工作流_接收任务",
+      "font_class": "receive-task-dom",
+      "unicode": "e7ad",
+      "unicode_decimal": 59309
+    },
+    {
+      "icon_id": "22445395",
+      "name": "大纲(工作流)连线",
+      "font_class": "path-dom",
+      "unicode": "e76c",
+      "unicode_decimal": 59244
+    },
+    {
+      "icon_id": "22445396",
+      "name": "大纲(工作流)服务组件",
+      "font_class": "service-node-dom",
+      "unicode": "e76d",
+      "unicode_decimal": 59245
+    },
+    {
+      "icon_id": "20296054",
+      "name": "大纲（工作流）_网关_单一网关",
+      "font_class": "exclusive-gateway-dom",
+      "unicode": "e6fc",
+      "unicode_decimal": 59132
+    },
+    {
+      "icon_id": "20296055",
+      "name": "大纲（工作流）_网关_多路网关",
+      "font_class": "inclusive-gateway-dom",
+      "unicode": "e6fd",
+      "unicode_decimal": 59133
+    },
+    {
+      "icon_id": "20296056",
+      "name": "大纲（工作流）_网关_并行网关",
+      "font_class": "parallel-gateway-dom",
+      "unicode": "e6fe",
+      "unicode_decimal": 59134
+    },
+    {
+      "icon_id": "20296057",
+      "name": "大纲（工作流）_流程组件_开始",
+      "font_class": "start-dom",
+      "unicode": "e6ff",
+      "unicode_decimal": 59135
+    },
+    {
+      "icon_id": "20296059",
+      "name": "大纲（工作流）_流程组件_人工活动",
+      "font_class": "user-dom",
+      "unicode": "e702",
+      "unicode_decimal": 59138
+    },
+    {
+      "icon_id": "20296061",
+      "name": "大纲（工作流）_流程组件_外部子流程",
+      "font_class": "call-activity-dom",
+      "unicode": "e703",
+      "unicode_decimal": 59139
+    },
+    {
+      "icon_id": "20296058",
+      "name": "大纲（工作流）_流程组件_结束",
+      "font_class": "end-dom",
+      "unicode": "e700",
+      "unicode_decimal": 59136
+    }
+  ]
+}
